@@ -1,143 +1,127 @@
 {
-  "updated": "30.11.2026, 22:06",
+  "updated": "02.12.2026, 16:17",
   "bestDayEver": {
     "date": "2026-10-24",
-    "count": 1225,
+    "count": 1022,
     "contributors": [
       {
         "name": "~ Justus Conrad",
-        "count": 30
+        "count": 26
       },
       {
         "name": "Johannes",
-        "count": 27
+        "count": 22
       },
       {
-        "name": "~ Kai",
-        "count": 23
-      },
-      {
-        "name": "Marvin Scheben",
-        "count": 20
+        "name": "Alex Thesling",
+        "count": 19
       },
       {
         "name": "Felix Sievert",
-        "count": 19
-      },
-      {
-        "name": "~ Lutz G",
-        "count": 19
-      },
-      {
-        "name": "~ Nina",
-        "count": 18
-      },
-      {
-        "name": "Steffen Schnitzler",
         "count": 17
       },
       {
-        "name": "~ Julius",
-        "count": 16
+        "name": "~ Cyriel",
+        "count": 17
       },
       {
-        "name": "~ Cyriel",
+        "name": "Marvin Scheben",
         "count": 15
       },
       {
-        "name": "Tarek",
-        "count": 14
-      },
-      {
         "name": "~ Tim Traut",
+        "count": 15
+      },
+      {
+        "name": "Steffen Schnitzler",
+        "count": 15
+      },
+      {
+        "name": "~ Lutz G",
+        "count": 15
+      },
+      {
+        "name": "~ Luke🇩🇪🦅",
         "count": 14
       },
       {
-        "name": "Pascal Bönsch",
-        "count": 13
+        "name": "~ Kai",
+        "count": 14
       },
       {
-        "name": "Laura vom Höfel",
+        "name": "~ Nina",
         "count": 13
-      },
-      {
-        "name": "~ Jonas S.",
-        "count": 13
-      },
-      {
-        "name": "~ Janis",
-        "count": 12
       },
       {
         "name": "~ Mats P",
         "count": 12
       },
       {
-        "name": "~ Luke🇩🇪🦅",
-        "count": 12
-      },
-      {
-        "name": "~ Hendrik Becker",
-        "count": 12
-      },
-      {
-        "name": "~ Angelina",
-        "count": 12
+        "name": "~ Janis",
+        "count": 11
       },
       {
         "name": "~ Jonas",
-        "count": 12
-      },
-      {
-        "name": "~ jonasvcw",
-        "count": 12
-      },
-      {
-        "name": "~ Matthias",
-        "count": 11
-      },
-      {
-        "name": "~ Henry",
-        "count": 11
-      },
-      {
-        "name": "~ Lorena",
-        "count": 11
-      },
-      {
-        "name": "~ Jonas G",
-        "count": 11
-      },
-      {
-        "name": "~ Nils 🦦",
         "count": 11
       },
       {
         "name": "~ Michi Wallner",
+        "count": 11
+      },
+      {
+        "name": "Pascal Bönsch",
+        "count": 11
+      },
+      {
+        "name": "~ Michell 🏍️",
         "count": 10
       },
       {
-        "name": "Max 1",
+        "name": "Daniel Reuter",
         "count": 10
       },
       {
-        "name": "~ Celine",
+        "name": "~ Jakob Stadler",
         "count": 10
       },
       {
-        "name": "~ Poldi",
+        "name": "~ Matthias",
         "count": 10
       },
       {
-        "name": "~ Sven J",
+        "name": "Tarek",
         "count": 10
       },
       {
-        "name": "~ Laurens",
+        "name": "Laura vom Höfel",
         "count": 10
       },
       {
-        "name": "Alex Thesling",
+        "name": "~ Jonas S.",
+        "count": 10
+      },
+      {
+        "name": "~ Jonas G",
+        "count": 10
+      },
+      {
+        "name": "~ Pascal",
+        "count": 9
+      },
+      {
+        "name": "Dohle",
+        "count": 9
+      },
+      {
+        "name": "~ Lorena",
+        "count": 9
+      },
+      {
+        "name": "~ Lukas",
+        "count": 9
+      },
+      {
+        "name": "~ Max Ulrich",
         "count": 9
       },
       {
@@ -145,35 +129,23 @@
         "count": 9
       },
       {
-        "name": "Daniel Reuter",
+        "name": "~ Angelina",
         "count": 9
       },
       {
-        "name": "~ Flo",
-        "count": 9
-      },
-      {
-        "name": "~ Michael",
-        "count": 9
-      },
-      {
-        "name": "~ Valentin",
-        "count": 9
-      },
-      {
-        "name": "~ Jarmo Pospig",
-        "count": 9
-      },
-      {
-        "name": "~ Felix E.",
+        "name": "~ Luis S",
         "count": 8
       },
       {
-        "name": "Dohle",
+        "name": "Max 1",
         "count": 8
       },
       {
-        "name": "~ Lukas",
+        "name": "~ Henry",
+        "count": 8
+      },
+      {
+        "name": "~ Julius",
         "count": 8
       },
       {
@@ -181,43 +153,31 @@
         "count": 8
       },
       {
-        "name": "~ Luis",
+        "name": "~ Celine",
         "count": 8
       },
       {
-        "name": "~ Jan-Niklas",
+        "name": "~ jonasvcw",
         "count": 8
       },
       {
-        "name": "~ Janek",
-        "count": 8
-      },
-      {
-        "name": "~ Sibbe 🐸",
-        "count": 8
-      },
-      {
-        "name": "~ Obi®️",
-        "count": 8
-      },
-      {
-        "name": "~ Michell 🏍️",
-        "count": 8
-      },
-      {
-        "name": "~ Schmelle Melle🤘🏻",
-        "count": 8
-      },
-      {
-        "name": "~ Amrei",
-        "count": 8
-      },
-      {
-        "name": "~ Valentina C",
+        "name": "~ BrunoUno",
         "count": 7
       },
       {
-        "name": "~ Carsten",
+        "name": "~ Niko",
+        "count": 7
+      },
+      {
+        "name": "~ richard",
+        "count": 7
+      },
+      {
+        "name": "~ Felix",
+        "count": 7
+      },
+      {
+        "name": "~ Flo",
         "count": 7
       },
       {
@@ -225,39 +185,19 @@
         "count": 7
       },
       {
-        "name": "~ Niklas K.",
+        "name": "~ Luis",
         "count": 7
       },
       {
-        "name": "~ DomKes",
+        "name": "~ Sibbe 🐸",
         "count": 7
       },
       {
-        "name": "~ Luis S",
+        "name": "~ Sven J",
         "count": 7
       },
       {
-        "name": "Finn Opdenhovel",
-        "count": 7
-      },
-      {
-        "name": "~ Dion",
-        "count": 7
-      },
-      {
-        "name": "~ Julius K",
-        "count": 7
-      },
-      {
-        "name": "~ Lasse",
-        "count": 7
-      },
-      {
-        "name": "~ Jakob Stadler",
-        "count": 6
-      },
-      {
-        "name": "~ Dominik",
+        "name": "~ Matz",
         "count": 6
       },
       {
@@ -265,15 +205,7 @@
         "count": 6
       },
       {
-        "name": "~ richard",
-        "count": 6
-      },
-      {
-        "name": "~ MaxiK",
-        "count": 6
-      },
-      {
-        "name": "~ felix",
+        "name": "~ Lutz Meyersieck",
         "count": 6
       },
       {
@@ -281,7 +213,31 @@
         "count": 6
       },
       {
+        "name": "~ Dominik",
+        "count": 6
+      },
+      {
+        "name": "~ Michael",
+        "count": 6
+      },
+      {
+        "name": "~ Caspar",
+        "count": 6
+      },
+      {
+        "name": "~ leander",
+        "count": 6
+      },
+      {
+        "name": "~ Carsten",
+        "count": 6
+      },
+      {
         "name": "Wolf",
+        "count": 6
+      },
+      {
+        "name": "~ Hendrik Becker",
         "count": 6
       },
       {
@@ -293,39 +249,47 @@
         "count": 6
       },
       {
-        "name": "~ Raman",
+        "name": "~ Niklas K.",
         "count": 6
+      },
+      {
+        "name": "~ Obi®️",
+        "count": 6
+      },
+      {
+        "name": "~ Laurens",
+        "count": 6
+      },
+      {
+        "name": "~ Julius K",
+        "count": 6
+      },
+      {
+        "name": "~ Bärchen",
+        "count": 5
+      },
+      {
+        "name": "~ Marco D",
+        "count": 5
       },
       {
         "name": "~ Christian Mehl",
-        "count": 6
+        "count": 5
       },
       {
-        "name": "~ Matz",
-        "count": 6
+        "name": "~ Karl",
+        "count": 5
       },
       {
-        "name": "~ Felix",
-        "count": 6
+        "name": "~ Yosh",
+        "count": 5
       },
       {
-        "name": "~ Kluger",
-        "count": 6
+        "name": "~ Fabi F",
+        "count": 5
       },
       {
-        "name": "Pascal Wagner",
-        "count": 6
-      },
-      {
-        "name": "~ Daniel S",
-        "count": 6
-      },
-      {
-        "name": "~ Julian",
-        "count": 6
-      },
-      {
-        "name": "~ Kienlö",
+        "name": "~ Dion",
         "count": 5
       },
       {
@@ -333,59 +297,55 @@
         "count": 5
       },
       {
-        "name": "Niklas Weinberger",
+        "name": "Finn Opdenhovel",
         "count": 5
       },
       {
-        "name": "~ leander",
+        "name": "~ Schmelle Melle🤘🏻",
         "count": 5
       },
       {
-        "name": "~ BrunoUno",
-        "count": 5
-      },
-      {
-        "name": "~ Patrick T",
-        "count": 5
-      },
-      {
-        "name": "~ Patrick",
-        "count": 5
-      },
-      {
-        "name": "~ Juli",
-        "count": 5
-      },
-      {
-        "name": "~ António Pacheco",
-        "count": 5
-      },
-      {
-        "name": "~ Pascal",
+        "name": "~ Verena 💕",
         "count": 4
       },
       {
-        "name": "~ Paulo",
+        "name": "~ Hendryk",
         "count": 4
       },
       {
-        "name": "~ Max Ulrich",
+        "name": "~ Poldi",
         "count": 4
       },
       {
-        "name": "~ Yosh",
+        "name": "~ Vinzenz Stadler",
+        "count": 4
+      },
+      {
+        "name": "~ Luca K",
+        "count": 4
+      },
+      {
+        "name": "~ Navid",
+        "count": 4
+      },
+      {
+        "name": "~ Brandon",
+        "count": 4
+      },
+      {
+        "name": "Lena Louhs",
+        "count": 4
+      },
+      {
+        "name": "~ N_Husch",
+        "count": 4
+      },
+      {
+        "name": "~ Benjamin Grafschmidt",
         "count": 4
       },
       {
         "name": "~ Florian M",
-        "count": 4
-      },
-      {
-        "name": "~ Louis",
-        "count": 4
-      },
-      {
-        "name": "~ Caspar",
         "count": 4
       },
       {
@@ -397,27 +357,19 @@
         "count": 4
       },
       {
-        "name": "~ Tom",
+        "name": "~ Jan-Niklas",
         "count": 4
       },
       {
-        "name": "~ Bruno",
+        "name": "Niklas Weinberger",
         "count": 4
       },
       {
-        "name": "~ Kai L",
+        "name": "~ Janek",
         "count": 4
       },
       {
-        "name": "~ Fabi F",
-        "count": 4
-      },
-      {
-        "name": "~ Vinzenz Stadler",
-        "count": 4
-      },
-      {
-        "name": "~    Arian",
+        "name": "~ Patrick T",
         "count": 4
       },
       {
@@ -425,55 +377,43 @@
         "count": 4
       },
       {
+        "name": "~ Valentin",
+        "count": 4
+      },
+      {
+        "name": "~ Nils 🦦",
+        "count": 4
+      },
+      {
+        "name": "~ Dirk Grafschmidt",
+        "count": 3
+      },
+      {
+        "name": "~ Lennart L",
+        "count": 3
+      },
+      {
         "name": "~ Maxi",
-        "count": 4
+        "count": 3
       },
       {
-        "name": "~ Lutz Meyersieck",
-        "count": 4
+        "name": "~ ni🥤🥤",
+        "count": 3
       },
       {
-        "name": "~ Max🦕",
-        "count": 4
+        "name": "~ Kienlö",
+        "count": 3
       },
       {
-        "name": "~ Maile🦦",
-        "count": 4
-      },
-      {
-        "name": "~ Brandon",
-        "count": 4
-      },
-      {
-        "name": "~ Troon van der Riet",
-        "count": 4
-      },
-      {
-        "name": "~ Campino",
-        "count": 4
-      },
-      {
-        "name": "~ Niels Heid",
-        "count": 4
+        "name": "~ Felix E.",
+        "count": 3
       },
       {
         "name": "~ Franz Bird 🕊️",
         "count": 3
       },
       {
-        "name": "~ Niko",
-        "count": 3
-      },
-      {
-        "name": "~ zoë",
-        "count": 3
-      },
-      {
-        "name": "Lena Louhs",
-        "count": 3
-      },
-      {
-        "name": "~ Robert",
+        "name": "~ Louis",
         "count": 3
       },
       {
@@ -485,11 +425,15 @@
         "count": 3
       },
       {
-        "name": "~ Dario",
+        "name": "~ Kevin",
         "count": 3
       },
       {
-        "name": "~ Kevin",
+        "name": "~ Tom",
+        "count": 3
+      },
+      {
+        "name": "~ Raman",
         "count": 3
       },
       {
@@ -501,95 +445,159 @@
         "count": 3
       },
       {
-        "name": "~ Marco D",
+        "name": "~ Bruno",
         "count": 3
       },
       {
-        "name": "~ clara",
+        "name": "~ Kai L",
         "count": 3
       },
       {
-        "name": "~ Daniel",
+        "name": "~    Arian",
         "count": 3
       },
       {
-        "name": "~ Jamie Clarke",
+        "name": "~ Kluger",
         "count": 3
       },
       {
-        "name": "~ Verena 💕",
+        "name": "Pascal Wagner",
         "count": 3
       },
       {
-        "name": "~ Birdie✨",
+        "name": "~ Daniel S",
         "count": 3
       },
       {
-        "name": "~ Jill",
+        "name": "~ Patrick",
         "count": 3
       },
       {
-        "name": "~ Leo Grootens",
+        "name": "~ Amrei",
         "count": 3
+      },
+      {
+        "name": "~ Luca Klenner",
+        "count": 2
+      },
+      {
+        "name": "Yanick",
+        "count": 2
+      },
+      {
+        "name": "~ Jonas Hillesheim",
+        "count": 2
+      },
+      {
+        "name": "~ Rik Van de Moortel",
+        "count": 2
       },
       {
         "name": "~ Robert Lehmann",
-        "count": 3
+        "count": 2
       },
       {
-        "name": "~ Dirk Lourens",
-        "count": 3
+        "name": "~ irem",
+        "count": 2
       },
       {
-        "name": "~ Ruan Buys",
-        "count": 3
+        "name": "~ HenriH",
+        "count": 2
       },
       {
-        "name": "~ Valentin Klepsch",
-        "count": 3
+        "name": "~ Tim",
+        "count": 2
       },
       {
-        "name": "~ Philipp",
-        "count": 3
+        "name": "~ Jule",
+        "count": 2
       },
       {
-        "name": "~ Allan",
-        "count": 3
+        "name": "~ Clyde",
+        "count": 2
       },
       {
-        "name": "~ Inès",
-        "count": 3
+        "name": "~ Leo Grootens",
+        "count": 2
       },
       {
-        "name": "~ Dario Schmid",
-        "count": 3
+        "name": "~ Jason ⚰️",
+        "count": 2
       },
       {
-        "name": "~ hanna",
-        "count": 3
+        "name": "~ Luis Wolf",
+        "count": 2
       },
       {
-        "name": "~ Janis Tjark",
-        "count": 3
+        "name": "~ Peter Mattmann",
+        "count": 2
       },
       {
-        "name": "~ Luca 😶‍🌫️",
-        "count": 3
+        "name": "~ António Pacheco",
+        "count": 2
+      },
+      {
+        "name": "~ Hendrik",
+        "count": 2
+      },
+      {
+        "name": "~ Isabel",
+        "count": 2
+      },
+      {
+        "name": "~ Matej Kanjuga",
+        "count": 2
+      },
+      {
+        "name": "~ Paul",
+        "count": 2
+      },
+      {
+        "name": "~ Marvin Miceska",
+        "count": 2
+      },
+      {
+        "name": "~ Thorben",
+        "count": 2
+      },
+      {
+        "name": "~ Consti",
+        "count": 2
+      },
+      {
+        "name": "~ Esha",
+        "count": 2
+      },
+      {
+        "name": "~ Campino",
+        "count": 2
+      },
+      {
+        "name": "~ Donski",
+        "count": 2
+      },
+      {
+        "name": "~ Jill",
+        "count": 2
+      },
+      {
+        "name": "~ Paulo",
+        "count": 2
       },
       {
         "name": "~ Roel Stohr",
         "count": 2
       },
       {
-        "name": "~ Bärchen",
+        "name": "~ Robert",
         "count": 2
       },
       {
-        "name": "~ Navid",
+        "name": "~ MaxiK",
         "count": 2
       },
       {
-        "name": "~ Davide",
+        "name": "~ felix",
         "count": 2
       },
       {
@@ -605,7 +613,15 @@
         "count": 2
       },
       {
+        "name": "~ Valentina C",
+        "count": 2
+      },
+      {
         "name": "~ Franzn Jonny",
+        "count": 2
+      },
+      {
+        "name": "~ Dario",
         "count": 2
       },
       {
@@ -637,7 +653,15 @@
         "count": 2
       },
       {
+        "name": "~ DomKes",
+        "count": 2
+      },
+      {
         "name": "~ Justin G",
+        "count": 2
+      },
+      {
+        "name": "~ Daniel",
         "count": 2
       },
       {
@@ -646,6 +670,10 @@
       },
       {
         "name": "~ Julian Schilling",
+        "count": 2
+      },
+      {
+        "name": "~ Jamie Clarke",
         "count": 2
       },
       {
@@ -661,92 +689,132 @@
         "count": 2
       },
       {
+        "name": "~ Birdie✨",
+        "count": 2
+      },
+      {
         "name": "~ Flo Erlacher",
         "count": 2
       },
       {
-        "name": "~ Leon",
+        "name": "~ Max🦕",
         "count": 2
       },
       {
-        "name": "~ Luca K",
-        "count": 2
+        "name": "~ Marsel Eslikizi",
+        "count": 1
       },
       {
-        "name": "~ Rob",
-        "count": 2
+        "name": "~ Thomas",
+        "count": 1
       },
       {
-        "name": "~ Jason ⚰️",
-        "count": 2
+        "name": "~ JK",
+        "count": 1
       },
       {
-        "name": "~ Patrick H",
-        "count": 2
+        "name": "~ Big.O💥",
+        "count": 1
       },
       {
-        "name": "~ Karuso",
-        "count": 2
+        "name": "~ Inès",
+        "count": 1
       },
       {
-        "name": "~ Flexer",
-        "count": 2
+        "name": "~ Isabelle  Hottlet",
+        "count": 1
+      },
+      {
+        "name": "~ Charriz Dominique",
+        "count": 1
+      },
+      {
+        "name": "~ norea werths",
+        "count": 1
+      },
+      {
+        "name": "~ Lara",
+        "count": 1
+      },
+      {
+        "name": "~ Justus K",
+        "count": 1
       },
       {
         "name": "~ Simon Leuthner",
-        "count": 2
+        "count": 1
       },
       {
-        "name": "~ -",
-        "count": 2
+        "name": "~ Anil Lalji",
+        "count": 1
       },
       {
-        "name": "~ oskar",
-        "count": 2
+        "name": "~ Max Menz",
+        "count": 1
       },
       {
-        "name": "~ Donald Kirste",
-        "count": 2
+        "name": "~ Martín",
+        "count": 1
+      },
+      {
+        "name": "~ Finn Ort",
+        "count": 1
+      },
+      {
+        "name": "~ Ignacio Caceres",
+        "count": 1
+      },
+      {
+        "name": "~ Julius M.",
+        "count": 1
+      },
+      {
+        "name": "~ Elias",
+        "count": 1
+      },
+      {
+        "name": "~ Julian F.",
+        "count": 1
+      },
+      {
+        "name": "~ Georgi",
+        "count": 1
+      },
+      {
+        "name": "~ Mettfried",
+        "count": 1
+      },
+      {
+        "name": "~ Leo",
+        "count": 1
+      },
+      {
+        "name": "~ Theo",
+        "count": 1
+      },
+      {
+        "name": "~ Marco",
+        "count": 1
+      },
+      {
+        "name": "~ Dustin",
+        "count": 1
+      },
+      {
+        "name": "~ Finn",
+        "count": 1
+      },
+      {
+        "name": "~ Timo",
+        "count": 1
       },
       {
         "name": "~ Dennis",
-        "count": 2
+        "count": 1
       },
       {
-        "name": "~ Lionardo🦁",
-        "count": 2
-      },
-      {
-        "name": "~ Benni",
-        "count": 2
-      },
-      {
-        "name": "~ Maximilian Schäfer",
-        "count": 2
-      },
-      {
-        "name": "~ Niklas",
-        "count": 2
-      },
-      {
-        "name": "~ Philipp S.",
-        "count": 2
-      },
-      {
-        "name": "~ Patrick Frommold",
-        "count": 2
-      },
-      {
-        "name": "~ Donski",
-        "count": 2
-      },
-      {
-        "name": "~ Luca Hoehl",
-        "count": 2
-      },
-      {
-        "name": "~ Lars",
-        "count": 2
+        "name": "~ lizzy",
+        "count": 1
       },
       {
         "name": "~ Diego",
@@ -757,19 +825,11 @@
         "count": 1
       },
       {
-        "name": "~ Jule",
+        "name": "~ zoë",
         "count": 1
       },
       {
         "name": "~ Quita wauman",
-        "count": 1
-      },
-      {
-        "name": "~ N_Husch",
-        "count": 1
-      },
-      {
-        "name": "~ Matej Kanjuga",
         "count": 1
       },
       {
@@ -785,11 +845,11 @@
         "count": 1
       },
       {
-        "name": "Felix Pleyer",
+        "name": "~ Davide",
         "count": 1
       },
       {
-        "name": "~ ni🥤🥤",
+        "name": "Felix Pleyer",
         "count": 1
       },
       {
@@ -797,19 +857,7 @@
         "count": 1
       },
       {
-        "name": "~ Luis Wolf",
-        "count": 1
-      },
-      {
-        "name": "~ Luca Klenner",
-        "count": 1
-      },
-      {
         "name": "~ Gogi",
-        "count": 1
-      },
-      {
-        "name": "~ Rik Van de Moortel",
         "count": 1
       },
       {
@@ -821,15 +869,7 @@
         "count": 1
       },
       {
-        "name": "~ Clyde",
-        "count": 1
-      },
-      {
         "name": "~ Kili",
-        "count": 1
-      },
-      {
-        "name": "~ Consti",
         "count": 1
       },
       {
@@ -849,7 +889,7 @@
         "count": 1
       },
       {
-        "name": "~ Tim",
+        "name": "~ clara",
         "count": 1
       },
       {
@@ -878,10 +918,6 @@
       },
       {
         "name": "~ Leo L",
-        "count": 1
-      },
-      {
-        "name": "~ Hendrik",
         "count": 1
       },
       {
@@ -925,15 +961,7 @@
         "count": 1
       },
       {
-        "name": "~ Benjamin Grafschmidt",
-        "count": 1
-      },
-      {
         "name": "~ LL",
-        "count": 1
-      },
-      {
-        "name": "~ Esha",
         "count": 1
       },
       {
@@ -953,6 +981,10 @@
         "count": 1
       },
       {
+        "name": "~ Leon",
+        "count": 1
+      },
+      {
         "name": "~ Jannis",
         "count": 1
       },
@@ -961,7 +993,19 @@
         "count": 1
       },
       {
+        "name": "~ Rob",
+        "count": 1
+      },
+      {
         "name": "~ Til",
+        "count": 1
+      },
+      {
+        "name": "~ Patrick H",
+        "count": 1
+      },
+      {
+        "name": "~ Maile🦦",
         "count": 1
       },
       {
@@ -973,7 +1017,23 @@
         "count": 1
       },
       {
+        "name": "~ Karuso",
+        "count": 1
+      },
+      {
         "name": "~ Paloma 💖",
+        "count": 1
+      },
+      {
+        "name": "~ Juli",
+        "count": 1
+      },
+      {
+        "name": "~ Dirk Lourens",
+        "count": 1
+      },
+      {
+        "name": "~ Troon van der Riet",
         "count": 1
       },
       {
@@ -985,171 +1045,15 @@
         "count": 1
       },
       {
-        "name": "~ Isabelle  Hottlet",
+        "name": "~ Ruan Buys",
         "count": 1
       },
       {
-        "name": "~ Lara",
+        "name": "~ Flexer",
         "count": 1
       },
       {
-        "name": "~ Erasmus",
-        "count": 1
-      },
-      {
-        "name": "~ Julian Haas",
-        "count": 1
-      },
-      {
-        "name": "~ Carlos🤙",
-        "count": 1
-      },
-      {
-        "name": "~ Tom☆♤",
-        "count": 1
-      },
-      {
-        "name": "~ Nizar",
-        "count": 1
-      },
-      {
-        "name": "~ Bosse Wenck",
-        "count": 1
-      },
-      {
-        "name": "~ Silas Erberich",
-        "count": 1
-      },
-      {
-        "name": "~ Finn",
-        "count": 1
-      },
-      {
-        "name": "~ Vincent Tamschick",
-        "count": 1
-      },
-      {
-        "name": "~ Eric",
-        "count": 1
-      },
-      {
-        "name": "~ Dani",
-        "count": 1
-      },
-      {
-        "name": "~ Aaron T",
-        "count": 1
-      },
-      {
-        "name": "~",
-        "count": 1
-      },
-      {
-        "name": "~ Ferdi",
-        "count": 1
-      },
-      {
-        "name": "~ Aron",
-        "count": 1
-      },
-      {
-        "name": "Maximilian OBM",
-        "count": 1
-      },
-      {
-        "name": "~ Julius M.",
-        "count": 1
-      },
-      {
-        "name": "~ Louis Pauli",
-        "count": 1
-      },
-      {
-        "name": "~ Mettfried",
-        "count": 1
-      },
-      {
-        "name": "~ Malte",
-        "count": 1
-      },
-      {
-        "name": "~ tom",
-        "count": 1
-      },
-      {
-        "name": "~ Elias",
-        "count": 1
-      },
-      {
-        "name": "~ Micha",
-        "count": 1
-      },
-      {
-        "name": "~ Schwarz",
-        "count": 1
-      },
-      {
-        "name": "~ Finn Ort",
-        "count": 1
-      },
-      {
-        "name": "~ Otto",
-        "count": 1
-      },
-      {
-        "name": "~ Max Menz",
-        "count": 1
-      },
-      {
-        "name": "~ Lukas Haas",
-        "count": 1
-      },
-      {
-        "name": "~ Georg Staudenhechtl",
-        "count": 1
-      },
-      {
-        "name": "~ Yves",
-        "count": 1
-      },
-      {
-        "name": "~ Tabse ☀️",
-        "count": 1
-      },
-      {
-        "name": "~ Mia",
-        "count": 1
-      },
-      {
-        "name": "~ Isabel",
-        "count": 1
-      },
-      {
-        "name": "~ Kev",
-        "count": 1
-      },
-      {
-        "name": "~ ~A",
-        "count": 1
-      },
-      {
-        "name": "~ Simon",
-        "count": 1
-      },
-      {
-        "name": "~ Simon Zerle",
-        "count": 1
-      },
-      {
-        "name": "~ Heiner",
-        "count": 1
-      },
-      {
-        "name": "~ Benjamin",
-        "count": 1
-      },
-      {
-        "name": "~ Pietro",
+        "name": "~ Valentin Klepsch",
         "count": 1
       }
     ]
@@ -1157,35 +1061,35 @@
   "bestDaysTop3": [
     {
       "date": "2026-10-24",
-      "count": 1225
+      "count": 1022
     },
     {
-      "date": "2026-11-28",
-      "count": 1099
+      "date": "2026-11-21",
+      "count": 1016
     },
     {
-      "date": "2026-09-25",
-      "count": 1043
+      "date": "2026-09-26",
+      "count": 1007
     }
   ],
   "topStreaksEver": [
     {
-      "name": "Daniel Reuter",
-      "streak": 40,
-      "startDate": "2026-07-29",
-      "endDate": "2026-09-06"
+      "name": "~ Cyriel",
+      "streak": 41,
+      "startDate": "2026-10-09",
+      "endDate": "2026-11-18"
     },
     {
-      "name": "~ Lutz G",
-      "streak": 36,
-      "startDate": "2026-07-25",
-      "endDate": "2026-08-29"
+      "name": "~ George",
+      "streak": 32,
+      "startDate": "2026-08-02",
+      "endDate": "2026-09-02"
     },
     {
-      "name": "Knotti",
-      "streak": 33,
-      "startDate": "2026-07-23",
-      "endDate": "2026-08-24"
+      "name": "~ Dirk Grafschmidt",
+      "streak": 27,
+      "startDate": "2026-07-30",
+      "endDate": "2026-08-25"
     }
   ],
   "bestWeeksEver": [
@@ -1197,15 +1101,15 @@
     },
     {
       "name": "~ MB",
-      "count": 156,
+      "count": 164,
       "weekStart": "2026-08-17",
       "weekEnd": "2026-08-23"
     },
     {
-      "name": "~ Dion",
-      "count": 114,
-      "weekStart": "2026-11-16",
-      "weekEnd": "2026-11-22"
+      "name": "Marvin Scheben",
+      "count": 113,
+      "weekStart": "2026-02-09",
+      "weekEnd": "2026-02-15"
     }
   ],
   "weeklyComparison": {
@@ -1213,383 +1117,383 @@
     "windowEnd": "2026-11-29",
     "prevWindowStart": "2026-11-16",
     "prevWindowEnd": "2026-11-22",
-    "total": 3013,
-    "prevTotal": 3122
+    "total": 2935,
+    "prevTotal": 3087
   },
   "heatmap": {
     "all": {
       "counts": [
         [
-          223,
-          128,
-          75,
-          40,
-          18,
-          8,
-          21,
-          13,
-          22,
-          39,
-          66,
-          103,
-          145,
-          211,
-          202,
-          273,
-          317,
-          453,
-          569,
-          764,
-          837,
-          743,
-          610,
-          433
-        ],
-        [
-          274,
-          130,
-          71,
-          48,
-          25,
-          10,
-          8,
-          18,
-          15,
-          32,
-          51,
-          82,
-          100,
-          139,
-          165,
-          205,
-          298,
-          445,
-          678,
-          952,
-          1098,
-          1187,
-          883,
-          473
-        ],
-        [
-          284,
-          182,
+          880,
+          713,
+          520,
+          309,
+          225,
           99,
-          57,
-          27,
-          24,
-          19,
-          26,
-          38,
-          95,
-          154,
-          191,
-          222,
-          268,
-          290,
-          260,
-          408,
-          584,
-          919,
-          1179,
-          1512,
-          1459,
-          1133,
-          788
-        ],
-        [
-          413,
-          218,
-          104,
-          60,
+          61,
           43,
-          37,
           19,
+          17,
+          11,
+          25,
           21,
-          35,
-          59,
-          136,
-          178,
-          263,
-          281,
-          350,
-          384,
-          502,
-          728,
-          1047,
-          1508,
-          1481,
-          1635,
-          1297,
-          848
-        ],
-        [
-          503,
-          265,
-          136,
-          63,
-          50,
-          40,
-          37,
-          54,
-          57,
-          93,
-          137,
-          222,
-          378,
-          386,
-          493,
-          649,
-          919,
-          1184,
-          1834,
-          2425,
-          2797,
-          2821,
-          2305,
-          1920
-        ],
-        [
-          1395,
-          729,
-          407,
-          217,
-          95,
-          48,
-          46,
-          50,
-          62,
-          130,
-          306,
-          554,
-          767,
-          1120,
-          1267,
-          1548,
-          1857,
-          1896,
-          2145,
-          2519,
-          2592,
-          2640,
-          2362,
-          1997
-        ],
-        [
-          1442,
-          910,
-          493,
+          32,
+          75,
+          106,
+          181,
+          210,
+          236,
           243,
-          112,
-          44,
+          390,
+          480,
+          673,
+          749
+        ],
+        [
+          847,
+          642,
+          618,
+          356,
+          256,
+          120,
+          58,
           37,
-          24,
-          35,
-          80,
-          133,
-          285,
-          459,
-          542,
-          705,
-          827,
-          889,
-          930,
-          1036,
-          924,
-          930,
-          795,
-          576,
-          383
+          22,
+          7,
+          15,
+          16,
+          16,
+          39,
+          68,
+          77,
+          129,
+          154,
+          154,
+          240,
+          367,
+          517,
+          743,
+          1036
+        ],
+        [
+          1218,
+          1134,
+          760,
+          444,
+          284,
+          169,
+          96,
+          47,
+          27,
+          27,
+          21,
+          32,
+          27,
+          66,
+          165,
+          203,
+          251,
+          291,
+          276,
+          303,
+          490,
+          654,
+          1004,
+          1291
+        ],
+        [
+          1487,
+          1370,
+          1009,
+          639,
+          431,
+          189,
+          120,
+          51,
+          34,
+          36,
+          20,
+          18,
+          43,
+          82,
+          131,
+          196,
+          264,
+          308,
+          362,
+          442,
+          577,
+          747,
+          1239,
+          1497
+        ],
+        [
+          1577,
+          1537,
+          1118,
+          748,
+          412,
+          245,
+          110,
+          73,
+          45,
+          34,
+          40,
+          62,
+          64,
+          96,
+          163,
+          269,
+          396,
+          417,
+          505,
+          723,
+          992,
+          1407,
+          1917,
+          2525
+        ],
+        [
+          2788,
+          2642,
+          2174,
+          1812,
+          1178,
+          711,
+          397,
+          199,
+          91,
+          43,
+          45,
+          44,
+          78,
+          182,
+          365,
+          556,
+          836,
+          1147,
+          1340,
+          1678,
+          1826,
+          2003,
+          2212,
+          2558
+        ],
+        [
+          2646,
+          2495,
+          2216,
+          1875,
+          1302,
+          872,
+          433,
+          237,
+          108,
+          44,
+          29,
+          21,
+          57,
+          78,
+          182,
+          326,
+          442,
+          624,
+          764,
+          829,
+          871,
+          1004,
+          971,
+          995
         ]
       ],
-      "total": 94916
+      "total": 95225
     },
     "last8w": {
       "counts": [
         [
-          32,
-          16,
+          172,
+          141,
+          102,
+          57,
+          37,
+          7,
           8,
-          13,
-          2,
-          1,
+          10,
           9,
-          5,
+          4,
+          4,
+          11,
           6,
-          17,
-          9,
-          24,
-          36,
-          39,
-          42,
+          11,
+          12,
+          8,
+          43,
+          50,
+          47,
+          48,
           62,
-          58,
-          74,
-          113,
-          150,
-          161,
-          133,
-          115,
-          66
+          86,
+          110,
+          123
         ],
         [
-          54,
-          21,
-          17,
-          4,
+          147,
+          148,
+          135,
+          66,
+          55,
+          27,
+          9,
           6,
           3,
           2,
+          4,
           5,
           4,
-          7,
-          11,
-          16,
-          18,
+          6,
+          10,
+          15,
           20,
-          32,
-          44,
-          63,
-          104,
-          143,
-          251,
-          266,
-          266,
-          196,
-          102
-        ],
-        [
-          66,
-          41,
-          36,
-          9,
-          10,
-          11,
-          8,
-          14,
-          21,
-          77,
-          115,
-          126,
-          106,
-          98,
-          101,
-          81,
-          96,
-          134,
-          209,
-          232,
-          280,
-          292,
-          231,
-          164
-        ],
-        [
-          65,
-          43,
-          24,
-          14,
-          11,
-          14,
-          8,
-          4,
-          8,
-          7,
-          12,
-          19,
-          27,
-          28,
-          22,
-          35,
-          54,
-          92,
-          182,
-          294,
-          271,
-          342,
-          237,
-          124
-        ],
-        [
-          89,
-          55,
-          21,
-          14,
-          18,
-          13,
-          14,
-          21,
-          13,
-          24,
-          30,
-          56,
-          77,
-          86,
-          84,
-          140,
-          168,
-          243,
-          384,
-          598,
-          700,
-          656,
-          528,
-          409
-        ],
-        [
-          330,
-          193,
-          90,
-          44,
-          20,
-          10,
-          19,
-          11,
-          7,
-          29,
-          60,
-          123,
-          126,
-          240,
-          284,
-          348,
-          377,
-          389,
-          488,
-          577,
-          615,
-          641,
-          675,
-          560
-        ],
-        [
-          402,
-          250,
-          127,
-          58,
-          21,
-          12,
-          10,
-          8,
-          4,
-          13,
-          42,
-          63,
-          109,
+          26,
+          25,
+          46,
+          67,
+          99,
           145,
-          151,
-          161,
-          212,
-          179,
-          223,
-          172,
-          160,
-          154,
-          100,
-          79
+          194
+        ],
+        [
+          278,
+          262,
+          228,
+          107,
+          71,
+          47,
+          30,
+          14,
+          8,
+          11,
+          7,
+          13,
+          16,
+          40,
+          115,
+          115,
+          116,
+          108,
+          99,
+          94,
+          106,
+          134,
+          182,
+          234
+        ],
+        [
+          290,
+          283,
+          234,
+          145,
+          116,
+          39,
+          34,
+          14,
+          10,
+          15,
+          6,
+          5,
+          13,
+          3,
+          12,
+          13,
+          23,
+          30,
+          26,
+          39,
+          55,
+          79,
+          198,
+          259
+        ],
+        [
+          290,
+          318,
+          225,
+          150,
+          87,
+          65,
+          20,
+          28,
+          13,
+          13,
+          15,
+          18,
+          13,
+          13,
+          36,
+          58,
+          81,
+          81,
+          87,
+          133,
+          166,
+          260,
+          402,
+          563
+        ],
+        [
+          673,
+          623,
+          527,
+          439,
+          314,
+          222,
+          109,
+          45,
+          30,
+          16,
+          12,
+          11,
+          9,
+          26,
+          49,
+          108,
+          138,
+          232,
+          287,
+          355,
+          354,
+          402,
+          463,
+          563
+        ],
+        [
+          629,
+          641,
+          663,
+          531,
+          409,
+          294,
+          132,
+          75,
+          35,
+          10,
+          12,
+          7,
+          6,
+          12,
+          41,
+          61,
+          104,
+          128,
+          163,
+          163,
+          185,
+          193,
+          205,
+          189
         ]
       ],
-      "total": 20893,
+      "total": 20838,
       "from": "2026-10-05",
       "to": "2026-11-29"
     }
@@ -1597,8 +1501,8 @@
   "mostBeers24h": {
     "name": "~ Levi.M71 RBN",
     "count": 60,
-    "windowStart": "2026-09-28T19:46:32.000Z",
-    "windowEnd": "2026-09-29T19:22:13.000Z"
+    "windowStart": "2026-09-28T23:16:32.000Z",
+    "windowEnd": "2026-09-29T22:52:13.000Z"
   },
   "countries": [
     {
