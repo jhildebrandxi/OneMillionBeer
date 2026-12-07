@@ -34361,25 +34361,6 @@
       "lastJoinKey": "2026-12-05"
     },
     {
-      "name": "~ Vincent Kortüm",
-      "posts": 0,
-      "iaPosts": 0,
-      "daysAgo": 1,
-      "ppw": 0,
-      "memDays": 1,
-      "streak": 0,
-      "streakStart": null,
-      "streakEnd": null,
-      "currentStreak": 0,
-      "hasLeft": false,
-      "neverPosted": true,
-      "joinStr": "06.12.26",
-      "lastStr": "–",
-      "lastKey": null,
-      "joinKey": "2026-12-06",
-      "lastJoinKey": "2026-12-06"
-    },
-    {
       "name": "Joe und Laura vom Höfel",
       "posts": 0,
       "iaPosts": 0,
@@ -34440,5 +34421,5 @@
   "totalPosts": 96907,
   "postsAccepted": 96907,
   "counter": 96672,
-  "updated": "07.12.2026, 07:53"
+  "updated": "07.12.2026, 10:36"
 }
