@@ -107,10 +107,10 @@
     },
     {
       "name": "~ Cyriel",
-      "posts": 1033,
+      "posts": 1035,
       "iaPosts": 3,
       "daysAgo": 0,
-      "ppw": 42.8,
+      "ppw": 42.9,
       "memDays": 169,
       "streak": 25,
       "streakStart": "2026-09-03",
@@ -149,7 +149,7 @@
     },
     {
       "name": "~ Dani",
-      "posts": 776,
+      "posts": 778,
       "iaPosts": 10,
       "daysAgo": 0,
       "ppw": 16.6,
@@ -253,8 +253,29 @@
       "rankPrev": 12
     },
     {
+      "name": "Knotti",
+      "posts": 674,
+      "iaPosts": 1,
+      "daysAgo": 0,
+      "ppw": 14.3,
+      "memDays": 331,
+      "streak": 33,
+      "streakStart": "2026-07-23",
+      "streakEnd": "2026-08-24",
+      "currentStreak": 3,
+      "hasLeft": false,
+      "joinStr": "14.01.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-01-14",
+      "lastJoinKey": "2026-01-14",
+      "last7": 1,
+      "rankCurr": 14,
+      "rankPrev": 13
+    },
+    {
       "name": "~ Tobi Bartel",
-      "posts": 673,
+      "posts": 674,
       "iaPosts": 6,
       "daysAgo": 0,
       "ppw": 14.7,
@@ -271,27 +292,6 @@
       "lastJoinKey": "2026-01-25",
       "last7": 12,
       "rankCurr": 13,
-      "rankPrev": 13
-    },
-    {
-      "name": "Knotti",
-      "posts": 671,
-      "iaPosts": 1,
-      "daysAgo": 0,
-      "ppw": 14.2,
-      "memDays": 331,
-      "streak": 33,
-      "streakStart": "2026-07-23",
-      "streakEnd": "2026-08-24",
-      "currentStreak": 3,
-      "hasLeft": false,
-      "joinStr": "14.01.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-01-14",
-      "lastJoinKey": "2026-01-14",
-      "last7": 1,
-      "rankCurr": 14,
       "rankPrev": 13
     },
     {
@@ -358,6 +358,27 @@
       "rankPrev": 17
     },
     {
+      "name": "Max 1",
+      "posts": 596,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 29.8,
+      "memDays": 140,
+      "streak": 11,
+      "streakStart": "2026-09-18",
+      "streakEnd": "2026-09-28",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "24.07.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-07-24",
+      "lastJoinKey": "2026-07-24",
+      "last7": 18,
+      "rankCurr": 20,
+      "rankPrev": 22
+    },
+    {
       "name": "~ Evelyn🤍",
       "posts": 595,
       "iaPosts": 12,
@@ -400,41 +421,20 @@
       "rankPrev": 20
     },
     {
-      "name": "Max 1",
-      "posts": 593,
-      "iaPosts": 0,
-      "daysAgo": 2,
-      "ppw": 29.7,
-      "memDays": 140,
-      "streak": 11,
-      "streakStart": "2026-09-18",
-      "streakEnd": "2026-09-28",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "24.07.26",
-      "lastStr": "09.12.26",
-      "lastKey": "2026-12-09",
-      "joinKey": "2026-07-24",
-      "lastJoinKey": "2026-07-24",
-      "last7": 18,
-      "rankCurr": 20,
-      "rankPrev": 22
-    },
-    {
       "name": "Backes",
-      "posts": 589,
+      "posts": 590,
       "iaPosts": 4,
-      "daysAgo": 12,
+      "daysAgo": 0,
       "ppw": 12.3,
       "memDays": 336,
       "streak": 9,
       "streakStart": "2026-08-05",
       "streakEnd": "2026-08-13",
-      "currentStreak": 0,
+      "currentStreak": 1,
       "hasLeft": false,
       "joinStr": "09.01.26",
-      "lastStr": "29.11.26",
-      "lastKey": "2026-11-29",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
       "joinKey": "2026-01-09",
       "lastJoinKey": "2026-01-09",
       "last7": 0,
@@ -464,19 +464,19 @@
     },
     {
       "name": "~ Juli",
-      "posts": 582,
+      "posts": 584,
       "iaPosts": 2,
-      "daysAgo": 2,
+      "daysAgo": 0,
       "ppw": 13.8,
       "memDays": 296,
       "streak": 11,
       "streakStart": "2026-09-04",
       "streakEnd": "2026-09-14",
-      "currentStreak": 0,
+      "currentStreak": 1,
       "hasLeft": false,
       "joinStr": "18.02.26",
-      "lastStr": "09.12.26",
-      "lastKey": "2026-12-09",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
       "joinKey": "2026-02-18",
       "lastJoinKey": "2026-02-18",
       "last7": 4,
@@ -673,8 +673,29 @@
       "rankPrev": 31
     },
     {
+      "name": "~ Michael Dahmen",
+      "posts": 477,
+      "iaPosts": 5,
+      "daysAgo": 0,
+      "ppw": 18.2,
+      "memDays": 183,
+      "streak": 11,
+      "streakStart": "2026-08-21",
+      "streakEnd": "2026-08-31",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "11.06.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-06-11",
+      "lastJoinKey": "2026-06-11",
+      "last7": 16,
+      "rankCurr": 33,
+      "rankPrev": 34
+    },
+    {
       "name": "~ Luke🇩🇪🦅",
-      "posts": 474,
+      "posts": 475,
       "iaPosts": 0,
       "daysAgo": 0,
       "ppw": 16.2,
@@ -691,28 +712,7 @@
       "lastJoinKey": "2026-05-20",
       "last7": 27,
       "rankCurr": 35,
-      "rankPrev": 36
-    },
-    {
-      "name": "~ Michael Dahmen",
-      "posts": 474,
-      "iaPosts": 5,
-      "daysAgo": 0,
-      "ppw": 18.1,
-      "memDays": 183,
-      "streak": 11,
-      "streakStart": "2026-08-21",
-      "streakEnd": "2026-08-31",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "11.06.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-06-11",
-      "lastJoinKey": "2026-06-11",
-      "last7": 16,
-      "rankCurr": 33,
-      "rankPrev": 34
+      "rankPrev": 37
     },
     {
       "name": "~ Campino",
@@ -736,6 +736,27 @@
       "rankPrev": 33
     },
     {
+      "name": "~ Ben",
+      "posts": 456,
+      "iaPosts": 6,
+      "daysAgo": 0,
+      "ppw": 10.6,
+      "memDays": 300,
+      "streak": 11,
+      "streakStart": "2026-09-16",
+      "streakEnd": "2026-09-26",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "14.02.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-02-14",
+      "lastJoinKey": "2026-11-28",
+      "last7": 8,
+      "rankCurr": 36,
+      "rankPrev": 35
+    },
+    {
       "name": "~ Vincent Brandner",
       "posts": 450,
       "iaPosts": 3,
@@ -753,15 +774,15 @@
       "joinKey": "2026-01-19",
       "lastJoinKey": "2026-01-19",
       "last7": 8,
-      "rankCurr": 36,
-      "rankPrev": 35
+      "rankCurr": 37,
+      "rankPrev": 36
     },
     {
       "name": "~ Michael",
-      "posts": 444,
+      "posts": 445,
       "iaPosts": 2,
       "daysAgo": 0,
-      "ppw": 12.7,
+      "ppw": 12.8,
       "memDays": 244,
       "streak": 14,
       "streakStart": "2026-08-16",
@@ -774,8 +795,8 @@
       "joinKey": "2026-04-11",
       "lastJoinKey": "2026-11-28",
       "last7": 9,
-      "rankCurr": 38,
-      "rankPrev": 37
+      "rankCurr": 39,
+      "rankPrev": 38
     },
     {
       "name": "~ Niklas K.",
@@ -795,7 +816,7 @@
       "joinKey": "2026-08-15",
       "lastJoinKey": "2026-08-15",
       "last7": 57,
-      "rankCurr": 40,
+      "rankCurr": 41,
       "rankPrev": 51
     },
     {
@@ -816,8 +837,8 @@
       "joinKey": "2026-01-31",
       "lastJoinKey": "2026-12-06",
       "last7": 11,
-      "rankCurr": 37,
-      "rankPrev": 38
+      "rankCurr": 38,
+      "rankPrev": 39
     },
     {
       "name": "~ Moritz",
@@ -837,8 +858,29 @@
       "joinKey": "2026-02-07",
       "lastJoinKey": "2026-11-06",
       "last7": 15,
-      "rankCurr": 38,
-      "rankPrev": 39
+      "rankCurr": 39,
+      "rankPrev": 40
+    },
+    {
+      "name": "~ Jan",
+      "posts": 432,
+      "iaPosts": 11,
+      "daysAgo": 0,
+      "ppw": 9.6,
+      "memDays": 315,
+      "streak": 10,
+      "streakStart": "2026-05-29",
+      "streakEnd": "2026-06-07",
+      "currentStreak": 2,
+      "hasLeft": false,
+      "joinStr": "30.01.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-01-30",
+      "lastJoinKey": "2026-11-28",
+      "last7": 4,
+      "rankCurr": 43,
+      "rankPrev": 41
     },
     {
       "name": "~ Jakob Stadler",
@@ -858,66 +900,24 @@
       "joinKey": "2026-08-06",
       "lastJoinKey": "2026-08-06",
       "last7": 10,
-      "rankCurr": 41,
-      "rankPrev": 41
-    },
-    {
-      "name": "~ Jan",
-      "posts": 425,
-      "iaPosts": 11,
-      "daysAgo": 0,
-      "ppw": 9.4,
-      "memDays": 315,
-      "streak": 10,
-      "streakStart": "2026-05-29",
-      "streakEnd": "2026-06-07",
-      "currentStreak": 2,
-      "hasLeft": false,
-      "joinStr": "30.01.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-01-30",
-      "lastJoinKey": "2026-11-28",
-      "last7": 4,
       "rankCurr": 42,
-      "rankPrev": 40
-    },
-    {
-      "name": "~ Ben",
-      "posts": 422,
-      "iaPosts": 5,
-      "daysAgo": 2,
-      "ppw": 9.8,
-      "memDays": 300,
-      "streak": 9,
-      "streakStart": "2026-07-28",
-      "streakEnd": "2026-08-05",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "14.02.26",
-      "lastStr": "09.12.26",
-      "lastKey": "2026-12-09",
-      "joinKey": "2026-02-14",
-      "lastJoinKey": "2026-11-07",
-      "last7": 6,
-      "rankCurr": 43,
       "rankPrev": 42
     },
     {
       "name": "~ António Pacheco",
-      "posts": 422,
+      "posts": 424,
       "iaPosts": 7,
-      "daysAgo": 1,
-      "ppw": 15.2,
+      "daysAgo": 0,
+      "ppw": 15.3,
       "memDays": 194,
       "streak": 18,
       "streakStart": "2026-06-01",
       "streakEnd": "2026-06-18",
-      "currentStreak": 3,
+      "currentStreak": 4,
       "hasLeft": false,
       "joinStr": "31.05.26",
-      "lastStr": "10.12.26",
-      "lastKey": "2026-12-10",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
       "joinKey": "2026-05-31",
       "lastJoinKey": "2026-05-31",
       "last7": 8,
@@ -926,10 +926,10 @@
     },
     {
       "name": "Alex Thesling",
-      "posts": 415,
+      "posts": 418,
       "iaPosts": 9,
       "daysAgo": 0,
-      "ppw": 13.4,
+      "ppw": 13.5,
       "memDays": 217,
       "streak": 5,
       "streakStart": "2026-09-17",
@@ -989,10 +989,10 @@
     },
     {
       "name": "~ Louis Pauli",
-      "posts": 401,
+      "posts": 403,
       "iaPosts": 5,
       "daysAgo": 0,
-      "ppw": 13.2,
+      "ppw": 13.3,
       "memDays": 212,
       "streak": 13,
       "streakStart": "2026-08-04",
@@ -1073,7 +1073,7 @@
     },
     {
       "name": "~ Leo",
-      "posts": 377,
+      "posts": 379,
       "iaPosts": 19,
       "daysAgo": 0,
       "ppw": 8.6,
@@ -1156,6 +1156,48 @@
       "rankPrev": 53
     },
     {
+      "name": "~ Tim Traut",
+      "posts": 363,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 23.1,
+      "memDays": 110,
+      "streak": 13,
+      "streakStart": "2026-09-03",
+      "streakEnd": "2026-09-15",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "23.08.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-08-23",
+      "lastJoinKey": "2026-08-23",
+      "last7": 25,
+      "rankCurr": 60,
+      "rankPrev": 66
+    },
+    {
+      "name": "~ Donald Kirste",
+      "posts": 361,
+      "iaPosts": 15,
+      "daysAgo": 0,
+      "ppw": 12.1,
+      "memDays": 209,
+      "streak": 12,
+      "streakStart": "2026-08-05",
+      "streakEnd": "2026-08-16",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "16.05.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-05-16",
+      "lastJoinKey": "2026-05-16",
+      "last7": 6,
+      "rankCurr": 56,
+      "rankPrev": 54
+    },
+    {
       "name": "~ Nils",
       "posts": 360,
       "iaPosts": 1,
@@ -1196,48 +1238,6 @@
       "last7": 11,
       "rankCurr": 58,
       "rankPrev": 59
-    },
-    {
-      "name": "~ Donald Kirste",
-      "posts": 360,
-      "iaPosts": 15,
-      "daysAgo": 5,
-      "ppw": 12.1,
-      "memDays": 209,
-      "streak": 12,
-      "streakStart": "2026-08-05",
-      "streakEnd": "2026-08-16",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "16.05.26",
-      "lastStr": "06.12.26",
-      "lastKey": "2026-12-06",
-      "joinKey": "2026-05-16",
-      "lastJoinKey": "2026-05-16",
-      "last7": 6,
-      "rankCurr": 56,
-      "rankPrev": 54
-    },
-    {
-      "name": "~ Tim Traut",
-      "posts": 360,
-      "iaPosts": 0,
-      "daysAgo": 0,
-      "ppw": 22.9,
-      "memDays": 110,
-      "streak": 13,
-      "streakStart": "2026-09-03",
-      "streakEnd": "2026-09-15",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "23.08.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-08-23",
-      "lastJoinKey": "2026-08-23",
-      "last7": 25,
-      "rankCurr": 60,
-      "rankPrev": 66
     },
     {
       "name": "~ Jonas S.",
@@ -1451,19 +1451,19 @@
     },
     {
       "name": "~ Laurens",
-      "posts": 323,
+      "posts": 324,
       "iaPosts": 0,
-      "daysAgo": 6,
+      "daysAgo": 0,
       "ppw": 13.4,
       "memDays": 169,
       "streak": 8,
       "streakStart": "2026-07-07",
       "streakEnd": "2026-07-14",
-      "currentStreak": 0,
+      "currentStreak": 1,
       "hasLeft": false,
       "joinStr": "25.06.26",
-      "lastStr": "05.12.26",
-      "lastKey": "2026-12-05",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
       "joinKey": "2026-06-25",
       "lastJoinKey": "2026-07-05",
       "last7": 5,
@@ -1618,6 +1618,27 @@
       "rankPrev": 75
     },
     {
+      "name": "~ Lara",
+      "posts": 288,
+      "iaPosts": 5,
+      "daysAgo": 0,
+      "ppw": 6.7,
+      "memDays": 300,
+      "streak": 8,
+      "streakStart": "2026-09-08",
+      "streakEnd": "2026-09-15",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "14.02.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-02-14",
+      "lastJoinKey": "2026-02-14",
+      "last7": 3,
+      "rankCurr": 79,
+      "rankPrev": 78
+    },
+    {
       "name": "~ Caspar",
       "posts": 288,
       "iaPosts": 0,
@@ -1637,27 +1658,6 @@
       "last7": 4,
       "rankCurr": 76,
       "rankPrev": 76
-    },
-    {
-      "name": "~ Lara",
-      "posts": 286,
-      "iaPosts": 5,
-      "daysAgo": 0,
-      "ppw": 6.7,
-      "memDays": 300,
-      "streak": 8,
-      "streakStart": "2026-09-08",
-      "streakEnd": "2026-09-15",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "14.02.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-02-14",
-      "lastJoinKey": "2026-02-14",
-      "last7": 3,
-      "rankCurr": 79,
-      "rankPrev": 78
     },
     {
       "name": "~ Max🦕",
@@ -1723,29 +1723,29 @@
       "rankPrev": 81
     },
     {
-      "name": "~ Lutz Meyersieck",
-      "posts": 280,
+      "name": "~ Schmelle Melle🤘🏻",
+      "posts": 281,
       "iaPosts": 0,
-      "daysAgo": 6,
-      "ppw": 14.1,
-      "memDays": 139,
-      "streak": 7,
-      "streakStart": "2026-08-24",
-      "streakEnd": "2026-08-30",
-      "currentStreak": 0,
+      "daysAgo": 0,
+      "ppw": 8.5,
+      "memDays": 231,
+      "streak": 11,
+      "streakStart": "2026-10-14",
+      "streakEnd": "2026-10-24",
+      "currentStreak": 1,
       "hasLeft": false,
-      "joinStr": "25.07.26",
-      "lastStr": "05.12.26",
-      "lastKey": "2026-12-05",
-      "joinKey": "2026-07-25",
-      "lastJoinKey": "2026-07-25",
-      "last7": 7,
-      "rankCurr": 82,
-      "rankPrev": 84
+      "joinStr": "24.04.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-04-24",
+      "lastJoinKey": "2026-04-24",
+      "last7": 15,
+      "rankCurr": 85,
+      "rankPrev": 87
     },
     {
       "name": "~ Roel Stohr",
-      "posts": 279,
+      "posts": 280,
       "iaPosts": 0,
       "daysAgo": 0,
       "ppw": 13.5,
@@ -1765,25 +1765,25 @@
       "rankPrev": 85
     },
     {
-      "name": "~ Schmelle Melle🤘🏻",
-      "posts": 278,
+      "name": "~ Lutz Meyersieck",
+      "posts": 280,
       "iaPosts": 0,
-      "daysAgo": 3,
-      "ppw": 8.4,
-      "memDays": 231,
-      "streak": 11,
-      "streakStart": "2026-10-14",
-      "streakEnd": "2026-10-24",
+      "daysAgo": 6,
+      "ppw": 14.1,
+      "memDays": 139,
+      "streak": 7,
+      "streakStart": "2026-08-24",
+      "streakEnd": "2026-08-30",
       "currentStreak": 0,
       "hasLeft": false,
-      "joinStr": "24.04.26",
-      "lastStr": "08.12.26",
-      "lastKey": "2026-12-08",
-      "joinKey": "2026-04-24",
-      "lastJoinKey": "2026-04-24",
-      "last7": 15,
-      "rankCurr": 85,
-      "rankPrev": 87
+      "joinStr": "25.07.26",
+      "lastStr": "05.12.26",
+      "lastKey": "2026-12-05",
+      "joinKey": "2026-07-25",
+      "lastJoinKey": "2026-07-25",
+      "last7": 7,
+      "rankCurr": 82,
+      "rankPrev": 84
     },
     {
       "name": "~ Jonas M K.",
@@ -1829,7 +1829,7 @@
     },
     {
       "name": "~ Elias L",
-      "posts": 272,
+      "posts": 273,
       "iaPosts": 0,
       "daysAgo": 0,
       "ppw": 18,
@@ -1891,6 +1891,27 @@
       "rankPrev": 86
     },
     {
+      "name": "~ Tim",
+      "posts": 265,
+      "iaPosts": 14,
+      "daysAgo": 0,
+      "ppw": 6.1,
+      "memDays": 303,
+      "streak": 6,
+      "streakStart": "2026-08-12",
+      "streakEnd": "2026-08-17",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "11.02.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-02-11",
+      "lastJoinKey": "2026-10-23",
+      "last7": 12,
+      "rankCurr": 92,
+      "rankPrev": 98
+    },
+    {
       "name": "AFB",
       "posts": 265,
       "iaPosts": 0,
@@ -1913,19 +1934,19 @@
     },
     {
       "name": "~ Maxi",
-      "posts": 264,
+      "posts": 265,
       "iaPosts": 17,
-      "daysAgo": 2,
-      "ppw": 6.9,
+      "daysAgo": 0,
+      "ppw": 7,
       "memDays": 266,
       "streak": 4,
       "streakStart": "2026-04-15",
       "streakEnd": "2026-04-18",
-      "currentStreak": 0,
+      "currentStreak": 1,
       "hasLeft": false,
       "joinStr": "20.03.26",
-      "lastStr": "09.12.26",
-      "lastKey": "2026-12-09",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
       "joinKey": "2026-03-20",
       "lastJoinKey": "2026-11-07",
       "last7": 13,
@@ -1973,27 +1994,6 @@
       "last7": 7,
       "rankCurr": 94,
       "rankPrev": 94
-    },
-    {
-      "name": "~ Tim",
-      "posts": 260,
-      "iaPosts": 11,
-      "daysAgo": 7,
-      "ppw": 6,
-      "memDays": 303,
-      "streak": 6,
-      "streakStart": "2026-08-12",
-      "streakEnd": "2026-08-17",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "11.02.26",
-      "lastStr": "04.12.26",
-      "lastKey": "2026-12-04",
-      "joinKey": "2026-02-11",
-      "lastJoinKey": "2026-10-23",
-      "last7": 12,
-      "rankCurr": 92,
-      "rankPrev": 98
     },
     {
       "name": "~ Julian",
@@ -2249,10 +2249,10 @@
     },
     {
       "name": "~ Leosch",
-      "posts": 236,
-      "iaPosts": 19,
+      "posts": 239,
+      "iaPosts": 21,
       "daysAgo": 0,
-      "ppw": 48.6,
+      "ppw": 49.2,
       "memDays": 34,
       "streak": 18,
       "streakStart": "2026-11-24",
@@ -2291,7 +2291,7 @@
     },
     {
       "name": "~ Tom",
-      "posts": 233,
+      "posts": 234,
       "iaPosts": 0,
       "daysAgo": 0,
       "ppw": 5.3,
@@ -2626,6 +2626,27 @@
       "rankPrev": 130
     },
     {
+      "name": "~ Paul K.",
+      "posts": 208,
+      "iaPosts": 8,
+      "daysAgo": 0,
+      "ppw": 6.5,
+      "memDays": 225,
+      "streak": 6,
+      "streakStart": "2026-05-29",
+      "streakEnd": "2026-06-03",
+      "currentStreak": 2,
+      "hasLeft": false,
+      "joinStr": "30.04.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-04-30",
+      "lastJoinKey": "2026-04-30",
+      "last7": 14,
+      "rankCurr": 127,
+      "rankPrev": 133
+    },
+    {
       "name": "~ Luggi",
       "posts": 208,
       "iaPosts": 0,
@@ -2645,27 +2666,6 @@
       "last7": 0,
       "rankCurr": 122,
       "rankPrev": 121
-    },
-    {
-      "name": "~ Paul K.",
-      "posts": 207,
-      "iaPosts": 8,
-      "daysAgo": 1,
-      "ppw": 6.4,
-      "memDays": 225,
-      "streak": 6,
-      "streakStart": "2026-05-29",
-      "streakEnd": "2026-06-03",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "30.04.26",
-      "lastStr": "10.12.26",
-      "lastKey": "2026-12-10",
-      "joinKey": "2026-04-30",
-      "lastJoinKey": "2026-04-30",
-      "last7": 14,
-      "rankCurr": 127,
-      "rankPrev": 133
     },
     {
       "name": "~ Verena 💕",
@@ -3026,7 +3026,7 @@
     },
     {
       "name": "~ João Rodrigues",
-      "posts": 182,
+      "posts": 183,
       "iaPosts": 1,
       "daysAgo": 0,
       "ppw": 7.3,
@@ -3193,6 +3193,27 @@
       "rankPrev": 150
     },
     {
+      "name": "~ Markus WhITe",
+      "posts": 175,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 9.1,
+      "memDays": 134,
+      "streak": 18,
+      "streakStart": "2026-08-03",
+      "streakEnd": "2026-08-20",
+      "currentStreak": 3,
+      "hasLeft": false,
+      "joinStr": "30.07.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-07-30",
+      "lastJoinKey": "2026-07-30",
+      "last7": 6,
+      "rankCurr": 156,
+      "rankPrev": 161
+    },
+    {
       "name": "~ Tom☆♤",
       "posts": 175,
       "iaPosts": 1,
@@ -3233,27 +3254,6 @@
       "last7": 56,
       "rankCurr": 154,
       "rankPrev": 224
-    },
-    {
-      "name": "~ Markus WhITe",
-      "posts": 174,
-      "iaPosts": 0,
-      "daysAgo": 0,
-      "ppw": 9.1,
-      "memDays": 134,
-      "streak": 18,
-      "streakStart": "2026-08-03",
-      "streakEnd": "2026-08-20",
-      "currentStreak": 3,
-      "hasLeft": false,
-      "joinStr": "30.07.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-07-30",
-      "lastJoinKey": "2026-07-30",
-      "last7": 6,
-      "rankCurr": 156,
-      "rankPrev": 161
     },
     {
       "name": "~ Gogi",
@@ -3376,7 +3376,7 @@
       "lastStr": "11.12.26",
       "lastKey": "2026-12-11",
       "joinKey": "2026-02-06",
-      "lastJoinKey": "2026-07-30",
+      "lastJoinKey": "2026-12-11",
       "last7": 1,
       "rankCurr": 161,
       "rankPrev": 158
@@ -3613,6 +3613,27 @@
       "rankPrev": 172
     },
     {
+      "name": "~ Olli",
+      "posts": 151,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 3.6,
+      "memDays": 293,
+      "streak": 5,
+      "streakStart": "2026-07-31",
+      "streakEnd": "2026-08-04",
+      "currentStreak": 2,
+      "hasLeft": false,
+      "joinStr": "21.02.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-02-21",
+      "lastJoinKey": "2026-09-25",
+      "last7": 3,
+      "rankCurr": 176,
+      "rankPrev": 177
+    },
+    {
       "name": "~ Jo☔",
       "posts": 151,
       "iaPosts": 0,
@@ -3653,27 +3674,6 @@
       "last7": 1,
       "rankCurr": 171,
       "rankPrev": 168
-    },
-    {
-      "name": "~ Olli",
-      "posts": 150,
-      "iaPosts": 0,
-      "daysAgo": 0,
-      "ppw": 3.6,
-      "memDays": 293,
-      "streak": 5,
-      "streakStart": "2026-07-31",
-      "streakEnd": "2026-08-04",
-      "currentStreak": 2,
-      "hasLeft": false,
-      "joinStr": "21.02.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-02-21",
-      "lastJoinKey": "2026-09-25",
-      "last7": 3,
-      "rankCurr": 176,
-      "rankPrev": 177
     },
     {
       "name": "~ Philip",
@@ -3802,6 +3802,27 @@
       "rankPrev": 186
     },
     {
+      "name": "~ Denis",
+      "posts": 144,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 3.3,
+      "memDays": 302,
+      "streak": 5,
+      "streakStart": "2026-08-19",
+      "streakEnd": "2026-08-23",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "12.02.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-02-12",
+      "lastJoinKey": "2026-09-28",
+      "last7": 1,
+      "rankCurr": 182,
+      "rankPrev": 178
+    },
+    {
       "name": "~ Birdie✨",
       "posts": 144,
       "iaPosts": 0,
@@ -3844,25 +3865,25 @@
       "rankPrev": 186
     },
     {
-      "name": "~ Denis",
+      "name": "~ Sibbe 🐸",
       "posts": 143,
-      "iaPosts": 0,
+      "iaPosts": 1,
       "daysAgo": 0,
-      "ppw": 3.3,
-      "memDays": 302,
-      "streak": 5,
-      "streakStart": "2026-08-19",
-      "streakEnd": "2026-08-23",
-      "currentStreak": 1,
+      "ppw": 9.2,
+      "memDays": 109,
+      "streak": 4,
+      "streakStart": "2026-10-21",
+      "streakEnd": "2026-10-24",
+      "currentStreak": 3,
       "hasLeft": false,
-      "joinStr": "12.02.26",
+      "joinStr": "24.08.26",
       "lastStr": "11.12.26",
       "lastKey": "2026-12-11",
-      "joinKey": "2026-02-12",
-      "lastJoinKey": "2026-09-28",
-      "last7": 1,
-      "rankCurr": 182,
-      "rankPrev": 178
+      "joinKey": "2026-08-24",
+      "lastJoinKey": "2026-08-24",
+      "last7": 7,
+      "rankCurr": 193,
+      "rankPrev": 198
     },
     {
       "name": "~ hanna",
@@ -3884,27 +3905,6 @@
       "last7": 1,
       "rankCurr": 182,
       "rankPrev": 178
-    },
-    {
-      "name": "~ Sibbe 🐸",
-      "posts": 142,
-      "iaPosts": 1,
-      "daysAgo": 0,
-      "ppw": 9.1,
-      "memDays": 109,
-      "streak": 4,
-      "streakStart": "2026-10-21",
-      "streakEnd": "2026-10-24",
-      "currentStreak": 3,
-      "hasLeft": false,
-      "joinStr": "24.08.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-08-24",
-      "lastJoinKey": "2026-08-24",
-      "last7": 7,
-      "rankCurr": 193,
-      "rankPrev": 198
     },
     {
       "name": "~ Simi",
@@ -4180,6 +4180,27 @@
       "rankPrev": 202
     },
     {
+      "name": "~ Laurin",
+      "posts": 134,
+      "iaPosts": 3,
+      "daysAgo": 0,
+      "ppw": 3.3,
+      "memDays": 287,
+      "streak": 5,
+      "streakStart": "2026-10-05",
+      "streakEnd": "2026-10-09",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "27.02.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-02-27",
+      "lastJoinKey": "2026-07-16",
+      "last7": 3,
+      "rankCurr": 199,
+      "rankPrev": 196
+    },
+    {
       "name": "~ Carlo",
       "posts": 133,
       "iaPosts": 4,
@@ -4220,27 +4241,6 @@
       "last7": 0,
       "rankCurr": 199,
       "rankPrev": 193
-    },
-    {
-      "name": "~ Laurin",
-      "posts": 133,
-      "iaPosts": 3,
-      "daysAgo": 5,
-      "ppw": 3.2,
-      "memDays": 287,
-      "streak": 5,
-      "streakStart": "2026-10-05",
-      "streakEnd": "2026-10-09",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "27.02.26",
-      "lastStr": "06.12.26",
-      "lastKey": "2026-12-06",
-      "joinKey": "2026-02-27",
-      "lastJoinKey": "2026-07-16",
-      "last7": 3,
-      "rankCurr": 199,
-      "rankPrev": 196
     },
     {
       "name": "~ Tobi",
@@ -4475,7 +4475,7 @@
     },
     {
       "name": "~ Patrick",
-      "posts": 124,
+      "posts": 125,
       "iaPosts": 0,
       "daysAgo": 0,
       "ppw": 3.1,
@@ -4789,6 +4789,27 @@
       "rankPrev": 220
     },
     {
+      "name": "~ Joschka",
+      "posts": 116,
+      "iaPosts": 6,
+      "daysAgo": 0,
+      "ppw": 3.2,
+      "memDays": 252,
+      "streak": 3,
+      "streakStart": "2026-07-23",
+      "streakEnd": "2026-07-25",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "03.04.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-04-03",
+      "lastJoinKey": "2026-04-03",
+      "last7": 9,
+      "rankCurr": 230,
+      "rankPrev": 239
+    },
+    {
       "name": "~ Flo Erlacher",
       "posts": 116,
       "iaPosts": 0,
@@ -4808,27 +4829,6 @@
       "last7": 3,
       "rankCurr": 229,
       "rankPrev": 226
-    },
-    {
-      "name": "~ Joschka",
-      "posts": 115,
-      "iaPosts": 6,
-      "daysAgo": 6,
-      "ppw": 3.2,
-      "memDays": 252,
-      "streak": 3,
-      "streakStart": "2026-07-23",
-      "streakEnd": "2026-07-25",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "03.04.26",
-      "lastStr": "05.12.26",
-      "lastKey": "2026-12-05",
-      "joinKey": "2026-04-03",
-      "lastJoinKey": "2026-04-03",
-      "last7": 9,
-      "rankCurr": 230,
-      "rankPrev": 239
     },
     {
       "name": "~ Timo",
@@ -5104,6 +5104,27 @@
       "rankPrev": 247
     },
     {
+      "name": "~ Karl",
+      "posts": 108,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 2.4,
+      "memDays": 316,
+      "streak": 6,
+      "streakStart": "2026-10-29",
+      "streakEnd": "2026-11-03",
+      "currentStreak": 2,
+      "hasLeft": false,
+      "joinStr": "29.01.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-01-29",
+      "lastJoinKey": "2026-09-21",
+      "last7": 5,
+      "rankCurr": 249,
+      "rankPrev": 251
+    },
+    {
       "name": "~ Justin",
       "posts": 108,
       "iaPosts": 0,
@@ -5125,41 +5146,20 @@
       "rankPrev": 235
     },
     {
-      "name": "~ Karl",
-      "posts": 107,
-      "iaPosts": 0,
-      "daysAgo": 1,
-      "ppw": 2.4,
-      "memDays": 316,
-      "streak": 6,
-      "streakStart": "2026-10-29",
-      "streakEnd": "2026-11-03",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "29.01.26",
-      "lastStr": "10.12.26",
-      "lastKey": "2026-12-10",
-      "joinKey": "2026-01-29",
-      "lastJoinKey": "2026-09-21",
-      "last7": 5,
-      "rankCurr": 249,
-      "rankPrev": 251
-    },
-    {
       "name": "~ Philipp S.",
-      "posts": 107,
+      "posts": 108,
       "iaPosts": 0,
-      "daysAgo": 6,
-      "ppw": 6.7,
+      "daysAgo": 0,
+      "ppw": 6.8,
       "memDays": 111,
       "streak": 4,
       "streakStart": "2026-08-30",
       "streakEnd": "2026-09-02",
-      "currentStreak": 0,
+      "currentStreak": 1,
       "hasLeft": false,
       "joinStr": "22.08.26",
-      "lastStr": "05.12.26",
-      "lastKey": "2026-12-05",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
       "joinKey": "2026-08-22",
       "lastJoinKey": "2026-08-22",
       "last7": 6,
@@ -5251,6 +5251,27 @@
       "rankPrev": 249
     },
     {
+      "name": "~ Timi😁",
+      "posts": 105,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 35,
+      "memDays": 21,
+      "streak": 3,
+      "streakStart": "2026-11-20",
+      "streakEnd": "2026-11-22",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "20.11.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-11-20",
+      "lastJoinKey": "2026-11-20",
+      "last7": 16,
+      "rankCurr": 268,
+      "rankPrev": 304
+    },
+    {
       "name": "~ Jona",
       "posts": 104,
       "iaPosts": 2,
@@ -5294,45 +5315,24 @@
     },
     {
       "name": "~ Kilian",
-      "posts": 103,
+      "posts": 104,
       "iaPosts": 0,
-      "daysAgo": 2,
-      "ppw": 3.2,
+      "daysAgo": 0,
+      "ppw": 3.3,
       "memDays": 224,
       "streak": 7,
       "streakStart": "2026-07-29",
       "streakEnd": "2026-08-04",
-      "currentStreak": 0,
+      "currentStreak": 1,
       "hasLeft": false,
       "joinStr": "01.05.26",
-      "lastStr": "09.12.26",
-      "lastKey": "2026-12-09",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
       "joinKey": "2026-05-01",
       "lastJoinKey": "2026-09-25",
       "last7": 2,
       "rankCurr": 260,
       "rankPrev": 261
-    },
-    {
-      "name": "~ Timi😁",
-      "posts": 102,
-      "iaPosts": 0,
-      "daysAgo": 0,
-      "ppw": 34,
-      "memDays": 21,
-      "streak": 3,
-      "streakStart": "2026-11-20",
-      "streakEnd": "2026-11-22",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "20.11.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-11-20",
-      "lastJoinKey": "2026-11-20",
-      "last7": 16,
-      "rankCurr": 268,
-      "rankPrev": 305
     },
     {
       "name": "~ Luca K",
@@ -5392,7 +5392,7 @@
       "lastStr": "05.12.26",
       "lastKey": "2026-12-05",
       "joinKey": "2026-02-14",
-      "lastJoinKey": "2026-10-30",
+      "lastJoinKey": "2026-12-11",
       "last7": 3,
       "rankCurr": 254,
       "rankPrev": 255
@@ -5503,6 +5503,27 @@
       "rankPrev": 258
     },
     {
+      "name": "~ Louis",
+      "posts": 95,
+      "iaPosts": 2,
+      "daysAgo": 0,
+      "ppw": 2.2,
+      "memDays": 302,
+      "streak": 3,
+      "streakStart": "2026-02-12",
+      "streakEnd": "2026-02-14",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "12.02.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-02-12",
+      "lastJoinKey": "2026-11-28",
+      "last7": 14,
+      "rankCurr": 278,
+      "rankPrev": 309
+    },
+    {
       "name": "~ Julien",
       "posts": 95,
       "iaPosts": 0,
@@ -5564,27 +5585,6 @@
       "last7": 5,
       "rankCurr": 270,
       "rankPrev": 283
-    },
-    {
-      "name": "~ Louis",
-      "posts": 94,
-      "iaPosts": 2,
-      "daysAgo": 0,
-      "ppw": 2.2,
-      "memDays": 302,
-      "streak": 3,
-      "streakStart": "2026-02-12",
-      "streakEnd": "2026-02-14",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "12.02.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-02-12",
-      "lastJoinKey": "2026-11-28",
-      "last7": 14,
-      "rankCurr": 278,
-      "rankPrev": 310
     },
     {
       "name": "~ Franz Bird 🕊️",
@@ -5877,8 +5877,8 @@
       "joinKey": "2026-02-03",
       "lastJoinKey": "2026-09-02",
       "last7": 3,
-      "rankCurr": 295,
-      "rankPrev": 294
+      "rankCurr": 294,
+      "rankPrev": 293
     },
     {
       "name": "~ Jule",
@@ -5919,8 +5919,8 @@
       "joinKey": "2026-08-22",
       "lastJoinKey": "2026-08-22",
       "last7": 6,
-      "rankCurr": 290,
-      "rankPrev": 294
+      "rankCurr": 289,
+      "rankPrev": 293
     },
     {
       "name": "~ Sebastiaan",
@@ -5940,8 +5940,8 @@
       "joinKey": "2026-01-24",
       "lastJoinKey": "2026-08-18",
       "last7": 4,
-      "rankCurr": 297,
-      "rankPrev": 298
+      "rankCurr": 296,
+      "rankPrev": 297
     },
     {
       "name": "~ Leo Fenner",
@@ -5965,27 +5965,6 @@
       "rankPrev": 275
     },
     {
-      "name": "~ Ben.",
-      "posts": 88,
-      "iaPosts": 1,
-      "daysAgo": 8,
-      "ppw": 2.7,
-      "memDays": 228,
-      "streak": 10,
-      "streakStart": "2026-09-16",
-      "streakEnd": "2026-09-25",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "27.04.26",
-      "lastStr": "03.12.26",
-      "lastKey": "2026-12-03",
-      "joinKey": "2026-04-27",
-      "lastJoinKey": "2026-11-28",
-      "last7": 4,
-      "rankCurr": 278,
-      "rankPrev": 287
-    },
-    {
       "name": "Paula Englert",
       "posts": 87,
       "iaPosts": 1,
@@ -6003,7 +5982,7 @@
       "joinKey": "2026-01-28",
       "lastJoinKey": "2026-01-28",
       "last7": 0,
-      "rankCurr": 286,
+      "rankCurr": 285,
       "rankPrev": 278
     },
     {
@@ -6024,7 +6003,7 @@
       "joinKey": "2026-03-21",
       "lastJoinKey": "2026-05-04",
       "last7": 0,
-      "rankCurr": 283,
+      "rankCurr": 282,
       "rankPrev": 275
     },
     {
@@ -6045,7 +6024,7 @@
       "joinKey": "2026-03-31",
       "lastJoinKey": "2026-09-07",
       "last7": 1,
-      "rankCurr": 283,
+      "rankCurr": 282,
       "rankPrev": 278
     },
     {
@@ -6066,7 +6045,7 @@
       "joinKey": "2026-05-14",
       "lastJoinKey": "2026-05-14",
       "last7": 0,
-      "rankCurr": 283,
+      "rankCurr": 282,
       "rankPrev": 275
     },
     {
@@ -6087,7 +6066,7 @@
       "joinKey": "2026-04-17",
       "lastJoinKey": "2026-04-17",
       "last7": 0,
-      "rankCurr": 286,
+      "rankCurr": 285,
       "rankPrev": 278
     },
     {
@@ -6108,8 +6087,29 @@
       "joinKey": "2026-05-13",
       "lastJoinKey": "2026-09-13",
       "last7": 2,
-      "rankCurr": 286,
+      "rankCurr": 285,
       "rankPrev": 287
+    },
+    {
+      "name": "~ Etienne Hörnchen",
+      "posts": 86,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 3.6,
+      "memDays": 168,
+      "streak": 3,
+      "streakStart": "2026-07-30",
+      "streakEnd": "2026-08-01",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "26.06.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-06-26",
+      "lastJoinKey": "2026-06-26",
+      "last7": 0,
+      "rankCurr": 289,
+      "rankPrev": 283
     },
     {
       "name": "~ Franziska Meier",
@@ -6129,8 +6129,8 @@
       "joinKey": "2026-08-15",
       "lastJoinKey": "2026-08-15",
       "last7": 12,
-      "rankCurr": 286,
-      "rankPrev": 310
+      "rankCurr": 285,
+      "rankPrev": 309
     },
     {
       "name": "~ Karuso",
@@ -6150,8 +6150,8 @@
       "joinKey": "2026-08-29",
       "lastJoinKey": "2026-08-29",
       "last7": 4,
-      "rankCurr": 293,
-      "rankPrev": 292
+      "rankCurr": 292,
+      "rankPrev": 291
     },
     {
       "name": "~ Schorschi",
@@ -6171,28 +6171,7 @@
       "joinKey": "2026-03-13",
       "lastJoinKey": "2026-03-13",
       "last7": 0,
-      "rankCurr": 290,
-      "rankPrev": 283
-    },
-    {
-      "name": "~ Etienne Hörnchen",
-      "posts": 85,
-      "iaPosts": 0,
-      "daysAgo": 20,
-      "ppw": 3.5,
-      "memDays": 168,
-      "streak": 3,
-      "streakStart": "2026-07-30",
-      "streakEnd": "2026-08-01",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "26.06.26",
-      "lastStr": "21.11.26",
-      "lastKey": "2026-11-21",
-      "joinKey": "2026-06-26",
-      "lastJoinKey": "2026-06-26",
-      "last7": 0,
-      "rankCurr": 290,
+      "rankCurr": 289,
       "rankPrev": 283
     },
     {
@@ -6213,8 +6192,29 @@
       "joinKey": "2026-02-06",
       "lastJoinKey": "2026-10-17",
       "last7": 0,
-      "rankCurr": 293,
+      "rankCurr": 292,
       "rankPrev": 287
+    },
+    {
+      "name": "Cashew the nut",
+      "posts": 83,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 1.9,
+      "memDays": 303,
+      "streak": 4,
+      "streakStart": "2026-02-11",
+      "streakEnd": "2026-02-14",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "11.02.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-02-11",
+      "lastJoinKey": "2026-12-11",
+      "last7": 0,
+      "rankCurr": 296,
+      "rankPrev": 290
     },
     {
       "name": "~ Manu",
@@ -6234,8 +6234,8 @@
       "joinKey": "2026-02-20",
       "lastJoinKey": "2026-11-29",
       "last7": 4,
-      "rankCurr": 297,
-      "rankPrev": 298
+      "rankCurr": 296,
+      "rankPrev": 297
     },
     {
       "name": "~ Susi",
@@ -6255,29 +6255,8 @@
       "joinKey": "2026-05-31",
       "lastJoinKey": "2026-05-31",
       "last7": 0,
-      "rankCurr": 295,
-      "rankPrev": 290
-    },
-    {
-      "name": "~ Dash",
-      "posts": 81,
-      "iaPosts": 0,
-      "daysAgo": 181,
-      "ppw": 1.9,
-      "memDays": 303,
-      "streak": 4,
-      "streakStart": "2026-02-11",
-      "streakEnd": "2026-02-14",
-      "currentStreak": 0,
-      "hasLeft": true,
-      "joinStr": "11.02.26",
-      "lastStr": "13.06.26",
-      "lastKey": "2026-06-13",
-      "joinKey": "2026-02-11",
-      "lastJoinKey": "2026-02-11",
-      "last7": 0,
-      "rankCurr": 297,
-      "rankPrev": 291
+      "rankCurr": 294,
+      "rankPrev": 289
     },
     {
       "name": "~ Ilija Krtalic",
@@ -6297,8 +6276,8 @@
       "joinKey": "2026-04-17",
       "lastJoinKey": "2026-04-17",
       "last7": 0,
-      "rankCurr": 300,
-      "rankPrev": 292
+      "rankCurr": 299,
+      "rankPrev": 291
     },
     {
       "name": "~ lennart",
@@ -6318,8 +6297,8 @@
       "joinKey": "2026-07-20",
       "lastJoinKey": "2026-07-20",
       "last7": 1,
-      "rankCurr": 300,
-      "rankPrev": 294
+      "rankCurr": 299,
+      "rankPrev": 293
     },
     {
       "name": "~ Juan",
@@ -6339,8 +6318,8 @@
       "joinKey": "2026-03-22",
       "lastJoinKey": "2026-03-22",
       "last7": 8,
-      "rankCurr": 324,
-      "rankPrev": 345
+      "rankCurr": 323,
+      "rankPrev": 344
     },
     {
       "name": "~ 7ules",
@@ -6360,8 +6339,8 @@
       "joinKey": "2026-06-20",
       "lastJoinKey": "2026-06-20",
       "last7": 0,
-      "rankCurr": 302,
-      "rankPrev": 294
+      "rankCurr": 301,
+      "rankPrev": 293
     },
     {
       "name": "~ Tim Hagemann",
@@ -6381,8 +6360,8 @@
       "joinKey": "2026-07-30",
       "lastJoinKey": "2026-07-30",
       "last7": 1,
-      "rankCurr": 303,
-      "rankPrev": 298
+      "rankCurr": 302,
+      "rankPrev": 297
     },
     {
       "name": "~ Tobias",
@@ -6402,8 +6381,8 @@
       "joinKey": "2026-02-14",
       "lastJoinKey": "2026-07-11",
       "last7": 0,
-      "rankCurr": 306,
-      "rankPrev": 302
+      "rankCurr": 305,
+      "rankPrev": 301
     },
     {
       "name": "~ Fabio",
@@ -6423,8 +6402,8 @@
       "joinKey": "2026-02-21",
       "lastJoinKey": "2026-02-21",
       "last7": 0,
-      "rankCurr": 304,
-      "rankPrev": 298
+      "rankCurr": 303,
+      "rankPrev": 297
     },
     {
       "name": "~ Valentin Klepsch",
@@ -6444,8 +6423,8 @@
       "joinKey": "2026-09-05",
       "lastJoinKey": "2026-10-09",
       "last7": 6,
-      "rankCurr": 304,
-      "rankPrev": 319
+      "rankCurr": 303,
+      "rankPrev": 318
     },
     {
       "name": "~ Grant",
@@ -6465,8 +6444,8 @@
       "joinKey": "2026-02-07",
       "lastJoinKey": "2026-02-07",
       "last7": 0,
-      "rankCurr": 306,
-      "rankPrev": 302
+      "rankCurr": 305,
+      "rankPrev": 301
     },
     {
       "name": "~ Oli",
@@ -6486,8 +6465,8 @@
       "joinKey": "2026-03-06",
       "lastJoinKey": "2026-10-24",
       "last7": 0,
-      "rankCurr": 306,
-      "rankPrev": 302
+      "rankCurr": 305,
+      "rankPrev": 301
     },
     {
       "name": "~ Mo G 🍻",
@@ -6507,8 +6486,8 @@
       "joinKey": "2026-04-19",
       "lastJoinKey": "2026-04-19",
       "last7": 3,
-      "rankCurr": 306,
-      "rankPrev": 313
+      "rankCurr": 305,
+      "rankPrev": 312
     },
     {
       "name": "~ Schwanni",
@@ -6528,8 +6507,8 @@
       "joinKey": "2026-04-25",
       "lastJoinKey": "2026-04-25",
       "last7": 1,
-      "rankCurr": 306,
-      "rankPrev": 305
+      "rankCurr": 305,
+      "rankPrev": 304
     },
     {
       "name": "~ Diego",
@@ -6549,8 +6528,8 @@
       "joinKey": "2026-04-27",
       "lastJoinKey": "2026-04-27",
       "last7": 3,
-      "rankCurr": 306,
-      "rankPrev": 313
+      "rankCurr": 305,
+      "rankPrev": 312
     },
     {
       "name": "~ Ugne Gabriele",
@@ -6570,8 +6549,8 @@
       "joinKey": "2026-03-02",
       "lastJoinKey": "2026-03-02",
       "last7": 0,
-      "rankCurr": 312,
-      "rankPrev": 305
+      "rankCurr": 311,
+      "rankPrev": 304
     },
     {
       "name": "~ Maxi+",
@@ -6591,8 +6570,8 @@
       "joinKey": "2026-03-25",
       "lastJoinKey": "2026-03-25",
       "last7": 0,
-      "rankCurr": 312,
-      "rankPrev": 305
+      "rankCurr": 311,
+      "rankPrev": 304
     },
     {
       "name": "~ Felix!",
@@ -6612,8 +6591,8 @@
       "joinKey": "2026-04-19",
       "lastJoinKey": "2026-04-19",
       "last7": 0,
-      "rankCurr": 312,
-      "rankPrev": 305
+      "rankCurr": 311,
+      "rankPrev": 304
     },
     {
       "name": "~ Mia",
@@ -6633,8 +6612,8 @@
       "joinKey": "2026-04-25",
       "lastJoinKey": "2026-04-25",
       "last7": 1,
-      "rankCurr": 324,
-      "rankPrev": 321
+      "rankCurr": 323,
+      "rankPrev": 320
     },
     {
       "name": "~ DomKes",
@@ -6654,8 +6633,8 @@
       "joinKey": "2026-08-14",
       "lastJoinKey": "2026-08-14",
       "last7": 10,
-      "rankCurr": 312,
-      "rankPrev": 338
+      "rankCurr": 311,
+      "rankPrev": 337
     },
     {
       "name": "~ Charriz Dominique",
@@ -6675,8 +6654,8 @@
       "joinKey": "2026-09-17",
       "lastJoinKey": "2026-09-17",
       "last7": 1,
-      "rankCurr": 316,
-      "rankPrev": 313
+      "rankCurr": 315,
+      "rankPrev": 312
     },
     {
       "name": "~ Lagu",
@@ -6696,8 +6675,8 @@
       "joinKey": "2026-08-15",
       "lastJoinKey": "2026-08-15",
       "last7": 0,
-      "rankCurr": 316,
-      "rankPrev": 310
+      "rankCurr": 315,
+      "rankPrev": 309
     },
     {
       "name": "~ Martin S.",
@@ -6717,8 +6696,8 @@
       "joinKey": "2026-02-21",
       "lastJoinKey": "2026-02-21",
       "last7": 0,
-      "rankCurr": 318,
-      "rankPrev": 313
+      "rankCurr": 317,
+      "rankPrev": 312
     },
     {
       "name": "~ clara",
@@ -6738,8 +6717,8 @@
       "joinKey": "2026-09-03",
       "lastJoinKey": "2026-09-03",
       "last7": 9,
-      "rankCurr": 319,
-      "rankPrev": 345
+      "rankCurr": 318,
+      "rankPrev": 344
     },
     {
       "name": "Marco",
@@ -6759,8 +6738,8 @@
       "joinKey": "2026-02-06",
       "lastJoinKey": "2026-02-06",
       "last7": 0,
-      "rankCurr": 319,
-      "rankPrev": 317
+      "rankCurr": 318,
+      "rankPrev": 316
     },
     {
       "name": "~ Leon",
@@ -6780,8 +6759,8 @@
       "joinKey": "2026-02-14",
       "lastJoinKey": "2026-11-20",
       "last7": 3,
-      "rankCurr": 324,
-      "rankPrev": 331
+      "rankCurr": 323,
+      "rankPrev": 330
     },
     {
       "name": "~ M.ChodosFigueiredo",
@@ -6801,8 +6780,8 @@
       "joinKey": "2026-02-13",
       "lastJoinKey": "2026-02-13",
       "last7": 0,
-      "rankCurr": 319,
-      "rankPrev": 317
+      "rankCurr": 318,
+      "rankPrev": 316
     },
     {
       "name": "~ Gabriel Ostolaza",
@@ -6822,8 +6801,8 @@
       "joinKey": "2026-03-18",
       "lastJoinKey": "2026-03-18",
       "last7": 2,
-      "rankCurr": 319,
-      "rankPrev": 321
+      "rankCurr": 318,
+      "rankPrev": 320
     },
     {
       "name": "~ Jürgen",
@@ -6843,8 +6822,8 @@
       "joinKey": "2026-05-29",
       "lastJoinKey": "2026-05-29",
       "last7": 2,
-      "rankCurr": 319,
-      "rankPrev": 321
+      "rankCurr": 318,
+      "rankPrev": 320
     },
     {
       "name": "~ Angelina",
@@ -6864,8 +6843,8 @@
       "joinKey": "2026-06-19",
       "lastJoinKey": "2026-06-19",
       "last7": 0,
-      "rankCurr": 324,
-      "rankPrev": 319
+      "rankCurr": 323,
+      "rankPrev": 318
     },
     {
       "name": "~ Luca 😶‍🌫️",
@@ -6885,8 +6864,8 @@
       "joinKey": "2026-10-16",
       "lastJoinKey": "2026-10-16",
       "last7": 5,
-      "rankCurr": 329,
-      "rankPrev": 338
+      "rankCurr": 328,
+      "rankPrev": 337
     },
     {
       "name": "~ Erasmus",
@@ -6906,8 +6885,29 @@
       "joinKey": "2026-08-20",
       "lastJoinKey": "2026-08-20",
       "last7": 3,
-      "rankCurr": 324,
-      "rankPrev": 331
+      "rankCurr": 323,
+      "rankPrev": 330
+    },
+    {
+      "name": "~ Susi 🖤",
+      "posts": 71,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 6,
+      "memDays": 83,
+      "streak": 5,
+      "streakStart": "2026-10-08",
+      "streakEnd": "2026-10-12",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "19.09.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-09-19",
+      "lastJoinKey": "2026-09-19",
+      "last7": 1,
+      "rankCurr": 328,
+      "rankPrev": 327
     },
     {
       "name": "~ Marc G.",
@@ -6927,8 +6927,8 @@
       "joinKey": "2026-02-11",
       "lastJoinKey": "2026-02-11",
       "last7": 0,
-      "rankCurr": 329,
-      "rankPrev": 321
+      "rankCurr": 328,
+      "rankPrev": 320
     },
     {
       "name": "~ Maximilian Schäfer",
@@ -6948,8 +6948,8 @@
       "joinKey": "2026-05-15",
       "lastJoinKey": "2026-05-15",
       "last7": 1,
-      "rankCurr": 329,
-      "rankPrev": 328
+      "rankCurr": 328,
+      "rankPrev": 327
     },
     {
       "name": "~ Clara",
@@ -6969,8 +6969,8 @@
       "joinKey": "2026-06-03",
       "lastJoinKey": "2026-07-17",
       "last7": 0,
-      "rankCurr": 329,
-      "rankPrev": 321
+      "rankCurr": 328,
+      "rankPrev": 320
     },
     {
       "name": "~ Mado",
@@ -6990,8 +6990,8 @@
       "joinKey": "2026-07-14",
       "lastJoinKey": "2026-07-14",
       "last7": 0,
-      "rankCurr": 329,
-      "rankPrev": 321
+      "rankCurr": 328,
+      "rankPrev": 320
     },
     {
       "name": "~ Lars Wollbrink",
@@ -7011,29 +7011,8 @@
       "joinKey": "2026-07-26",
       "lastJoinKey": "2026-07-26",
       "last7": 0,
-      "rankCurr": 329,
-      "rankPrev": 321
-    },
-    {
-      "name": "~ Susi 🖤",
-      "posts": 70,
-      "iaPosts": 0,
-      "daysAgo": 10,
-      "ppw": 5.9,
-      "memDays": 83,
-      "streak": 5,
-      "streakStart": "2026-10-08",
-      "streakEnd": "2026-10-12",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "19.09.26",
-      "lastStr": "01.12.26",
-      "lastKey": "2026-12-01",
-      "joinKey": "2026-09-19",
-      "lastJoinKey": "2026-09-19",
-      "last7": 1,
-      "rankCurr": 329,
-      "rankPrev": 328
+      "rankCurr": 328,
+      "rankPrev": 320
     },
     {
       "name": "~ Patrick T",
@@ -7053,8 +7032,8 @@
       "joinKey": "2026-09-25",
       "lastJoinKey": "2026-09-25",
       "last7": 1,
-      "rankCurr": 329,
-      "rankPrev": 328
+      "rankCurr": 328,
+      "rankPrev": 327
     },
     {
       "name": "~ Eric",
@@ -7074,8 +7053,8 @@
       "joinKey": "2026-02-26",
       "lastJoinKey": "2026-07-17",
       "last7": 2,
-      "rankCurr": 342,
-      "rankPrev": 342
+      "rankCurr": 341,
+      "rankPrev": 341
     },
     {
       "name": "~ Elisa Fontanella",
@@ -7095,8 +7074,8 @@
       "joinKey": "2026-04-30",
       "lastJoinKey": "2026-04-30",
       "last7": 0,
-      "rankCurr": 337,
-      "rankPrev": 331
+      "rankCurr": 336,
+      "rankPrev": 330
     },
     {
       "name": "~ Sanderlei",
@@ -7116,8 +7095,8 @@
       "joinKey": "2026-07-12",
       "lastJoinKey": "2026-07-12",
       "last7": 0,
-      "rankCurr": 337,
-      "rankPrev": 331
+      "rankCurr": 336,
+      "rankPrev": 330
     },
     {
       "name": "~ Kluger",
@@ -7137,8 +7116,8 @@
       "joinKey": "2026-07-19",
       "lastJoinKey": "2026-07-19",
       "last7": 1,
-      "rankCurr": 337,
-      "rankPrev": 335
+      "rankCurr": 336,
+      "rankPrev": 334
     },
     {
       "name": "~ Oliver",
@@ -7158,7 +7137,7 @@
       "joinKey": "2026-09-13",
       "lastJoinKey": "2026-09-13",
       "last7": 5,
-      "rankCurr": 380,
+      "rankCurr": 379,
       "rankPrev": 406
     },
     {
@@ -7179,8 +7158,8 @@
       "joinKey": "2026-03-18",
       "lastJoinKey": "2026-12-06",
       "last7": 1,
-      "rankCurr": 340,
-      "rankPrev": 336
+      "rankCurr": 339,
+      "rankPrev": 335
     },
     {
       "name": "~ Frankie",
@@ -7200,8 +7179,8 @@
       "joinKey": "2026-06-09",
       "lastJoinKey": "2026-06-09",
       "last7": 2,
-      "rankCurr": 340,
-      "rankPrev": 338
+      "rankCurr": 339,
+      "rankPrev": 337
     },
     {
       "name": "~ felix",
@@ -7221,8 +7200,8 @@
       "joinKey": "2026-07-19",
       "lastJoinKey": "2026-07-19",
       "last7": 5,
-      "rankCurr": 344,
-      "rankPrev": 356
+      "rankCurr": 343,
+      "rankPrev": 355
     },
     {
       "name": "~ Robert",
@@ -7242,8 +7221,8 @@
       "joinKey": "2026-06-03",
       "lastJoinKey": "2026-11-06",
       "last7": 0,
-      "rankCurr": 342,
-      "rankPrev": 336
+      "rankCurr": 341,
+      "rankPrev": 335
     },
     {
       "name": "~ André",
@@ -7263,8 +7242,8 @@
       "joinKey": "2026-04-03",
       "lastJoinKey": "2026-07-02",
       "last7": 0,
-      "rankCurr": 344,
-      "rankPrev": 338
+      "rankCurr": 343,
+      "rankPrev": 337
     },
     {
       "name": "~ Schober",
@@ -7284,8 +7263,8 @@
       "joinKey": "2026-08-15",
       "lastJoinKey": "2026-10-03",
       "last7": 6,
-      "rankCurr": 344,
-      "rankPrev": 362
+      "rankCurr": 343,
+      "rankPrev": 361
     },
     {
       "name": "~ Constantin A.E.R.",
@@ -7305,8 +7284,8 @@
       "joinKey": "2026-09-14",
       "lastJoinKey": "2026-09-14",
       "last7": 2,
-      "rankCurr": 344,
-      "rankPrev": 345
+      "rankCurr": 343,
+      "rankPrev": 344
     },
     {
       "name": "~ Tristan",
@@ -7326,8 +7305,8 @@
       "joinKey": "2026-02-14",
       "lastJoinKey": "2026-10-30",
       "last7": 0,
-      "rankCurr": 348,
-      "rankPrev": 342
+      "rankCurr": 347,
+      "rankPrev": 341
     },
     {
       "name": "~ Pedro",
@@ -7347,8 +7326,8 @@
       "joinKey": "2026-04-04",
       "lastJoinKey": "2026-04-04",
       "last7": 0,
-      "rankCurr": 348,
-      "rankPrev": 342
+      "rankCurr": 347,
+      "rankPrev": 341
     },
     {
       "name": "~ Matze",
@@ -7368,8 +7347,8 @@
       "joinKey": "2026-04-25",
       "lastJoinKey": "2026-09-05",
       "last7": 1,
-      "rankCurr": 348,
-      "rankPrev": 345
+      "rankCurr": 347,
+      "rankPrev": 344
     },
     {
       "name": "~ .",
@@ -7389,8 +7368,8 @@
       "joinKey": "2026-05-17",
       "lastJoinKey": "2026-11-07",
       "last7": 1,
-      "rankCurr": 348,
-      "rankPrev": 345
+      "rankCurr": 347,
+      "rankPrev": 344
     },
     {
       "name": "Björn",
@@ -7410,8 +7389,8 @@
       "joinKey": "2026-01-29",
       "lastJoinKey": "2026-01-29",
       "last7": 1,
-      "rankCurr": 352,
-      "rankPrev": 350
+      "rankCurr": 351,
+      "rankPrev": 349
     },
     {
       "name": "~ Luis Neumann",
@@ -7431,8 +7410,8 @@
       "joinKey": "2026-04-25",
       "lastJoinKey": "2026-04-25",
       "last7": 3,
-      "rankCurr": 352,
-      "rankPrev": 356
+      "rankCurr": 351,
+      "rankPrev": 355
     },
     {
       "name": "~ M",
@@ -7452,8 +7431,8 @@
       "joinKey": "2026-04-19",
       "lastJoinKey": "2026-11-11",
       "last7": 0,
-      "rankCurr": 354,
-      "rankPrev": 350
+      "rankCurr": 353,
+      "rankPrev": 349
     },
     {
       "name": "~ Leon H.",
@@ -7473,8 +7452,8 @@
       "joinKey": "2026-05-09",
       "lastJoinKey": "2026-05-09",
       "last7": 2,
-      "rankCurr": 354,
-      "rankPrev": 356
+      "rankCurr": 353,
+      "rankPrev": 355
     },
     {
       "name": "~ Lionel",
@@ -7494,8 +7473,8 @@
       "joinKey": "2026-06-02",
       "lastJoinKey": "2026-06-02",
       "last7": 0,
-      "rankCurr": 354,
-      "rankPrev": 350
+      "rankCurr": 353,
+      "rankPrev": 349
     },
     {
       "name": "~ Julio C.",
@@ -7515,8 +7494,8 @@
       "joinKey": "2026-02-06",
       "lastJoinKey": "2026-02-06",
       "last7": 0,
-      "rankCurr": 357,
-      "rankPrev": 353
+      "rankCurr": 356,
+      "rankPrev": 352
     },
     {
       "name": "~ Fion",
@@ -7536,8 +7515,8 @@
       "joinKey": "2026-04-10",
       "lastJoinKey": "2026-04-10",
       "last7": 0,
-      "rankCurr": 357,
-      "rankPrev": 353
+      "rankCurr": 356,
+      "rankPrev": 352
     },
     {
       "name": "~ Johannes Mahl",
@@ -7557,8 +7536,29 @@
       "joinKey": "2026-05-31",
       "lastJoinKey": "2026-05-31",
       "last7": 0,
-      "rankCurr": 357,
-      "rankPrev": 353
+      "rankCurr": 356,
+      "rankPrev": 352
+    },
+    {
+      "name": "~ Stefan",
+      "posts": 60,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 1.8,
+      "memDays": 237,
+      "streak": 3,
+      "streakStart": "2026-04-26",
+      "streakEnd": "2026-04-28",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "18.04.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-04-18",
+      "lastJoinKey": "2026-12-11",
+      "last7": 0,
+      "rankCurr": 362,
+      "rankPrev": 361
     },
     {
       "name": "~ Sebastiao Pires da Silva",
@@ -7578,8 +7578,8 @@
       "joinKey": "2026-05-15",
       "lastJoinKey": "2026-05-15",
       "last7": 0,
-      "rankCurr": 360,
-      "rankPrev": 356
+      "rankCurr": 359,
+      "rankPrev": 355
     },
     {
       "name": "~ Jonas P.",
@@ -7599,8 +7599,8 @@
       "joinKey": "2026-05-16",
       "lastJoinKey": "2026-05-16",
       "last7": 0,
-      "rankCurr": 360,
-      "rankPrev": 356
+      "rankCurr": 359,
+      "rankPrev": 355
     },
     {
       "name": "~ Luke",
@@ -7620,8 +7620,8 @@
       "joinKey": "2026-07-17",
       "lastJoinKey": "2026-07-17",
       "last7": 0,
-      "rankCurr": 360,
-      "rankPrev": 356
+      "rankCurr": 359,
+      "rankPrev": 355
     },
     {
       "name": "~ Max Menz",
@@ -7641,8 +7641,29 @@
       "joinKey": "2026-08-17",
       "lastJoinKey": "2026-08-17",
       "last7": 5,
-      "rankCurr": 363,
-      "rankPrev": 381
+      "rankCurr": 362,
+      "rankPrev": 380
+    },
+    {
+      "name": "~ Inès",
+      "posts": 60,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 6.9,
+      "memDays": 61,
+      "streak": 7,
+      "streakStart": "2026-10-13",
+      "streakEnd": "2026-10-19",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "11.10.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-10-11",
+      "lastJoinKey": "2026-10-11",
+      "last7": 1,
+      "rankCurr": 362,
+      "rankPrev": 365
     },
     {
       "name": "~ Johann",
@@ -7662,29 +7683,8 @@
       "joinKey": "2026-02-11",
       "lastJoinKey": "2026-09-30",
       "last7": 0,
-      "rankCurr": 363,
-      "rankPrev": 362
-    },
-    {
-      "name": "~ Stefan",
-      "posts": 59,
-      "iaPosts": 0,
-      "daysAgo": 71,
-      "ppw": 1.7,
-      "memDays": 237,
-      "streak": 3,
-      "streakStart": "2026-04-26",
-      "streakEnd": "2026-04-28",
-      "currentStreak": 0,
-      "hasLeft": true,
-      "joinStr": "18.04.26",
-      "lastStr": "01.10.26",
-      "lastKey": "2026-10-01",
-      "joinKey": "2026-04-18",
-      "lastJoinKey": "2026-12-06",
-      "last7": 0,
-      "rankCurr": 363,
-      "rankPrev": 362
+      "rankCurr": 362,
+      "rankPrev": 361
     },
     {
       "name": "~ Mario",
@@ -7704,8 +7704,8 @@
       "joinKey": "2026-05-01",
       "lastJoinKey": "2026-11-11",
       "last7": 1,
-      "rankCurr": 363,
-      "rankPrev": 366
+      "rankCurr": 362,
+      "rankPrev": 365
     },
     {
       "name": "~ Nicolas",
@@ -7725,8 +7725,8 @@
       "joinKey": "2026-05-22",
       "lastJoinKey": "2026-09-14",
       "last7": 0,
-      "rankCurr": 363,
-      "rankPrev": 362
+      "rankCurr": 362,
+      "rankPrev": 361
     },
     {
       "name": "~ angelina",
@@ -7746,29 +7746,8 @@
       "joinKey": "2026-05-23",
       "lastJoinKey": "2026-05-23",
       "last7": 1,
-      "rankCurr": 380,
-      "rankPrev": 381
-    },
-    {
-      "name": "~ Inès",
-      "posts": 59,
-      "iaPosts": 0,
-      "daysAgo": 6,
-      "ppw": 6.8,
-      "memDays": 61,
-      "streak": 7,
-      "streakStart": "2026-10-13",
-      "streakEnd": "2026-10-19",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "11.10.26",
-      "lastStr": "05.12.26",
-      "lastKey": "2026-12-05",
-      "joinKey": "2026-10-11",
-      "lastJoinKey": "2026-10-11",
-      "last7": 1,
-      "rankCurr": 363,
-      "rankPrev": 366
+      "rankCurr": 379,
+      "rankPrev": 380
     },
     {
       "name": "~ Kacper",
@@ -7788,7 +7767,7 @@
       "joinKey": "2026-10-30",
       "lastJoinKey": "2026-10-30",
       "last7": 11,
-      "rankCurr": 393,
+      "rankCurr": 392,
       "rankPrev": 450
     },
     {
@@ -7809,8 +7788,8 @@
       "joinKey": "2026-02-06",
       "lastJoinKey": "2026-08-05",
       "last7": 0,
-      "rankCurr": 369,
-      "rankPrev": 366
+      "rankCurr": 368,
+      "rankPrev": 365
     },
     {
       "name": "~ charly",
@@ -7830,8 +7809,8 @@
       "joinKey": "2026-02-24",
       "lastJoinKey": "2026-02-24",
       "last7": 0,
-      "rankCurr": 369,
-      "rankPrev": 366
+      "rankCurr": 368,
+      "rankPrev": 365
     },
     {
       "name": "~ Pauline",
@@ -7851,8 +7830,8 @@
       "joinKey": "2026-03-19",
       "lastJoinKey": "2026-03-19",
       "last7": 0,
-      "rankCurr": 369,
-      "rankPrev": 366
+      "rankCurr": 368,
+      "rankPrev": 365
     },
     {
       "name": "~ Guilherme Fontoura",
@@ -7872,8 +7851,8 @@
       "joinKey": "2026-05-23",
       "lastJoinKey": "2026-05-23",
       "last7": 4,
-      "rankCurr": 373,
-      "rankPrev": 390
+      "rankCurr": 372,
+      "rankPrev": 389
     },
     {
       "name": "~ moe",
@@ -7893,8 +7872,8 @@
       "joinKey": "2026-07-24",
       "lastJoinKey": "2026-07-24",
       "last7": 0,
-      "rankCurr": 369,
-      "rankPrev": 366
+      "rankCurr": 368,
+      "rankPrev": 365
     },
     {
       "name": "~ Oskar",
@@ -7914,8 +7893,8 @@
       "joinKey": "2026-04-17",
       "lastJoinKey": "2026-10-12",
       "last7": 0,
-      "rankCurr": 373,
-      "rankPrev": 372
+      "rankCurr": 372,
+      "rankPrev": 371
     },
     {
       "name": "~ Vasco Amaral",
@@ -7935,8 +7914,8 @@
       "joinKey": "2026-05-24",
       "lastJoinKey": "2026-05-24",
       "last7": 0,
-      "rankCurr": 373,
-      "rankPrev": 372
+      "rankCurr": 372,
+      "rankPrev": 371
     },
     {
       "name": "~ Jonas Detterböck",
@@ -7956,8 +7935,8 @@
       "joinKey": "2026-06-06",
       "lastJoinKey": "2026-06-06",
       "last7": 0,
-      "rankCurr": 373,
-      "rankPrev": 372
+      "rankCurr": 372,
+      "rankPrev": 371
     },
     {
       "name": "~ Kili",
@@ -7977,8 +7956,8 @@
       "joinKey": "2026-03-03",
       "lastJoinKey": "2026-08-28",
       "last7": 2,
-      "rankCurr": 377,
-      "rankPrev": 381
+      "rankCurr": 376,
+      "rankPrev": 380
     },
     {
       "name": "~ Antje Fischer",
@@ -7998,8 +7977,8 @@
       "joinKey": "2026-03-21",
       "lastJoinKey": "2026-03-21",
       "last7": 0,
-      "rankCurr": 377,
-      "rankPrev": 375
+      "rankCurr": 376,
+      "rankPrev": 374
     },
     {
       "name": "~ Luca Schikowski",
@@ -8019,8 +7998,50 @@
       "joinKey": "2026-03-26",
       "lastJoinKey": "2026-03-26",
       "last7": 0,
-      "rankCurr": 377,
-      "rankPrev": 375
+      "rankCurr": 376,
+      "rankPrev": 374
+    },
+    {
+      "name": "~ Malz Verstappen",
+      "posts": 56,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 3.3,
+      "memDays": 120,
+      "streak": 3,
+      "streakStart": "2026-08-13",
+      "streakEnd": "2026-08-15",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "13.08.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-08-13",
+      "lastJoinKey": "2026-08-13",
+      "last7": 2,
+      "rankCurr": 392,
+      "rankPrev": 405
+    },
+    {
+      "name": "~ Alex Eri",
+      "posts": 56,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 12.6,
+      "memDays": 31,
+      "streak": 6,
+      "streakStart": "2026-12-06",
+      "streakEnd": "2026-12-11",
+      "currentStreak": 6,
+      "hasLeft": false,
+      "joinStr": "10.11.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-11-10",
+      "lastJoinKey": "2026-11-10",
+      "last7": 2,
+      "rankCurr": 561,
+      "rankPrev": 569
     },
     {
       "name": "Malte",
@@ -8040,8 +8061,8 @@
       "joinKey": "2026-02-13",
       "lastJoinKey": "2026-02-13",
       "last7": 0,
-      "rankCurr": 380,
-      "rankPrev": 377
+      "rankCurr": 379,
+      "rankPrev": 376
     },
     {
       "name": "~ Francisco Mascarenhas",
@@ -8061,8 +8082,8 @@
       "joinKey": "2026-04-04",
       "lastJoinKey": "2026-04-04",
       "last7": 1,
-      "rankCurr": 380,
-      "rankPrev": 381
+      "rankCurr": 379,
+      "rankPrev": 380
     },
     {
       "name": "~ Jannis",
@@ -8082,8 +8103,8 @@
       "joinKey": "2026-04-11",
       "lastJoinKey": "2026-10-09",
       "last7": 0,
-      "rankCurr": 380,
-      "rankPrev": 377
+      "rankCurr": 379,
+      "rankPrev": 376
     },
     {
       "name": "~ Floko",
@@ -8103,8 +8124,8 @@
       "joinKey": "2026-06-21",
       "lastJoinKey": "2026-06-21",
       "last7": 0,
-      "rankCurr": 380,
-      "rankPrev": 377
+      "rankCurr": 379,
+      "rankPrev": 376
     },
     {
       "name": "~ Robbert",
@@ -8124,8 +8145,8 @@
       "joinKey": "2026-07-05",
       "lastJoinKey": "2026-07-05",
       "last7": 0,
-      "rankCurr": 380,
-      "rankPrev": 377
+      "rankCurr": 379,
+      "rankPrev": 376
     },
     {
       "name": "~ Clyde",
@@ -8145,8 +8166,8 @@
       "joinKey": "2026-07-15",
       "lastJoinKey": "2026-07-15",
       "last7": 1,
-      "rankCurr": 380,
-      "rankPrev": 381
+      "rankCurr": 379,
+      "rankPrev": 380
     },
     {
       "name": "~ Jan-Niklas",
@@ -8166,29 +8187,8 @@
       "joinKey": "2026-07-31",
       "lastJoinKey": "2026-07-31",
       "last7": 0,
-      "rankCurr": 393,
-      "rankPrev": 390
-    },
-    {
-      "name": "~ Alex Eri",
-      "posts": 55,
-      "iaPosts": 0,
-      "daysAgo": 0,
-      "ppw": 12.4,
-      "memDays": 31,
-      "streak": 6,
-      "streakStart": "2026-12-06",
-      "streakEnd": "2026-12-11",
-      "currentStreak": 6,
-      "hasLeft": false,
-      "joinStr": "10.11.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-11-10",
-      "lastJoinKey": "2026-11-10",
-      "last7": 2,
-      "rankCurr": 561,
-      "rankPrev": 569
+      "rankCurr": 392,
+      "rankPrev": 389
     },
     {
       "name": "~ Simeon🧜‍♂️",
@@ -8208,8 +8208,8 @@
       "joinKey": "2026-02-25",
       "lastJoinKey": "2026-02-25",
       "last7": 0,
-      "rankCurr": 388,
-      "rankPrev": 381
+      "rankCurr": 387,
+      "rankPrev": 380
     },
     {
       "name": "~ luisa",
@@ -8229,8 +8229,8 @@
       "joinKey": "2026-03-04",
       "lastJoinKey": "2026-03-04",
       "last7": 0,
-      "rankCurr": 388,
-      "rankPrev": 381
+      "rankCurr": 387,
+      "rankPrev": 380
     },
     {
       "name": "~ Enno",
@@ -8250,8 +8250,8 @@
       "joinKey": "2026-04-11",
       "lastJoinKey": "2026-04-11",
       "last7": 0,
-      "rankCurr": 388,
-      "rankPrev": 381
+      "rankCurr": 387,
+      "rankPrev": 380
     },
     {
       "name": "~ Salvador Mendes",
@@ -8271,8 +8271,8 @@
       "joinKey": "2026-05-31",
       "lastJoinKey": "2026-05-31",
       "last7": 0,
-      "rankCurr": 388,
-      "rankPrev": 381
+      "rankCurr": 387,
+      "rankPrev": 380
     },
     {
       "name": "~ Emilia",
@@ -8292,8 +8292,8 @@
       "joinKey": "2026-06-16",
       "lastJoinKey": "2026-06-16",
       "last7": 1,
-      "rankCurr": 388,
-      "rankPrev": 390
+      "rankCurr": 387,
+      "rankPrev": 389
     },
     {
       "name": "~ Felix Reichel",
@@ -8313,8 +8313,8 @@
       "joinKey": "2026-07-11",
       "lastJoinKey": "2026-07-11",
       "last7": 0,
-      "rankCurr": 393,
-      "rankPrev": 390
+      "rankCurr": 392,
+      "rankPrev": 389
     },
     {
       "name": "~ Josh 🐢",
@@ -8334,8 +8334,8 @@
       "joinKey": "2026-07-08",
       "lastJoinKey": "2026-07-08",
       "last7": 1,
-      "rankCurr": 393,
-      "rankPrev": 399
+      "rankCurr": 392,
+      "rankPrev": 398
     },
     {
       "name": "~ Daniel S",
@@ -8418,8 +8418,8 @@
       "joinKey": "2026-01-30",
       "lastJoinKey": "2026-01-30",
       "last7": 0,
-      "rankCurr": 393,
-      "rankPrev": 390
+      "rankCurr": 392,
+      "rankPrev": 389
     },
     {
       "name": "Luca Grossmann",
@@ -8439,8 +8439,8 @@
       "joinKey": "2026-02-12",
       "lastJoinKey": "2026-02-12",
       "last7": 0,
-      "rankCurr": 393,
-      "rankPrev": 390
+      "rankCurr": 392,
+      "rankPrev": 389
     },
     {
       "name": "~ Amma🔨",
@@ -8460,8 +8460,8 @@
       "joinKey": "2026-04-07",
       "lastJoinKey": "2026-04-07",
       "last7": 0,
-      "rankCurr": 393,
-      "rankPrev": 390
+      "rankCurr": 392,
+      "rankPrev": 389
     },
     {
       "name": "~ Alexander",
@@ -8481,8 +8481,8 @@
       "joinKey": "2026-04-25",
       "lastJoinKey": "2026-04-25",
       "last7": 0,
-      "rankCurr": 393,
-      "rankPrev": 390
+      "rankCurr": 392,
+      "rankPrev": 389
     },
     {
       "name": "~ Niels Heid",
@@ -8502,8 +8502,8 @@
       "joinKey": "2026-10-23",
       "lastJoinKey": "2026-10-23",
       "last7": 0,
-      "rankCurr": 393,
-      "rankPrev": 390
+      "rankCurr": 392,
+      "rankPrev": 389
     },
     {
       "name": "~ philipp",
@@ -8524,7 +8524,7 @@
       "lastJoinKey": "2026-05-27",
       "last7": 0,
       "rankCurr": 402,
-      "rankPrev": 399
+      "rankPrev": 398
     },
     {
       "name": "~ LL",
@@ -8545,7 +8545,7 @@
       "lastJoinKey": "2026-04-07",
       "last7": 0,
       "rankCurr": 402,
-      "rankPrev": 399
+      "rankPrev": 398
     },
     {
       "name": "~ Shayan Rashgin",
@@ -8566,7 +8566,7 @@
       "lastJoinKey": "2026-05-01",
       "last7": 0,
       "rankCurr": 402,
-      "rankPrev": 399
+      "rankPrev": 398
     },
     {
       "name": "~ Aron Mosblech",
@@ -8587,7 +8587,7 @@
       "lastJoinKey": "2026-08-19",
       "last7": 0,
       "rankCurr": 402,
-      "rankPrev": 399
+      "rankPrev": 398
     },
     {
       "name": "Max Kurth",
@@ -8608,7 +8608,7 @@
       "lastJoinKey": "2026-10-31",
       "last7": 0,
       "rankCurr": 402,
-      "rankPrev": 399
+      "rankPrev": 398
     },
     {
       "name": "~ Mathias",
@@ -8629,7 +8629,7 @@
       "lastJoinKey": "2026-11-11",
       "last7": 0,
       "rankCurr": 402,
-      "rankPrev": 399
+      "rankPrev": 398
     },
     {
       "name": "~ Dennis",
@@ -9787,6 +9787,27 @@
       "rankPrev": 458
     },
     {
+      "name": "~ Adrian Blumenthal",
+      "posts": 41,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 2.1,
+      "memDays": 137,
+      "streak": 2,
+      "streakStart": "2026-07-31",
+      "streakEnd": "2026-08-01",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "27.07.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-07-27",
+      "lastJoinKey": "2026-07-27",
+      "last7": 2,
+      "rankCurr": 465,
+      "rankPrev": 473
+    },
+    {
       "name": "~ Alex R***",
       "posts": 40,
       "iaPosts": 0,
@@ -9890,27 +9911,6 @@
       "last7": 0,
       "rankCurr": 465,
       "rankPrev": 458
-    },
-    {
-      "name": "~ Adrian Blumenthal",
-      "posts": 40,
-      "iaPosts": 0,
-      "daysAgo": 6,
-      "ppw": 2,
-      "memDays": 137,
-      "streak": 2,
-      "streakStart": "2026-07-31",
-      "streakEnd": "2026-08-01",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "27.07.26",
-      "lastStr": "05.12.26",
-      "lastKey": "2026-12-05",
-      "joinKey": "2026-07-27",
-      "lastJoinKey": "2026-07-27",
-      "last7": 2,
-      "rankCurr": 465,
-      "rankPrev": 473
     },
     {
       "name": "~ Luke Randolf",
@@ -10354,6 +10354,27 @@
       "rankPrev": 553
     },
     {
+      "name": "~ William Dohnány",
+      "posts": 37,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 14.4,
+      "memDays": 18,
+      "streak": 7,
+      "streakStart": "2026-11-23",
+      "streakEnd": "2026-11-29",
+      "currentStreak": 3,
+      "hasLeft": false,
+      "joinStr": "23.11.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-11-23",
+      "lastJoinKey": "2026-11-23",
+      "last7": 6,
+      "rankCurr": 532,
+      "rankPrev": 574
+    },
+    {
       "name": "~ Maddin",
       "posts": 37,
       "iaPosts": 0,
@@ -10543,27 +10564,6 @@
       "rankPrev": 501
     },
     {
-      "name": "~ William Dohnány",
-      "posts": 36,
-      "iaPosts": 0,
-      "daysAgo": 1,
-      "ppw": 14,
-      "memDays": 18,
-      "streak": 7,
-      "streakStart": "2026-11-23",
-      "streakEnd": "2026-11-29",
-      "currentStreak": 2,
-      "hasLeft": false,
-      "joinStr": "23.11.26",
-      "lastStr": "10.12.26",
-      "lastKey": "2026-12-10",
-      "joinKey": "2026-11-23",
-      "lastJoinKey": "2026-11-23",
-      "last7": 6,
-      "rankCurr": 532,
-      "rankPrev": 574
-    },
-    {
       "name": "~ Marvin",
       "posts": 35,
       "iaPosts": 0,
@@ -10721,12 +10721,12 @@
       "streakStart": "2026-09-03",
       "streakEnd": "2026-09-05",
       "currentStreak": 0,
-      "hasLeft": true,
+      "hasLeft": false,
       "joinStr": "17.03.26",
       "lastStr": "31.10.26",
       "lastKey": "2026-10-31",
       "joinKey": "2026-03-17",
-      "lastJoinKey": "2026-10-24",
+      "lastJoinKey": "2026-12-11",
       "last7": 0,
       "rankCurr": 505,
       "rankPrev": 501
@@ -13441,6 +13441,27 @@
       "rankPrev": 627
     },
     {
+      "name": "~ Tom Bongers",
+      "posts": 21,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 29.4,
+      "memDays": 5,
+      "streak": 3,
+      "streakStart": "2026-12-06",
+      "streakEnd": "2026-12-08",
+      "currentStreak": 2,
+      "hasLeft": false,
+      "joinStr": "06.12.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-12-06",
+      "lastJoinKey": "2026-12-06",
+      "last7": 2,
+      "rankCurr": 1265,
+      "rankPrev": null
+    },
+    {
       "name": "~ Karla",
       "posts": 20,
       "iaPosts": 2,
@@ -13754,27 +13775,6 @@
       "last7": 8,
       "rankCurr": 724,
       "rankPrev": 937
-    },
-    {
-      "name": "~ Tom Bongers",
-      "posts": 20,
-      "iaPosts": 0,
-      "daysAgo": 0,
-      "ppw": 28,
-      "memDays": 5,
-      "streak": 3,
-      "streakStart": "2026-12-06",
-      "streakEnd": "2026-12-08",
-      "currentStreak": 2,
-      "hasLeft": false,
-      "joinStr": "06.12.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-12-06",
-      "lastJoinKey": "2026-12-06",
-      "last7": 2,
-      "rankCurr": 1265,
-      "rankPrev": null
     },
     {
       "name": "~ teo",
@@ -14426,6 +14426,27 @@
       "last7": 6,
       "rankCurr": 701,
       "rankPrev": 836
+    },
+    {
+      "name": "~ Tom-Philip Winter",
+      "posts": 18,
+      "iaPosts": 1,
+      "daysAgo": 0,
+      "ppw": 5.5,
+      "memDays": 23,
+      "streak": 3,
+      "streakStart": "2026-11-18",
+      "streakEnd": "2026-11-20",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "18.11.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-11-18",
+      "lastJoinKey": "2026-11-18",
+      "last7": 2,
+      "rankCurr": 701,
+      "rankPrev": 743
     },
     {
       "name": "~ Tommy",
@@ -15224,27 +15245,6 @@
       "last7": 1,
       "rankCurr": 701,
       "rankPrev": 715
-    },
-    {
-      "name": "~ Tom-Philip Winter",
-      "posts": 16,
-      "iaPosts": 0,
-      "daysAgo": 7,
-      "ppw": 4.9,
-      "memDays": 23,
-      "streak": 3,
-      "streakStart": "2026-11-18",
-      "streakEnd": "2026-11-20",
-      "currentStreak": 0,
-      "hasLeft": false,
-      "joinStr": "18.11.26",
-      "lastStr": "04.12.26",
-      "lastKey": "2026-12-04",
-      "joinKey": "2026-11-18",
-      "lastJoinKey": "2026-11-18",
-      "last7": 2,
-      "rankCurr": 701,
-      "rankPrev": 743
     },
     {
       "name": "~ Daniel Thelen",
@@ -19867,6 +19867,27 @@
       "rankPrev": 1021
     },
     {
+      "name": "~ Teckel",
+      "posts": 8,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 11.2,
+      "memDays": 5,
+      "streak": 2,
+      "streakStart": "2026-12-06",
+      "streakEnd": "2026-12-07",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "06.12.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-12-06",
+      "lastJoinKey": "2026-12-06",
+      "last7": 1,
+      "rankCurr": 1433,
+      "rankPrev": null
+    },
+    {
       "name": "~ Leopold",
       "posts": 8,
       "iaPosts": 0,
@@ -20747,27 +20768,6 @@
       "last7": 0,
       "rankCurr": 945,
       "rankPrev": 937
-    },
-    {
-      "name": "~ Teckel",
-      "posts": 7,
-      "iaPosts": 0,
-      "daysAgo": 0,
-      "ppw": 9.8,
-      "memDays": 5,
-      "streak": 2,
-      "streakStart": "2026-12-06",
-      "streakEnd": "2026-12-07",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "06.12.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-12-06",
-      "lastJoinKey": "2026-12-06",
-      "last7": 1,
-      "rankCurr": 1433,
-      "rankPrev": null
     },
     {
       "name": "Simon",
@@ -22490,6 +22490,27 @@
       "last7": 0,
       "rankCurr": 1025,
       "rankPrev": 1021
+    },
+    {
+      "name": "~ Max Sunke",
+      "posts": 5,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 7,
+      "memDays": 5,
+      "streak": 1,
+      "streakStart": "2026-12-11",
+      "streakEnd": "2026-12-11",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "06.12.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-12-06",
+      "lastJoinKey": "2026-12-06",
+      "last7": 0,
+      "rankCurr": null,
+      "rankPrev": null
     },
     {
       "name": "~ Felipe",
@@ -26708,27 +26729,6 @@
       "lastKey": "2026-12-10",
       "joinKey": "2026-12-05",
       "lastJoinKey": "2026-12-05",
-      "last7": 0,
-      "rankCurr": null,
-      "rankPrev": null
-    },
-    {
-      "name": "~ Max Sunke",
-      "posts": 3,
-      "iaPosts": 0,
-      "daysAgo": 0,
-      "ppw": 4.2,
-      "memDays": 5,
-      "streak": 1,
-      "streakStart": "2026-12-11",
-      "streakEnd": "2026-12-11",
-      "currentStreak": 1,
-      "hasLeft": false,
-      "joinStr": "06.12.26",
-      "lastStr": "11.12.26",
-      "lastKey": "2026-12-11",
-      "joinKey": "2026-12-06",
-      "lastJoinKey": "2026-12-06",
       "last7": 0,
       "rankCurr": null,
       "rankPrev": null
@@ -34231,6 +34231,46 @@
       "rankPrev": null
     },
     {
+      "name": "~ Adam Rebro",
+      "posts": 1,
+      "iaPosts": 0,
+      "daysAgo": 0,
+      "ppw": 7,
+      "memDays": 1,
+      "streak": 1,
+      "streakStart": "2026-12-11",
+      "streakEnd": "2026-12-11",
+      "currentStreak": 1,
+      "hasLeft": false,
+      "joinStr": "11.12.26",
+      "lastStr": "11.12.26",
+      "lastKey": "2026-12-11",
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11",
+      "last7": 0,
+      "rankCurr": null,
+      "rankPrev": null
+    },
+    {
+      "name": "‪+49 1523 2098071‬",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
       "name": "‪+49 179 2932129‬",
       "posts": 0,
       "iaPosts": 0,
@@ -34305,6 +34345,25 @@
       "lastKey": null,
       "joinKey": "2026-12-05",
       "lastJoinKey": "2026-12-05"
+    },
+    {
+      "name": "~ Benne",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
     },
     {
       "name": "~ Carlos",
@@ -34421,6 +34480,25 @@
       "lastJoinKey": "2026-12-06"
     },
     {
+      "name": "~ Iron",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
       "name": "~ Isa",
       "posts": 0,
       "iaPosts": 0,
@@ -34478,6 +34556,44 @@
       "lastJoinKey": "2026-12-09"
     },
     {
+      "name": "~ Joscha",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
+      "name": "~ leo",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 195,
+      "ppw": 0,
+      "memDays": 195,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "30.05.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-05-30",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
       "name": "~ Lukas Artmann",
       "posts": 0,
       "iaPosts": 0,
@@ -34516,6 +34632,82 @@
       "lastJoinKey": "2026-12-05"
     },
     {
+      "name": "~ Marten Höping",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
+      "name": "~ Mathis van Goer",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
+      "name": "~ Matthias Kortüm",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
+      "name": "~ Messi",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
       "name": "~ Michi Schulze Wilmert",
       "posts": 0,
       "iaPosts": 0,
@@ -34533,6 +34725,25 @@
       "lastKey": null,
       "joinKey": "2026-12-09",
       "lastJoinKey": "2026-12-09"
+    },
+    {
+      "name": "~ Mike Hüntemann",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
     },
     {
       "name": "~ Nina:)",
@@ -34571,6 +34782,101 @@
       "lastKey": null,
       "joinKey": "2026-12-07",
       "lastJoinKey": "2026-12-07"
+    },
+    {
+      "name": "~ Stroeti👋🏻",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
+      "name": "~ T.U.",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
+      "name": "~ Thomas Oelerich",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
+      "name": "~ Torben S.",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
+    },
+    {
+      "name": "~ Zander",
+      "posts": 0,
+      "iaPosts": 0,
+      "daysAgo": 1,
+      "ppw": 0,
+      "memDays": 1,
+      "streak": 0,
+      "streakStart": null,
+      "streakEnd": null,
+      "currentStreak": 0,
+      "hasLeft": false,
+      "neverPosted": true,
+      "joinStr": "11.12.26",
+      "lastStr": "–",
+      "lastKey": null,
+      "joinKey": "2026-12-11",
+      "lastJoinKey": "2026-12-11"
     },
     {
       "name": "Joe und Laura vom Höfel",
@@ -34630,8 +34936,8 @@
       "lastJoinKey": "2026-06-18"
     }
   ],
-  "totalPosts": 97831,
-  "postsAccepted": 97831,
-  "counter": 97911,
-  "updated": "11.12.2026, 18:39"
+  "totalPosts": 97922,
+  "postsAccepted": 97922,
+  "counter": 97861,
+  "updated": "11.12.2026, 19:53"
 }
