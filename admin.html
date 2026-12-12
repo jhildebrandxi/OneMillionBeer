@@ -567,6 +567,13 @@ function milestoneDates(daily, ns) {
   keys.forEach(k => { cum += daily[k]; ns.forEach(n => { if (out[n] === null && cum >= n) out[n] = k; }); });
   return out;
 }
+// Milestone day = day of beer #N in the counted beer stream (postEvents), i.e. the same count the dashboard shows.
+// (history.daily counts every photo, so it ran ~2,100 ahead and flagged 100,000 a day too early.)
+function milestoneDatesFromEvents(parsed, ns) {
+  const ev = parsed.postEvents || [], out = {};
+  ns.forEach(n => { const e = ev[n - 1]; out[n] = e ? dayKeyOf(e.ts ? new Date(e.ts) : e.date) : null; });
+  return out;
+}
 // Golden Beers: who posted beer #N (10,000 / 25,000 / … / 100,000 …) in the same order and count the dashboard uses.
 // postEvents holds every counted beer in chat order (after dedupe), so event N-1 is beer #N.
 function goldenBeers(parsed, ns, optout) {
@@ -649,7 +656,7 @@ function buildProfiles(parsed, history) {
     endDate: history.endDate,
     peopleRecord,
     challengeDays: doneDays.map(c => ({ ...c, people: ppl[c.date] || 0, count: (history.daily || {})[c.date] || 0, champs: champs[c.date].names, champCount: champs[c.date].count })),
-    milestones: milestoneDates(history.daily || {}, MS),
+    milestones: milestoneDatesFromEvents(parsed, MS),   // same source as the dashboard count + Golden Beers (history.daily counts raw photos, incl. ignored ones)
     goldenBeers: goldenBeers(parsed, MS, optout),
     upcoming: UPCOMING,
     members: out

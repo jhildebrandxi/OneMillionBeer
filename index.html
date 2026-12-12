@@ -1279,14 +1279,16 @@ async function renderChart(records) {
     setChartRange('all');
 
     const daysSinceStart = Math.max(1, Math.round((new Date(h.endDate) - new Date(h.startDate)) / 86400000) + 1);
-    const avgPerDay = h.totalPosts / daysSinceStart;
+    // counted beers (same number as the headline); history.json counts every photo and runs ~2% higher
+    const totCount = counterTotal || h.totalPosts;
+    const avgPerDay = totCount / daysSinceStart;
     dailyAvgText = avgPerDay.toFixed(1);
 
     // Playful extrapolation: at the current all-time daily average, when do we hit 1,000,000?
     // Rough by design — no attempt to model trend/acceleration, just remaining ÷ current pace.
     const GOAL = 1000000;
-    if (avgPerDay > 0 && h.totalPosts < GOAL) {
-      const daysLeft = (GOAL - h.totalPosts) / avgPerDay;
+    if (avgPerDay > 0 && totCount < GOAL) {
+      const daysLeft = (GOAL - totCount) / avgPerDay;
       const projected = new Date(new Date(h.endDate).getTime() + daysLeft * 86400000);
       const yrs = daysLeft / 365;
       projectedDateText = yrs >= 2
@@ -1300,7 +1302,7 @@ async function renderChart(records) {
       if (winStart >= h.startDate && h.daily) {
         const recent = sumDays(h.daily, winStart, 56) / 56;
         if (recent > 0) {
-          const dl = (GOAL - h.totalPosts) / recent, ry = dl / 365;
+          const dl = (GOAL - totCount) / recent, ry = dl / 365;
           if (Math.abs(ry - yrs) >= 0.3) {
             const pd = new Date(new Date(h.endDate).getTime() + dl * 86400000);
             projectedRecentText = ry >= 2
@@ -1309,7 +1311,7 @@ async function renderChart(records) {
           }
         }
       }
-    } else if (h.totalPosts >= GOAL) {
+    } else if (totCount >= GOAL) {
       projectedDateText = '🎉 1M reached!';
     }
     render();
@@ -1992,7 +1994,7 @@ async function shareDuel() {
 // =====================================================================
 // GUESS THE NUMBER: one question from the real data, a slider, instant reveal. Nothing is stored.
 // =====================================================================
-const QZ = {i: null, bank: null, done: 0, close: 0, answered: false};
+const QZ = {i: null, bank: null, order: null, pos: 0, done: 0, close: 0, answered: false};
 function quizBank() {
   const out = [];
   const H = historyData, R = recordsData;
@@ -2017,17 +2019,77 @@ function quizBank() {
   out.push({id: 'c100', q: 'How many members have posted 100 beers or more?', a: members.filter(m => m.posts >= 100).length});
   const top = members.reduce((x, m) => m.posts > (x ? x.posts : -1) ? m : x, null);
   if (top) out.push({id: 'top', q: 'How many beers has the No. 1 of the all-time table posted?', a: top.posts});
+  // ---- more questions (all from the same real data; each one is skipped automatically if its data is missing) ----
+  const act = members.filter(m => !m.hasLeft).map(m => m.posts).sort((x, y) => y - x);
+  const endK = H && H.endDate;
+  if (H && H.daily && endK) {
+    const daily = H.daily, lastFull = addDaysKey(endK, -1), days = Math.max(1, Math.round((keyToDate(endK) - keyToDate(H.startDate)) / 86400000) + 1);
+    const nice = k => { const d = keyToDate(k); return `${HM_DAYS_LONG[(d.getDay() + 6) % 7].slice(0, 3)}, ${MON[d.getMonth()]} ${d.getDate()}`; };
+    const s30 = addDaysKey(lastFull, -29);
+    out.push({id: 'last30', q: `How many beers did the group post in the 30 days from ${nice(s30)} to ${nice(lastFull)}?`, a: sumDays(daily, s30, 30)});
+    const avgWd = wd => { let k = lastFull, got = [], n = 0; while (got.length < 8 && n++ < 80) { if (keyToDate(k).getDay() === wd) got.push(daily[k] || 0); k = addDaysKey(k, -1); } return got.length === 8 ? Math.round(got.reduce((x, y) => x + y, 0) / 8) : 0; };
+    out.push({id: 'avgsat', q: 'On a typical Saturday (average of the last 8), how many beers does the group post?', a: avgWd(6)});
+    out.push({id: 'avgtue', q: 'On a typical Tuesday (average of the last 8), how many beers does the group post?', a: avgWd(2)});
+    const fullWeeks = (H.weekly || []).filter(w => addDaysKey(w.weekStart, 6) <= lastFull);
+    if (fullWeeks.length) {
+      out.push({id: 'bestweek', q: 'What is the biggest week the group has ever had (Monday to Sunday, all beers together)?', a: Math.max(...fullWeeks.map(w => w.posts))});
+      out.push({id: 'wk3k', q: 'In how many full weeks did the group post 3,000 beers or more?', a: fullWeeks.filter(w => w.posts >= 3000).length});
+    }
+    out.push({id: 'd1000', q: 'On how many days has the group posted 1,000 beers or more?', a: Object.entries(daily).filter(([k, c]) => k <= lastFull && c >= 1000).length});
+    out.push({id: 'perday', q: `Since day one (${days} days), how many beers per day has the group posted on average?`, a: Math.round((counterTotal || H.totalPosts) / days)});
+    const mon = {}; Object.entries(daily).forEach(([k, c]) => { if (k <= lastFull) mon[k.slice(0, 7)] = (mon[k.slice(0, 7)] || 0) + c; });
+    const curM = lastFull.slice(0, 7), nxt = addDaysKey(lastFull, 1).slice(0, 7);
+    const doneM = Object.entries(mon).filter(([k]) => !(k === curM && nxt === curM));   // drop the month that is still running
+    if (doneM.length) out.push({id: 'bestmonth', q: 'What is the biggest month in group history (all beers of that month together)?', a: Math.max(...doneM.map(([, c]) => c))});
+  }
+  if (R) {
+    if (R.bestDaysTop3 && R.bestDaysTop3[1]) { const d = keyToDate(R.bestDaysTop3[1].date); out.push({id: 'best2', q: `Our second biggest day ever was ${MON[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}. How many beers were posted that day?`, a: R.bestDaysTop3[1].count}); }
+    if (R.bestWeeksEver && R.bestWeeksEver[0]) out.push({id: 'pbweek', q: 'What is the most beers one person has ever posted in a single week (Monday to Sunday)?', a: R.bestWeeksEver[0].count});
+    if (R.mostBeers24h) out.push({id: 'm24', q: 'What is the most beers one person has ever posted within 24 hours?', a: R.mostBeers24h.count});
+    if (R.topStreaksEver && R.topStreaksEver[2]) out.push({id: 'streak3', q: 'How long is the third longest daily streak in group history?', a: R.topStreaksEver[2].streak, unit: 'days'});
+    if (R.countries) out.push({id: 'newc', q: 'How many countries have been added to the map since September 1?', a: R.countries.filter(c => c.first >= '2026-09-01').length});
+    const hm = R.heatmap && R.heatmap.all && R.heatmap.all.counts;
+    if (hm && hm.length === 7) {
+      const tot = hm.reduce((s, r) => s + r.reduce((x, y) => x + y, 0), 0);
+      const hrs = (a, b) => hm.reduce((s, r) => s + r.slice(a, b).reduce((x, y) => x + y, 0), 0);
+      out.push({id: 'night', q: 'How many beers have been posted between midnight and 5 a.m.? (all time)', a: hrs(0, 5)});
+      out.push({id: 'evening', q: 'What share of all beers is posted between 6 p.m. and 10 p.m.?', a: Math.round(hrs(18, 22) / tot * 100), unit: '%', max: 100});
+      out.push({id: 'weekend', q: 'What share of all beers is posted on a Saturday or a Sunday?', a: Math.round((hm[5].reduce((x, y) => x + y, 0) + hm[6].reduce((x, y) => x + y, 0)) / tot * 100), unit: '%', max: 100});
+    }
+  }
+  out.push({id: 'm1000', q: 'How many members have posted 1,000 beers or more?', a: members.filter(m => m.posts >= 1000).length});
+  out.push({id: 'c10', q: 'How many members have posted at least 10 beers?', a: members.filter(m => m.posts >= 10).length});
+  out.push({id: 'one', q: 'How many people have posted exactly one beer so far?', a: members.filter(m => m.posts === 1).length});
+  out.push({id: 'ia', q: 'How many beers were posted for a friend ("i.A.") instead of for yourself?', a: members.reduce((s, m) => s + (m.iaPosts || 0), 0)});
+  if (act.length >= 100) {
+    out.push({id: 'top10sum', q: 'How many beers do the top 10 of the all-time table have together?', a: act.slice(0, 10).reduce((x, y) => x + y, 0)});
+    out.push({id: 'top10', q: 'How many beers do you need to be in the all-time top 10?', a: act[9]});
+    out.push({id: 'top100', q: 'How many beers do you need to be in the all-time top 100?', a: act[99]});
+  }
+  const ppl = members.filter(m => m.posts > 0).length;
+  if (ppl) out.push({id: 'avgmem', q: 'On average, how many beers has each person posted who has posted at least one?', a: Math.round((counterTotal || members.reduce((s, m) => s + m.posts, 0)) / ppl)});
+  if (endK) {
+    const from = addDaysKey(endK, -6), nk = k => { const d = keyToDate(k); return `${MON[d.getMonth()]} ${d.getDate()}`; };
+    out.push({id: 'act7', q: `How many different people posted at least one beer between ${nk(from)} and ${nk(endK)}?`, a: members.filter(m => m.lastKey && m.lastKey >= from).length});
+    out.push({id: 'str7', q: `How many people are on a daily streak of 7 days or more (as of ${nk(endK)})?`, a: members.filter(m => !m.hasLeft && (m.currentStreak || 0) >= 7).length});
+  }
   return out.filter(x => x.a > 0);
 }
-function quizRange(a, id) {
+function quizRange(a, id, cap) {
   // deterministic per question + day, so the answer isn't always in the same spot on the slider
   let seed = 0; (id + berlinKey()).split('').forEach(c => { seed = (seed * 31 + c.charCodeAt(0)) >>> 0; });
   const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
   const step = a < 150 ? 1 : a < 1500 ? 5 : a < 15000 ? 50 : 500;
   const lo = Math.max(0, Math.floor(a * (0.15 + rnd() * 0.35) / step) * step);
-  const hi = Math.ceil(a * (1.5 + rnd() * 0.9) / step) * step;
+  let hi = Math.ceil(a * (1.5 + rnd() * 0.9) / step) * step; if (cap) hi = Math.min(hi, cap);
   const start = Math.round((lo + (0.15 + rnd() * 0.7) * (hi - lo)) / step) * step;
   return {lo, hi, step, start};
+}
+function quizShuffle(n, avoidFirst) {
+  const a = [...Array(n).keys()];
+  for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  if (avoidFirst != null && n > 1 && a[0] === avoidFirst) { const j = 1 + Math.floor(Math.random() * (n - 1)); [a[0], a[j]] = [a[j], a[0]]; }
+  return a;
 }
 function renderQuiz(adv) {
   const box = document.getElementById('quiz-box');
@@ -2035,9 +2097,10 @@ function renderQuiz(adv) {
   if (!QZ.bank) QZ.bank = quizBank();
   const bank = QZ.bank;
   if (bank.length < 2) { box.style.display = 'none'; return; }
-  if (QZ.i === null) { const n = Math.floor(keyToDate(berlinKey()).getTime() / 864e5); QZ.i = n % bank.length; }
-  if (adv) QZ.i = (QZ.i + 1) % bank.length;
-  const Q = bank[QZ.i], R = quizRange(Q.a, Q.id);
+  // random order on every page load; each question comes once before any repeats, and the new round never starts with the last question
+  if (!QZ.order || QZ.order.length !== bank.length) { QZ.order = quizShuffle(bank.length); QZ.pos = 0; }
+  if (adv) { QZ.pos++; if (QZ.pos >= QZ.order.length) { QZ.order = quizShuffle(bank.length, QZ.order[QZ.order.length - 1]); QZ.pos = 0; } }
+  const Q = bank[QZ.order[QZ.pos]], R = quizRange(Q.a, Q.id, Q.max);
   QZ.answered = false;
   box.style.display = 'block';
   box.innerHTML = `
