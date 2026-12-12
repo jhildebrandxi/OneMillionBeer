@@ -1,5 +1,5 @@
 {
-  "updated": "12.12.2026, 17:43",
+  "updated": "12.12.2026, 18:52",
   "bestDayEver": {
     "date": "2026-10-24",
     "count": 1225,
@@ -1171,9 +1171,9 @@
   "topStreaksEver": [
     {
       "name": "~ Quentin Philip",
-      "streak": 42,
+      "streak": 43,
       "startDate": "2026-10-31",
-      "endDate": "2026-12-11"
+      "endDate": "2026-12-12"
     },
     {
       "name": "Daniel Reuter",
@@ -1367,8 +1367,8 @@
           1333,
           1640,
           1968,
-          1997,
-          2205,
+          2016,
+          2280,
           2570,
           2654,
           2702,
@@ -1402,7 +1402,7 @@
           386
         ]
       ],
-      "total": 98603
+      "total": 98697
     },
     "last8w": {
       "counts": [
