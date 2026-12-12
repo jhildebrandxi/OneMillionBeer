@@ -573,6 +573,78 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
 #wr-dots i{width:8px;height:8px;border-radius:50%;background:#555}
 #wr-dots i.on{background:#ffa6b0}
 .wr-save{background:#ffa6b0;color:#1b1b1d;border:0;border-radius:20px;padding:9px 20px;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}
+
+/* ---------- Duel ---------- */
+:root{--du-a:#d68a12;--du-b:#B3262D}
+@media(prefers-color-scheme:dark){:root{--du-a:#FAC775;--du-b:#ef6b72}}
+.duel-cta{display:flex;align-items:center;gap:10px;background:var(--bg-2);border-radius:10px;padding:.7rem 1rem;margin-bottom:1rem;text-decoration:none;color:var(--text);font-size:13px}
+.duel-cta span{color:var(--text-2)}.duel-cta b{font-weight:600}.duel-cta i{margin-left:auto;font-style:normal;color:var(--text-3)}
+.duel-cta:hover{box-shadow:inset 3px 0 0 var(--amber)}
+.du-head{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin-bottom:.8rem}
+.du-p{background:var(--bg-2);border-radius:12px;padding:1rem;text-align:center;text-decoration:none;color:var(--text);border-top:4px solid var(--du-a);min-width:0}
+.du-p.b{border-top-color:var(--du-b)}
+.du-p .pf-av{margin:0 auto .5rem;width:50px;height:50px;font-size:22px}
+.du-p.b .pf-av{background:var(--du-b);color:#fff}
+.du-pn{font-weight:700;font-size:16px;overflow-wrap:anywhere;line-height:1.25}
+.du-pt{font-size:32px;font-weight:800;margin-top:.4rem;line-height:1;font-variant-numeric:tabular-nums;color:var(--du-a)}
+.du-p.b .du-pt{color:var(--du-b)}
+.du-pl{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-2);margin-top:4px}
+.du-vs{align-self:center;font-weight:900;font-size:22px;color:var(--text-3);letter-spacing:.05em}
+.du-verdict{text-align:center;font-size:15px;margin:.2rem 0 .7rem}
+.du-verdict span{display:block;font-size:12px;color:var(--text-2);margin-top:3px}
+.du-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:1.1rem}
+.du-actions .pf-share{text-decoration:none}
+.du-table{padding:.6rem 1rem}
+.du-row{display:grid;grid-template-columns:72px 1fr 72px;gap:12px;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--border)}
+.du-row:last-child{border-bottom:0}
+.du-n{font-variant-numeric:tabular-nums;font-size:15px;color:var(--text-2)}
+.du-n.a{text-align:right}.du-n.b{text-align:left}
+.du-n.w{color:var(--text);font-weight:800}
+.du-n.a.w::after{content:' ✓';color:var(--du-a);font-size:12px}
+.du-n.b.w::before{content:'✓ ';color:var(--du-b);font-size:12px}
+.du-lab{font-size:12px;color:var(--text-2);text-align:center;margin-bottom:5px}
+.du-bar{display:flex;height:8px;border-radius:99px;overflow:hidden;background:var(--bg-3);gap:2px}
+.du-bar i{display:block;height:100%}.du-bar i.a{background:var(--du-a)}.du-bar i.b{background:var(--du-b)}
+.du-l{fill:none!important;opacity:1!important;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.du-l.a{stroke:var(--du-a)}.du-l.b{stroke:var(--du-b)}
+.du-d.a{fill:var(--du-a)}.du-d.b{fill:var(--du-b)}
+.du-v{font-size:12px;font-weight:700}.du-v.a{fill:var(--du-a)}.du-v.b{fill:var(--du-b)}
+.du-only{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:start;padding:.35rem 0;font-size:12px}
+.du-ol{font-weight:600;overflow-wrap:anywhere}.du-ol.a{color:var(--du-a)}.du-ol.b{color:var(--du-b)}
+.du-bi{font-size:20px;margin:0 3px 3px 0;display:inline-block;cursor:default}
+.du-rh{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:8px;font-size:13px;padding:.35rem 0;border-bottom:1px solid var(--border)}
+.du-rh:last-child{border-bottom:0}.du-rh span{color:var(--text-2)}
+.du-rh b.a{color:var(--du-a)}.du-rh b.b{color:var(--du-b)}.du-rh b{overflow-wrap:anywhere}
+.du-pick-t{font-size:17px;font-weight:600}
+.du-pick .search-wrap{max-width:420px}
+.du-sub{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-2);margin:1.1rem 0 .5rem}
+.du-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:.6rem}
+.du-chip{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.5rem .8rem;text-decoration:none;color:var(--text);font-size:13px;min-width:130px}
+.du-chip span{font-size:11px;color:var(--text-2);margin-top:2px}
+.du-chip:hover{border-color:var(--amber)}
+@media(max-width:620px){
+  .du-head{gap:6px}.du-p{padding:.8rem .5rem}.du-pn{font-size:14px}.du-pt{font-size:24px}.du-vs{font-size:16px}
+  .du-row{grid-template-columns:54px 1fr 54px;gap:8px}.du-n{font-size:13px}
+  .du-only{grid-template-columns:1fr}
+}
+/* ---------- Guess the number ---------- */
+.qz-score{margin-left:auto;font-weight:500;font-size:11px;color:var(--text-2)}
+.qz-q{font-size:16px;font-weight:600;line-height:1.35;margin:.1rem 0 .7rem}
+.qz-val{font-size:30px;font-weight:800;color:var(--amber-mid);font-variant-numeric:tabular-nums;margin-bottom:.3rem}
+@media(prefers-color-scheme:dark){.qz-val{color:var(--amber)}}
+.qz-track{position:relative;padding:6px 0}
+.qz-track input{width:100%;accent-color:var(--amber);height:28px;cursor:pointer}
+.qz-track input:disabled{cursor:default;opacity:.75}
+.qz-ans{position:absolute;top:0;width:3px;height:40px;background:var(--du-b);border-radius:2px;transform:translateX(-50%);display:none}
+.qz-ans.on{display:block;animation:qzpop .35s ease-out}
+.qz-ans::after{content:'✓';position:absolute;top:-16px;left:50%;transform:translateX(-50%);font-size:12px;color:var(--du-b);font-weight:700}
+@keyframes qzpop{from{transform:translateX(-50%) scaleY(0)}to{transform:translateX(-50%) scaleY(1)}}
+.qz-ends{display:flex;justify-content:space-between;font-size:11px;color:var(--text-3);margin-top:-2px}
+.qz-out{min-height:1.4em;font-size:14px;margin:.7rem 0 .2rem;line-height:1.45}
+.qz-a{color:var(--du-b);font-size:17px}
+.qz-btns{display:flex;justify-content:flex-end}
+.qz-go{font-family:var(--font);font-size:14px;font-weight:600;padding:9px 18px;border-radius:999px;border:0;background:var(--amber);color:var(--amber-dark);cursor:pointer}
+.qz-go:hover{filter:brightness(1.05)}
 </style>
 </head>
 <body>
@@ -586,7 +658,7 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
     <a href="#/world" data-nav="world"><span class="ni">🌍</span>World</a>
   </nav>
   <div class="s-foot">
-    <a href="https://instagram.com/one.millionbeers" target="_blank" rel="noopener">📸 @one.millionbeers</a>
+    <a href="https://instagram.com/one.millionbeers" target="_blank" rel="noopener" onclick="track('instagram_click',{place:'sidebar'})">📸 @one.millionbeers</a>
     <a href="admin.html">⚙ Admin</a>
   </div>
 </aside>
@@ -610,7 +682,7 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
     <section class="view" id="v-overview">
       <a class="chh" id="ch-hero" href="#/challenges" style="display:none"></a>
       <div class="chlb" id="ch-board" style="display:none"></div>
-      <a class="insta-banner" href="https://instagram.com/one.millionbeers" target="_blank" rel="noopener">
+      <a class="insta-banner" href="https://instagram.com/one.millionbeers" target="_blank" rel="noopener" onclick="track('instagram_click',{place:'banner'})">
         <div class="insta-icon">📸</div>
         <div class="insta-text">Follow @one.millionbeers <span>— weekly recaps & records on Instagram</span></div>
         <div class="insta-arrow">→</div>
@@ -619,6 +691,7 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
       <div class="goal-card" id="milestone-box"></div>
       <a class="nextev" id="next-event" href="#/challenges" style="display:none"></a>
       <div class="metrics" id="mrow"></div>
+      <div class="card" id="quiz-box" style="display:none"></div>
       <div class="card" id="week-box" style="display:none"></div>
       <div class="chart-box" id="chart-box" style="display:none">
         <div class="ch-top">
@@ -647,6 +720,7 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
 
     <!-- ================= MEMBERS ================= -->
     <section class="view" id="v-members">
+      <a class="duel-cta" href="#/vs">⚔️ <b>Duel</b> <span>· put two members head to head</span><i>→</i></a>
       <details class="legend-wrap" id="legend-wrap">
       <summary>ⓘ Legend <span>· status, badges &amp; rank arrows</span></summary>
       <div class="legend">
@@ -738,6 +812,9 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
 
     <!-- ================= PROFILE ================= -->
     <section class="view" id="v-profile"></section>
+
+    <!-- ================= DUEL ================= -->
+    <section class="view" id="v-duel"></section>
   </div>
 
   <div class="footer"><a href="admin.html">⚙ Admin</a></div>
@@ -1195,6 +1272,7 @@ async function renderChart(records) {
     const h = await res.json();
     if (!h.weekly || h.weekly.length < 2) { box.style.display='none'; return; }
     historyData = h;
+    QZ.bank = null; renderQuiz();
     box.style.display='block';
     initHeat(records);
     setChartView('growth');
@@ -1722,15 +1800,283 @@ function render(){
 document.getElementById('srch').addEventListener('input',()=>{page=0;render();});
 
 // =====================================================================
+// TRACKING: anonymous click events (never member names or slugs)
+// =====================================================================
+function track(ev, params) { try { gtag('event', ev, params || {}); } catch (e) { /* analytics blocked → ignore */ } }
+
+// =====================================================================
+// DUEL: two members side by side  (#/vs/<slugA>/<slugB>)
+// =====================================================================
+function duelStats(name) {
+  const m = memberIdx[name], p = profiles.members[name];
+  if (!m || !p) return null;
+  const end = profiles.endDate;
+  const r = p.r || {};
+  const last28 = Object.entries(r).filter(([k]) => k > addDaysKey(end, -28) && k <= end).reduce((s, [, c]) => s + c, 0);
+  const defs = badgeDefs();
+  const got = new Set(defs.filter(b => !b.locked && b.val(m, p) >= b.goal).map(b => b.id));
+  const h = p.h || Array(24).fill(0), w = p.w || Array(7).fill(0);
+  const own = sumA(h, 0, 24);
+  return {name, m, p, defs, got, last28,
+    month: (p.mo || {})[end.slice(0, 7)] || 0,
+    favH: own ? h.indexOf(Math.max(...h)) : null, favD: own ? w.indexOf(Math.max(...w)) : null};
+}
+function duelRows(A, B) {
+  const row = (label, a, b, opt) => Object.assign({label, a, b, hi: true, fmt: v => (v || 0).toLocaleString('en')}, opt || {});
+  const rk = n => rankIdx[n] || null;
+  return [
+    row('🍺 Beers (all-time)', A.m.posts, B.m.posts),
+    row('🏅 Rank', rk(A.name), rk(B.name), {hi: false, fmt: v => v ? '#' + v : '–'}),
+    row('📅 Ø per week', A.m.ppw, B.m.ppw, {fmt: v => (v || 0).toLocaleString('en', {maximumFractionDigits: 1})}),
+    row('⏱️ Last 28 days', A.last28, B.last28),
+    row('🗓️ This month', A.month, B.month),
+    row('🔥 Current streak', A.m.currentStreak, B.m.currentStreak, {fmt: v => (v || 0) + 'd'}),
+    row('🏆 Longest streak', A.m.streak, B.m.streak, {fmt: v => (v || 0) + 'd'}),
+    row('📈 Best week', A.p.bw ? A.p.bw[0] : 0, B.p.bw ? B.p.bw[0] : 0),
+    row('🍻 Most in 24h', A.p.x ? A.p.x[0] : 0, B.p.x ? B.p.x[0] : 0),
+    row('👑 Weeks won', A.p.c, B.p.c),
+    row('⚡ Top 5 weeks', A.p.t, B.p.t),
+    row('🤝 Brought in', A.p.rc, B.p.rc),
+    row('🎖️ Badges', A.got.size, B.got.size),
+    row('⌛ Days in the group', A.m.memDays, B.m.memDays)
+  ];
+}
+function duelRaceSvg(A, B) {
+  const end = profiles.endDate;
+  const first = [A.p.f, B.p.f].filter(Boolean).sort()[0] || end;
+  const months = [];
+  let [y, mo] = first.slice(0, 7).split('-').map(Number);
+  const [ey, em] = end.slice(0, 7).split('-').map(Number);
+  while (y < ey || (y === ey && mo <= em)) { months.push(`${y}-${String(mo).padStart(2, '0')}`); mo++; if (mo > 12) { mo = 1; y++; } }
+  if (months.length < 2) return '';
+  const cum = P => { let t = 0; return months.map(k => (t += (P.mo || {})[k] || 0)); };
+  const ca = cum(A.p), cb = cum(B.p);
+  const SM = window.innerWidth < 620, W = SM ? 360 : 880, H = SM ? 190 : 230, PL = 4, PR = SM ? 44 : 56, PT = 14, PB = 22;
+  const max = Math.max(1, ca[ca.length - 1], cb[cb.length - 1]);
+  const X = i => PL + i * (W - PL - PR) / (months.length - 1), Y = v => H - PB - (H - PB - PT) * v / max;
+  const line = (c, cls) => c.map((v, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join('') ;
+  // first month in which the lead changed hands (ignores months before both had started)
+  let flips = 0, lead = 0;
+  ca.forEach((v, i) => { const d = Math.sign(v - cb[i]); if (d && lead && d !== lead) flips++; if (d) lead = d; });
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Race: cumulative beers per month">`;
+  s += `<line class="bl" x1="0" y1="${H - PB}" x2="${W}" y2="${H - PB}"></line>`;
+  s += `<path class="du-l b" d="${line(cb)}"></path><path class="du-l a" d="${line(ca)}"></path>`;
+  s += `<circle class="du-d a" cx="${X(ca.length - 1)}" cy="${Y(ca[ca.length - 1])}" r="4.5"></circle><circle class="du-d b" cx="${X(cb.length - 1)}" cy="${Y(cb[cb.length - 1])}" r="4.5"></circle>`;
+  const ya = Y(ca[ca.length - 1]), yb = Y(cb[cb.length - 1]), gap = 14;
+  const [ta, tb] = Math.abs(ya - yb) < gap ? (ya < yb ? [ya - gap / 2, yb + gap / 2] : [ya + gap / 2, yb - gap / 2]) : [ya, yb];
+  s += `<text class="du-v a" x="${X(ca.length - 1) + 8}" y="${ta + 4}">${ca[ca.length - 1].toLocaleString('en')}</text><text class="du-v b" x="${X(cb.length - 1) + 8}" y="${tb + 4}">${cb[cb.length - 1].toLocaleString('en')}</text>`;
+  const every = Math.ceil(months.length / (SM ? 6 : 12));
+  months.forEach((k, i) => { if (i % every === 0) s += `<text class="ax" x="${X(i).toFixed(1)}" y="${H - 6}" text-anchor="middle">${MON[+k.slice(5) - 1]}${k.slice(5) === '01' || i === 0 ? ' ’' + k.slice(2, 4) : ''}</text>`; });
+  s += '</svg>';
+  const note = flips ? `The lead changed hands ${flips === 1 ? 'once' : flips + ' times'}.` : 'No lead change so far.';
+  return `<div class="card mini"><div class="card-t">🏁 The race <span class="muted">· beers over time, month by month · ${note}</span></div>${s}</div>`;
+}
+function duelPicker(fixed) {
+  // fixed = slug of player 1 (or null → choose player 1 first)
+  const el = document.getElementById('v-duel');
+  const fName = fixed && slugToName[fixed];
+  const rivals = [];
+  if (fName && rankIdx[fName]) {
+    const act = members.filter(m => !m.hasLeft && m.name !== fName && slugOf(m.name)).sort((a, b) => b.posts - a.posts);
+    const me = memberIdx[fName];
+    const above = act.filter(m => m.posts >= me.posts).slice(-2), below = act.filter(m => m.posts < me.posts).slice(0, 2);
+    rivals.push(...above, ...below);
+  }
+  const top = members.filter(m => !m.hasLeft && slugOf(m.name)).sort((a, b) => b.posts - a.posts).slice(0, 4);
+  const chip = m => `<a class="du-chip" href="#/vs/${fixed ? fixed + '/' : ''}${slugOf(m.name)}"><b>${esc(displayName(m.name))}</b><span>${m.posts.toLocaleString('en')} 🍺${rankIdx[m.name] ? ' · #' + rankIdx[m.name] : ' · left'}</span></a>`;
+  el.innerHTML = `
+    <a class="pf-back" href="${fixed ? '#/p/' + fixed : '#/members'}">← ${fixed ? 'Back to profile' : 'All members'}</a>
+    <div class="du-pick card">
+      <div class="du-pick-t">⚔️ ${fName ? `<b>${esc(displayName(fName))}</b> vs. …` : 'Duel · pick the first player'}</div>
+      <p class="pf-note" style="margin:.2rem 0 .8rem">${fName ? 'Choose an opponent: search a name or take one of your closest rivals.' : 'Search a name, then pick the opponent.'}</p>
+      <div class="search-wrap"><span class="search-icon">🔍</span><input type="text" id="du-q" placeholder="Search by name…" autocomplete="off"></div>
+      <div class="du-res" id="du-res"></div>
+      ${rivals.length ? `<div class="du-sub">🎯 Closest rivals</div><div class="du-chips">${rivals.map(chip).join('')}</div>` : ''}
+      ${(t => t.length ? `<div class="du-sub">🏆 Top of the table</div><div class="du-chips">${t.map(chip).join('')}</div>` : '')(top.filter(m => m.name !== fName && !rivals.includes(m)))}
+    </div>`;
+  const q = document.getElementById('du-q'), res = document.getElementById('du-res');
+  q.addEventListener('input', () => {
+    const t = q.value.trim().toLowerCase();
+    if (t.length < 2) { res.innerHTML = ''; return; }
+    const hits = members.filter(m => m.name !== fName && slugOf(m.name) && displayName(m.name).toLowerCase().includes(t))
+      .sort((a, b) => b.posts - a.posts).slice(0, 8);
+    res.innerHTML = hits.length ? `<div class="du-chips">${hits.map(chip).join('')}</div>` : '<p class="pf-note" style="margin:.5rem 0 0">No member found.</p>';
+  });
+  if (window.innerWidth > 700) q.focus();
+}
+function renderDuel(a, b) {
+  const el = document.getElementById('v-duel');
+  if (!profilesReady) {
+    el.innerHTML = '<div id="loading" style="display:block"><div class="spinner"></div><p>Loading…</p></div>';
+    profilesPromise.then(() => { if (curView === 'duel') renderDuel(a, b); });
+    return;
+  }
+  if (!a || !slugToName[a]) return duelPicker(null);
+  if (!b || !slugToName[b] || a === b) return duelPicker(a);
+  const A = duelStats(slugToName[a]), B = duelStats(slugToName[b]);
+  if (!A || !B) return duelPicker(a);
+  document.title = displayName(A.name) + ' vs ' + displayName(B.name) + ' · One Million Beers 🍺';
+  const rows = duelRows(A, B);
+  let wa = 0, wb = 0;
+  const rowHtml = rows.map(r => {
+    const va = r.a || 0, vb = r.b || 0;
+    let win = 0;
+    if (r.hi) win = va > vb ? 1 : vb > va ? 2 : 0;
+    else win = (va && (!vb || va < vb)) ? 1 : (vb && (!va || vb < va)) ? 2 : 0;
+    if (win === 1) wa++; if (win === 2) wb++;
+    // bar: share of the sum (for rank: the better rank gets the bigger share)
+    let pa = 50;
+    if (r.hi && va + vb > 0) pa = va / (va + vb) * 100;
+    if (!r.hi && va && vb) pa = vb / (va + vb) * 100;
+    return `<div class="du-row">
+      <div class="du-n a${win === 1 ? ' w' : ''}">${r.fmt(r.a)}</div>
+      <div class="du-mid"><div class="du-lab">${r.label}</div><div class="du-bar"><i class="a" style="width:${pa.toFixed(1)}%"></i><i class="b" style="width:${(100 - pa).toFixed(1)}%"></i></div></div>
+      <div class="du-n b${win === 2 ? ' w' : ''}">${r.fmt(r.b)}</div></div>`;
+  }).join('');
+  const diff = A.m.posts - B.m.posts;
+  const leader = diff > 0 ? A : B;
+  const verdict = diff === 0 ? 'Dead even on beers. Respect.' : `<b>${esc(displayName(leader.name))}</b> leads by <b>${Math.abs(diff).toLocaleString('en')}</b> beer${Math.abs(diff) === 1 ? '' : 's'}`;
+  const catLine = wa === wb ? `${wa} : ${wb} categories, a draw` : `${esc(displayName((wa > wb ? A : B).name))} wins ${Math.max(wa, wb)} of ${rows.length} categories`;
+  const head = (S, side) => `<a class="du-p ${side}" href="#/p/${S.p.s}">
+      <div class="pf-av">${esc(([...displayName(S.name)][0] || '?').toUpperCase())}</div>
+      <div class="du-pn">${esc(displayName(S.name))}${hpBadge(S.name)}</div>
+      <div class="du-pt">${S.m.posts.toLocaleString('en')}</div><div class="du-pl">beers${rankIdx[S.name] ? ' · #' + rankIdx[S.name] : ''}</div></a>`;
+  const onlyIcons = (X, Y) => {
+    const ids = X.defs.filter(d => X.got.has(d.id) && !Y.got.has(d.id) && !d.event);
+    if (!ids.length) return '<span class="muted">none</span>';
+    return ids.slice(0, 16).map(d => `<span class="du-bi" title="${esc(d.name)}">${d.icon}</span>`).join('') + (ids.length > 16 ? `<span class="muted"> +${ids.length - 16}</span>` : '');
+  };
+  const hh = n => n === null ? '–' : String(n).padStart(2, '0') + ':00';
+  const dd = n => n === null ? '–' : HM_DAYS_LONG[n];
+  el.innerHTML = `
+    <a class="pf-back" href="#/p/${a}">← Back to profile</a>
+    <div class="du-head">
+      ${head(A, 'a')}
+      <div class="du-vs">VS</div>
+      ${head(B, 'b')}
+    </div>
+    <div class="du-verdict">${verdict}<span>${catLine}</span></div>
+    <div class="du-actions">
+      <a class="pf-share" href="#/vs/${b}/${a}">⇄ Swap</a>
+      <a class="pf-share" href="#/vs/${a}">🔄 Other opponent</a>
+      <button class="pf-share" onclick="shareDuel()">🔗 Share duel</button>
+    </div>
+    <div class="card du-table">${rowHtml}</div>
+    ${duelRaceSvg(A, B)}
+    <div class="two">
+      <div class="card">
+        <div class="card-t">🎖️ Badges only one of you has</div>
+        <div class="du-only"><div class="du-ol a">${esc(displayName(A.name))}</div><div>${onlyIcons(A, B)}</div></div>
+        <div class="du-only"><div class="du-ol b">${esc(displayName(B.name))}</div><div>${onlyIcons(B, A)}</div></div>
+      </div>
+      <div class="card">
+        <div class="card-t">🕒 Drinking rhythm</div>
+        <div class="du-rh"><span></span><b class="a">${esc(displayName(A.name))}</b><b class="b">${esc(displayName(B.name))}</b></div>
+        <div class="du-rh"><span>Favourite hour</span><b>${hh(A.favH)}</b><b>${hh(B.favH)}</b></div>
+        <div class="du-rh"><span>Favourite day</span><b>${dd(A.favD)}</b><b>${dd(B.favD)}</b></div>
+        <div class="du-rh"><span>Member since</span><b>${esc(A.m.joinStr || '–')}</b><b>${esc(B.m.joinStr || '–')}</b></div>
+      </div>
+    </div>
+    <p class="pf-note">Same rules as the profiles: streaks, best week, most in 24h and rhythm count own beers only (excl. i.A.). Bars show each player's share. For rank, smaller is better. Data as of ${esc(profiles.updated || '')}.</p>`;
+  track('duel_view');
+}
+async function shareDuel() {
+  track('duel_share');
+  const url = location.href;
+  try {
+    if (navigator.share) { await navigator.share({title: document.title, url}); return; }
+    await navigator.clipboard.writeText(url); toast('Link copied');
+  } catch (e) { /* cancelled */ }
+}
+
+// =====================================================================
+// GUESS THE NUMBER: one question from the real data, a slider, instant reveal. Nothing is stored.
+// =====================================================================
+const QZ = {i: null, bank: null, done: 0, close: 0, answered: false};
+function quizBank() {
+  const out = [];
+  const H = historyData, R = recordsData;
+  const nice = k => { const d = keyToDate(k); return `${HM_DAYS_LONG[(d.getDay() + 6) % 7]}, ${MON[d.getMonth()]} ${d.getDate()}`; };
+  if (H && H.daily && H.endDate) {
+    const daily = H.daily, lastFull = addDaysKey(H.endDate, -1);   // the export day itself is usually incomplete
+    const ld = keyToDate(lastFull);
+    out.push({id: 'day', q: `How many beers did the group post on ${nice(lastFull)}?`, a: daily[lastFull] || 0});
+    let sat = lastFull; for (let k = 0; k < 7 && keyToDate(sat).getDay() !== 6; k++) sat = addDaysKey(sat, -1);
+    if (sat !== lastFull) out.push({id: 'sat', q: `How many beers were posted last Saturday (${MON[keyToDate(sat).getMonth()]} ${keyToDate(sat).getDate()})?`, a: daily[sat] || 0});
+    const sun = addDaysKey(lastFull, -((ld.getDay() + 7) % 7)), mon = addDaysKey(sun, -6);
+    out.push({id: 'week', q: `How many beers did we post last week (Mon ${MON[keyToDate(mon).getMonth()]} ${keyToDate(mon).getDate()} to Sun ${MON[keyToDate(sun).getMonth()]} ${keyToDate(sun).getDate()})?`, a: sumDays(daily, mon, 7)});
+    const pm = new Date(ld.getFullYear(), ld.getMonth() - 1, 1), pk = `${pm.getFullYear()}-${String(pm.getMonth() + 1).padStart(2, '0')}`;
+    const mSum = Object.entries(daily).filter(([k]) => k.startsWith(pk)).reduce((s, [, c]) => s + c, 0);
+    if (mSum) out.push({id: 'month', q: `How many beers did the group post in ${['January','February','March','April','May','June','July','August','September','October','November','December'][pm.getMonth()]}?`, a: mSum});
+    out.push({id: 'avg14', q: 'On average, how many beers per day did we post over the last 14 days?', a: Math.round(sumDays(daily, addDaysKey(lastFull, -13), 14) / 14)});
+  }
+  if (R && R.bestDayEver) { const d = keyToDate(R.bestDayEver.date); out.push({id: 'best', q: `Our best day ever was ${MON[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}. How many beers were posted that day?`, a: R.bestDayEver.count}); }
+  if (R && R.countries && R.countries.length) out.push({id: 'countries', q: 'In how many different countries has someone posted a beer?', a: R.countries.length});
+  if (R && R.topStreaksEver && R.topStreaksEver.length) out.push({id: 'streak', q: 'What is the longest daily streak anyone has ever had (a beer every single day)?', a: R.topStreaksEver[0].streak, unit: 'days'});
+  out.push({id: 'people', q: 'How many different people have posted at least one beer so far?', a: members.filter(m => m.posts > 0).length});
+  out.push({id: 'c100', q: 'How many members have posted 100 beers or more?', a: members.filter(m => m.posts >= 100).length});
+  const top = members.reduce((x, m) => m.posts > (x ? x.posts : -1) ? m : x, null);
+  if (top) out.push({id: 'top', q: 'How many beers has the No. 1 of the all-time table posted?', a: top.posts});
+  return out.filter(x => x.a > 0);
+}
+function quizRange(a, id) {
+  // deterministic per question + day, so the answer isn't always in the same spot on the slider
+  let seed = 0; (id + berlinKey()).split('').forEach(c => { seed = (seed * 31 + c.charCodeAt(0)) >>> 0; });
+  const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+  const step = a < 150 ? 1 : a < 1500 ? 5 : a < 15000 ? 50 : 500;
+  const lo = Math.max(0, Math.floor(a * (0.15 + rnd() * 0.35) / step) * step);
+  const hi = Math.ceil(a * (1.5 + rnd() * 0.9) / step) * step;
+  const start = Math.round((lo + (0.15 + rnd() * 0.7) * (hi - lo)) / step) * step;
+  return {lo, hi, step, start};
+}
+function renderQuiz(adv) {
+  const box = document.getElementById('quiz-box');
+  if (!box) return;
+  if (!QZ.bank) QZ.bank = quizBank();
+  const bank = QZ.bank;
+  if (bank.length < 2) { box.style.display = 'none'; return; }
+  if (QZ.i === null) { const n = Math.floor(keyToDate(berlinKey()).getTime() / 864e5); QZ.i = n % bank.length; }
+  if (adv) QZ.i = (QZ.i + 1) % bank.length;
+  const Q = bank[QZ.i], R = quizRange(Q.a, Q.id);
+  QZ.answered = false;
+  box.style.display = 'block';
+  box.innerHTML = `
+    <div class="card-t">🎯 Guess the number <span class="muted">· real data from the group</span>${QZ.done ? `<span class="qz-score">${QZ.close}/${QZ.done} close</span>` : ''}</div>
+    <div class="qz-q">${esc(Q.q)}</div>
+    <div class="qz-val"><span id="qz-g">${R.start.toLocaleString('en')}</span>${Q.unit ? ' ' + Q.unit : ''}</div>
+    <div class="qz-track"><input type="range" id="qz-r" min="${R.lo}" max="${R.hi}" step="${R.step}" value="${R.start}" aria-label="Your guess"><i id="qz-ans" class="qz-ans"></i></div>
+    <div class="qz-ends"><span>${R.lo.toLocaleString('en')}</span><span>${R.hi.toLocaleString('en')}</span></div>
+    <div class="qz-out" id="qz-out"></div>
+    <div class="qz-btns"><button class="qz-go" id="qz-go">Lock it in 🍺</button></div>`;
+  const r = document.getElementById('qz-r'), g = document.getElementById('qz-g');
+  r.addEventListener('input', () => { g.textContent = (+r.value).toLocaleString('en'); });
+  document.getElementById('qz-go').onclick = () => {
+    if (QZ.answered) { renderQuiz(true); return; }
+    QZ.answered = true;
+    const guess = +r.value, off = Math.abs(guess - Q.a) / Q.a;
+    const [tag, key] = off <= .03 ? ['🎯 Bullseye!', 'bullseye'] : off <= .10 ? ['🔥 So close!', 'close'] : off <= .25 ? ['👍 Not bad.', 'ok'] : ['🍺 Way off. Have another.', 'off'];
+    QZ.done++; if (off <= .10) QZ.close++;
+    const ans = document.getElementById('qz-ans');
+    ans.style.left = `calc(${((Q.a - R.lo) / (R.hi - R.lo) * 100).toFixed(2)}% + ${(8 - (Q.a - R.lo) / (R.hi - R.lo) * 16).toFixed(1)}px)`;
+    ans.classList.add('on'); r.disabled = true;
+    const dir = guess === Q.a ? 'spot on' : `${Math.abs(guess - Q.a).toLocaleString('en')} ${guess > Q.a ? 'too high' : 'too low'}`;
+    document.getElementById('qz-out').innerHTML = `<b>${tag}</b> The answer is <b class="qz-a">${Q.a.toLocaleString('en')}</b>${Q.unit ? ' ' + Q.unit : ''}. You said ${guess.toLocaleString('en')} (${dir}).`;
+    document.getElementById('qz-go').textContent = 'Next question →';
+    track('quiz_answer', {question: Q.id, result: key});
+  };
+}
+
+// =====================================================================
 // ROUTING: Overview · Members · Records · World · Profile (#/p/<slug>)
 // =====================================================================
-const VIEW_TITLES = {overview:'Overview', members:'Members', records:'Records', challenges:'Challenges', world:'World', profile:'Profile'};
+const VIEW_TITLES = {overview:'Overview', members:'Members', records:'Records', challenges:'Challenges', world:'World', profile:'Profile', duel:'Duel'};
 let curView = null, firstRoute = true;
 const scrollMem = {};
 function parseRoute() {
   const h = (location.hash || '').replace(/^#\/?/, '');
   const [v, arg] = h.split('/');
   if (v === 'p' && arg) return {view:'profile', arg: decodeURIComponent(arg)};
+  if (v === 'vs') { const q = h.split('/'); return {view:'duel', a: q[1] ? decodeURIComponent(q[1]) : null, b: q[2] ? decodeURIComponent(q[2]) : null}; }
   if (['members','records','challenges','world'].includes(v)) return {view:v};
   return {view:'overview'};
 }
@@ -1739,12 +2085,13 @@ function route() {
   const prev = curView;
   if (prev) scrollMem[prev] = window.scrollY;
   document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + r.view));
-  const navKey = r.view === 'profile' ? 'members' : r.view;
+  const navKey = (r.view === 'profile' || r.view === 'duel') ? 'members' : r.view;
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === navKey));
   document.getElementById('view-title').textContent = VIEW_TITLES[r.view];
   curView = r.view;
-  if (r.view !== 'profile') document.title = 'One Million Beers 🍺';
+  if (r.view !== 'profile' && r.view !== 'duel') document.title = 'One Million Beers 🍺';
   if (r.view === 'profile') renderProfile(r.arg);
+  if (r.view === 'duel') renderDuel(r.a, r.b);
   if (r.view === 'world') renderWorld();
   if (r.view === 'challenges') renderChallenges();
   if (r.view === 'records') { renderBadgeLog(); renderBadgeOverview(); }
@@ -2052,7 +2399,8 @@ function renderProfile(slug) {
       <div class="pf-id">
         <div class="pf-name">${esc(displayName(name))}${hpBadge(name)}</div>
         <div class="pf-meta">${stBadge}${rank ? `<span>Rank <b style="color:var(--text)">#${rank}</b></span>` : ''}<span>member since ${m.joinStr}</span>
-          <button class="pf-share" onclick="shareProfile()">🔗 Share</button></div>
+          <button class="pf-share" onclick="shareProfile()">🔗 Share</button>
+          <a class="pf-share" style="text-decoration:none" href="#/vs/${p.s}">⚔️ Duel</a></div>
       </div>
       <div class="pf-total"><div class="v">${m.posts.toLocaleString('en')}</div><div class="l">beers</div>
         ${m.iaPosts ? `<div class="s">incl. ${m.iaPosts} for friends (i.A.)</div>` : ''}</div>
@@ -2132,6 +2480,7 @@ function hoursSvg(h) {
   return s + '</svg>';
 }
 async function shareProfile() {
+  track('profile_share');
   const url = location.href;
   try {
     if (navigator.share) { await navigator.share({title: document.title, url}); return; }
@@ -2302,6 +2651,7 @@ function wrGo(d) { WR.i = (WR.i + d + 6) % 6; wrDraw(); }
 function wrClose() { const el = document.getElementById('wr-modal'); if (el) el.classList.remove('on'); document.removeEventListener('keydown', wrKey); }
 function wrKey(e) { if (e.key === 'Escape') wrClose(); else if (e.key === 'ArrowRight') wrGo(1); else if (e.key === 'ArrowLeft') wrGo(-1); }
 async function wrSave() {
+  track('wrapped_save', {card: WR.i + 1});
   const cv = document.getElementById('wr-cv'), fn = `OMB_Wrapped_${pfSlug}_${WR.i + 1}.png`;
   const blob = await new Promise(r => cv.toBlob(r, 'image/png'));
   try {
@@ -2312,6 +2662,7 @@ async function wrSave() {
 }
 function openWrapped() {
   const D = wrData(pfSlug); if (!D) return;
+  track('wrapped_open');
   WR.d = D; WR.i = 0;
   let el = document.getElementById('wr-modal');
   if (!el) {
