@@ -890,6 +890,7 @@ function buildHistory(text, groupCreatedFallback) {
   const lines = text.split('\n');
   const CIDX = getCounterIndex(text);
   const dailyPosts = {}; // dayKey -> count
+  const hDupLast = {};
   let groupCreated = null;
 
   for (let li=0; li<lines.length; li++) {
@@ -907,6 +908,17 @@ function buildHistory(text, groupCreatedFallback) {
     if (cont.includes('entfernt') && (cont.includes('Du hast') || cont.includes(' hat '))) continue;
     const isBeer = IMG_RE.test(cont);
     if (!isBeer && SKIP.some(w=>cont.includes(w))) continue;
+
+    // same double-post rule as the member count, so the chart, milestones and forecast use the dashboard number
+    if (isBeer && DEDUPE_FROM && dayKeyOf(d) >= DEDUPE_FROM) {
+      const snd = sender.trim(), nm = /(\d[\d.]*)/.exec(cont);
+      const dtx = nm ? parseDateTime(dateStr, timeStr) : null;
+      if (dtx) {
+        const dk2 = snd + '|' + nm[1] + '|' + (looksIA(cont) ? 'ia' : 'own'), tt = dtx.getTime();
+        if (hDupLast[dk2] !== undefined && tt - hDupLast[dk2] <= DEDUPE_SECONDS * 1000) { hDupLast[dk2] = tt; continue; }
+        hDupLast[dk2] = tt;
+      }
+    }
 
     if (isBeer) {
       const dk = dayKeyOf(d);

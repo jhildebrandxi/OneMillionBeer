@@ -2189,7 +2189,11 @@ const profilesPromise = (async () => {
   } catch (e) { /* no profiles yet → names just aren't clickable */ }
   try {
     const r2 = await fetch('data/badgelog.json?t=' + Date.now());
-    if (r2.ok) blog = await r2.json();
+    if (r2.ok) {
+      blog = await r2.json();
+      // ignore logbook entries for badges that are locked right now (e.g. a milestone that was logged too early)
+      try { const lk = badgeDefs().filter(b => b.locked).map(b => b.id); Object.values(blog.d || {}).forEach(bs => lk.forEach(id => { delete bs[id]; })); } catch (e) {}
+    }
   } catch (e) { /* no badge logbook yet → just no dates */ }
   profilesReady = true;
 })();
