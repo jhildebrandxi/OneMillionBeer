@@ -1,5 +1,5 @@
 {
-  "updated": "12.12.2026, 09:33",
+  "updated": "12.12.2026, 11:02",
   "bestDayEver": {
     "date": "2026-10-24",
     "count": 1225,
@@ -1160,12 +1160,12 @@
       "count": 1225
     },
     {
-      "date": "2026-11-28",
-      "count": 1099
-    },
-    {
       "date": "2026-09-25",
       "count": 1043
+    },
+    {
+      "date": "2026-11-11",
+      "count": 925
     }
   ],
   "topStreaksEver": [
@@ -1213,8 +1213,8 @@
     "windowEnd": "2026-12-06",
     "prevWindowStart": "2026-11-23",
     "prevWindowEnd": "2026-11-29",
-    "total": 2636,
-    "prevTotal": 3013
+    "total": 2097,
+    "prevTotal": 2412
   },
   "heatmap": {
     "all": {
@@ -1360,7 +1360,7 @@
           50,
           65,
           135,
-          309,
+          313,
           559,
           789,
           1128,
@@ -1402,7 +1402,7 @@
           386
         ]
       ],
-      "total": 98313
+      "total": 98317
     },
     "last8w": {
       "counts": [
@@ -1606,7 +1606,7 @@
       "name": "Germany",
       "num": "276",
       "first": "2025-12-30",
-      "numbers": 2510
+      "numbers": 2516
     },
     {
       "iso": "AT",
