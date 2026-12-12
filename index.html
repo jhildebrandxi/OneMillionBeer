@@ -11,9 +11,20 @@
   gtag('js', new Date());
   gtag('config', 'G-ZP3J5CBJCV', {send_page_view: false}); // page views are sent from route() without member names
 </script>
-<title>One Million Beer 🍺</title>
-<meta property="og:title" content="One Million Beer">
+<title>One Million Beers 🍺</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#1F2B25">
+<meta property="og:title" content="One Million Beers">
 <meta property="og:description" content="Group leaderboard · Who drinks the most?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onemillionbeer.de/">
+<meta property="og:image" content="https://onemillionbeer.de/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -42,7 +53,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:100vh}
 .page{max-width:980px;margin:0 auto;padding:2rem 1.25rem 5rem}
 .hdr{display:flex;align-items:center;gap:14px;margin-bottom:1.75rem;flex-wrap:wrap}
-.logo{width:50px;height:50px;border-radius:14px;background:var(--amber);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;box-shadow:0 2px 8px rgba(250,199,117,0.35)}
+.logo{width:54px;height:54px;flex-shrink:0;display:block}
 .hdr-text h1{font-size:22px;font-weight:700;letter-spacing:-.4px}
 .hdr-text p{font-size:13px;color:var(--text-2);margin-top:3px}
 .counter-pill{margin-left:auto;background:var(--amber);color:var(--amber-dark);font-size:13px;font-weight:600;padding:6px 14px;border-radius:20px}
@@ -351,9 +362,9 @@ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
   .bnav{display:none}
   .side{display:flex;flex-direction:column;position:fixed;top:0;left:0;bottom:0;width:210px;padding:1.6rem .9rem 1.4rem;
     border-right:1px solid var(--border);background:var(--bg);z-index:30}
-  .s-brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:-.2px;margin:0 .35rem 1.7rem;color:var(--text);text-decoration:none}
-  .s-brand i{width:36px;height:36px;border-radius:11px;background:var(--amber);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:20px;
-    box-shadow:0 2px 8px rgba(250,199,117,0.35)}
+  .s-brand{display:flex;flex-direction:column;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:-.2px;margin:0 .35rem 1.6rem;color:var(--text);text-decoration:none;text-align:center}
+  .s-brand img{width:104px;height:104px;flex-shrink:0;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+  .s-brand:hover img{transform:rotate(-12deg) scale(1.06)}
   .side nav a{display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:9px;font-size:14px;color:var(--text-2);text-decoration:none;margin-bottom:3px}
   .side nav a:hover{background:var(--bg-2);color:var(--text)}
   .side nav a.on{background:var(--bg-2);color:var(--text);font-weight:600;box-shadow:inset 3px 0 0 var(--amber)}
@@ -519,7 +530,7 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
 
 @media(max-width:620px){
   .hdr{flex-wrap:nowrap;gap:12px;margin-bottom:1.25rem}
-  .hdr .logo{width:42px;height:42px;font-size:23px;border-radius:12px}
+  .hdr .logo{width:46px;height:46px}
   .hdr-text{min-width:0}
   .hdr-text h1{font-size:19px}
   .hdr-text p{font-size:11.5px}
@@ -566,7 +577,7 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
 </head>
 <body>
 <aside class="side" aria-label="Sections">
-  <a class="s-brand" href="#/"><i>🍺</i><span>One Million Beer</span></a>
+  <a class="s-brand" href="#/"><img src="img/logo-256.png" alt="One Million Beers logo"><span>One Million Beers</span></a>
   <nav>
     <a href="#/" data-nav="overview"><span class="ni">🏠</span>Overview</a>
     <a href="#/members" data-nav="members"><span class="ni">👥</span>Members</a>
@@ -583,9 +594,9 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
 <div class="wrap">
 <div class="page">
   <div class="hdr">
-    <div class="logo">🍺</div>
+    <img class="logo" src="img/logo-256.png" alt="One Million Beers logo">
     <div class="hdr-text">
-      <h1><span class="t-brand">One Million Beer</span><span class="t-view" id="view-title">Overview</span></h1>
+      <h1><span class="t-brand">One Million Beers</span><span class="t-view" id="view-title">Overview</span></h1>
       <p>Group leaderboard · Last update: <span id="stand">loading…</span></p>
     </div>
   </div>
@@ -1496,14 +1507,17 @@ function celebrate100k(st) {
   const ctx = cv.getContext('2d'), dpr = window.devicePixelRatio || 1;
   const rs = () => { cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; }; rs();
   const cols = ['#ffd36b', '#e8a43a', '#fbf2dc', '#b3262d', '#ffffff'];
-  const P = Array.from({length: 180}, () => ({x: Math.random() * cv.width, y: -Math.random() * cv.height * .6, vx: (Math.random() - .5) * 3 * dpr, vy: (2 + Math.random() * 4) * dpr, r: (4 + Math.random() * 6) * dpr, a: Math.random() * 6, va: (Math.random() - .5) * .3, c: cols[Math.floor(Math.random() * cols.length)]}));
+  const cap = new Image(); cap.src = 'img/logo-256.png';
+  const P = Array.from({length: 180}, (_, i) => { const isCap = i % 3 === 0;
+    return {x: Math.random() * cv.width, y: -Math.random() * cv.height * .6, vx: (Math.random() - .5) * 3 * dpr, vy: (isCap ? 2.5 + Math.random() * 3 : 2 + Math.random() * 4) * dpr,
+      r: (isCap ? 26 + Math.random() * 22 : 4 + Math.random() * 6) * dpr, a: Math.random() * 6, va: (Math.random() - .5) * (isCap ? .12 : .3), c: cols[Math.floor(Math.random() * cols.length)], cap: isCap}; });
   const toast = document.createElement('div'); toast.className = 'toast100k';
   toast.innerHTML = `<b>100,000</b>beers. Together. 🍻${st.gb && st.gb.name ? `<div style="font-size:13px;margin-top:6px">Golden Beer by ${esc(st.gb.name)}</div>` : ''}`;
   document.body.appendChild(toast);
   const t0 = performance.now();
   (function f(t) {
     ctx.clearRect(0, 0, cv.width, cv.height);
-    P.forEach(p => { p.x += p.vx; p.y += p.vy; p.a += p.va; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.fillStyle = p.c; ctx.fillRect(-p.r / 2, -p.r / 4, p.r, p.r / 2); ctx.restore(); });
+    P.forEach(p => { p.x += p.vx; p.y += p.vy; p.a += p.va; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); if (p.cap && cap.complete && cap.naturalWidth) ctx.drawImage(cap, -p.r / 2, -p.r / 2, p.r, p.r); else if (!p.cap) { ctx.fillStyle = p.c; ctx.fillRect(-p.r / 2, -p.r / 4, p.r, p.r / 2); } ctx.restore(); });
     if (t - t0 < 4500) requestAnimationFrame(f); else { cv.remove(); toast.style.opacity = 0; setTimeout(() => toast.remove(), 700); }
   })(t0);
 }
@@ -1729,7 +1743,7 @@ function route() {
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === navKey));
   document.getElementById('view-title').textContent = VIEW_TITLES[r.view];
   curView = r.view;
-  if (r.view !== 'profile') document.title = 'One Million Beer 🍺';
+  if (r.view !== 'profile') document.title = 'One Million Beers 🍺';
   if (r.view === 'profile') renderProfile(r.arg);
   if (r.view === 'world') renderWorld();
   if (r.view === 'challenges') renderChallenges();
@@ -1824,6 +1838,9 @@ function badgeDefs() {
     {cat:'Honours', id:'top5',  icon:'⚡', name:'Top 5',   rule:'Top 5 of a full Mon–Sun week (excl. i.A.)', goal:1, val:(m,p)=>p.t||0},
     {cat:'Honours', id:'crown', icon:'👑', name:'Crowned', rule:'#1 of a full Mon–Sun week (excl. i.A.)',    goal:1, val:(m,p)=>p.c||0},
     {cat:'Honours', id:'golden', icon:'🍺', name:'Golden Beer', rule:'Posted a milestone beer: #10,000, #25,000, #50,000, #75,000, #100,000 and beyond', goal:1, val:(m)=>Object.values((profiles && profiles.goldenBeers) || {}).filter(g => g && g.name === m.name).length},
+    {cat:'Honours', id:'g100k', icon:'🏆', name:'Beer #100,000', rule:'Posted beer #100,000 (dashboard count). Only one person will ever have this.', goal:1,
+      val:(m)=>{ const g = profiles && profiles.goldenBeers && profiles.goldenBeers['100000']; return g && g.name === m.name ? 1 : 0; },
+      locked: !(profiles && profiles.goldenBeers && profiles.goldenBeers['100000'])},
     {cat:'Honours', id:'champ', icon:'🥇', name:'Challenge Champion', rule:'Most beers of everyone on a challenge day (excl. i.A.)', goal:1, val:(m,p)=>(p.cc||[]).length},
     wit(10000, 'There at 10K', '🎟️'), wit(25000, 'There at 25K', '🎫'), wit(50000, 'There at 50K', '🪩'),
     wit(75000, 'There at 75K', '🛰️'), wit(100000, 'There at 100K', '🎆'), wit(250000, 'There at 250K', '🌠'),
@@ -1992,7 +2009,7 @@ function renderProfile(slug) {
     el.innerHTML = back + `<div class="empty">${profiles ? 'Profile not found.' : 'Profiles go live with the next data upload.'}</div>`;
     return;
   }
-  document.title = displayName(name) + ' · One Million Beer 🍺';
+  document.title = displayName(name) + ' · One Million Beers 🍺';
   /* title shows the name in the tab only; analytics gets the generic title from route() */
   const end = profiles.endDate;
   const endD = keyToDate(end);
