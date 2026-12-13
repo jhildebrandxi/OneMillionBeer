@@ -548,7 +548,7 @@
     },
     {
       "name": "~ Nico",
-      "posts": 524,
+      "posts": 525,
       "iaPosts": 1,
       "daysAgo": 0,
       "ppw": 11.4,
@@ -566,6 +566,27 @@
       "last7": 11,
       "rankCurr": 27,
       "rankPrev": 30
+    },
+    {
+      "name": "~ Fabi F",
+      "posts": 523,
+      "iaPosts": 9,
+      "daysAgo": 0,
+      "ppw": 11.5,
+      "memDays": 319,
+      "streak": 7,
+      "streakStart": "2026-08-03",
+      "streakEnd": "2026-08-09",
+      "currentStreak": 2,
+      "hasLeft": false,
+      "joinStr": "28.01.26",
+      "lastStr": "13.12.26",
+      "lastKey": "2026-12-13",
+      "joinKey": "2026-01-28",
+      "lastJoinKey": "2026-01-28",
+      "last7": 6,
+      "rankCurr": 27,
+      "rankPrev": 26
     },
     {
       "name": "~ BrunoUno",
@@ -587,27 +608,6 @@
       "last7": 10,
       "rankCurr": 26,
       "rankPrev": 27
-    },
-    {
-      "name": "~ Fabi F",
-      "posts": 522,
-      "iaPosts": 9,
-      "daysAgo": 0,
-      "ppw": 11.5,
-      "memDays": 319,
-      "streak": 7,
-      "streakStart": "2026-08-03",
-      "streakEnd": "2026-08-09",
-      "currentStreak": 2,
-      "hasLeft": false,
-      "joinStr": "28.01.26",
-      "lastStr": "13.12.26",
-      "lastKey": "2026-12-13",
-      "joinKey": "2026-01-28",
-      "lastJoinKey": "2026-01-28",
-      "last7": 6,
-      "rankCurr": 27,
-      "rankPrev": 26
     },
     {
       "name": "~ Pascal",
@@ -799,6 +799,27 @@
       "rankPrev": 35
     },
     {
+      "name": "~ Vincent Brandner",
+      "posts": 455,
+      "iaPosts": 3,
+      "daysAgo": 0,
+      "ppw": 9.7,
+      "memDays": 328,
+      "streak": 8,
+      "streakStart": "2026-02-07",
+      "streakEnd": "2026-02-14",
+      "currentStreak": 2,
+      "hasLeft": false,
+      "joinStr": "19.01.26",
+      "lastStr": "13.12.26",
+      "lastKey": "2026-12-13",
+      "joinKey": "2026-01-19",
+      "lastJoinKey": "2026-01-19",
+      "last7": 8,
+      "rankCurr": 37,
+      "rankPrev": 36
+    },
+    {
       "name": "~ Michael",
       "posts": 455,
       "iaPosts": 2,
@@ -818,27 +839,6 @@
       "last7": 9,
       "rankCurr": 39,
       "rankPrev": 38
-    },
-    {
-      "name": "~ Vincent Brandner",
-      "posts": 454,
-      "iaPosts": 3,
-      "daysAgo": 0,
-      "ppw": 9.7,
-      "memDays": 328,
-      "streak": 8,
-      "streakStart": "2026-02-07",
-      "streakEnd": "2026-02-14",
-      "currentStreak": 2,
-      "hasLeft": false,
-      "joinStr": "19.01.26",
-      "lastStr": "13.12.26",
-      "lastKey": "2026-12-13",
-      "joinKey": "2026-01-19",
-      "lastJoinKey": "2026-01-19",
-      "last7": 8,
-      "rankCurr": 37,
-      "rankPrev": 36
     },
     {
       "name": "~ Moritz",
@@ -1493,7 +1493,7 @@
     },
     {
       "name": "~ Luis",
-      "posts": 304,
+      "posts": 305,
       "iaPosts": 0,
       "daysAgo": 0,
       "ppw": 6.6,
@@ -35221,8 +35221,8 @@
       "lastJoinKey": "2026-08-17"
     }
   ],
-  "totalPosts": 99478,
-  "postsAccepted": 99478,
-  "counter": 99801,
-  "updated": "13.12.2026, 20:41"
+  "totalPosts": 99482,
+  "postsAccepted": 99482,
+  "counter": 99805,
+  "updated": "13.12.2026, 20:43"
 }
