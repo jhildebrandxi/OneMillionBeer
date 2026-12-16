@@ -1,5 +1,5 @@
 {
-  "updated": "16.12.2026, 18:33",
+  "updated": "16.12.2026, 21:00",
   "bestDayEver": {
     "date": "2026-10-24",
     "count": 1225,
@@ -553,6 +553,10 @@
         "count": 3
       },
       {
+        "name": "~ Simon",
+        "count": 3
+      },
+      {
         "name": "~ Allan",
         "count": 3
       },
@@ -690,10 +694,6 @@
       },
       {
         "name": "~ Flexer",
-        "count": 2
-      },
-      {
-        "name": "~ Simon Leuthner",
         "count": 2
       },
       {
@@ -1133,10 +1133,6 @@
         "count": 1
       },
       {
-        "name": "~ Simon",
-        "count": 1
-      },
-      {
         "name": "~ Simon Zerle",
         "count": 1
       },
@@ -1290,9 +1286,9 @@
           277,
           432,
           633,
-          1002,
-          1226,
-          1565,
+          1021,
+          1259,
+          1593,
           1520,
           1188,
           824
@@ -1402,7 +1398,7 @@
           400
         ]
       ],
-      "total": 100020
+      "total": 100100
     },
     "last8w": {
       "counts": [
@@ -1606,7 +1602,7 @@
       "name": "Germany",
       "num": "276",
       "first": "2025-12-30",
-      "numbers": 2551
+      "numbers": 2554
     },
     {
       "iso": "AT",
