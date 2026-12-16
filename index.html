@@ -2349,14 +2349,6 @@ function badgeDefs() {
   });
   MANUAL_EX.forEach(x => defs.push({cat:'Exclusive', ex:'golden', id:x.id, icon:x.icon, name:x.name, goal:1, rule:x.rule, holder:x.holder, when:x.when,
     val:(m)=> m.name === x.holder ? 1 : 0}));
-  if (exInfo) FIRST_IDS.forEach(id => {
-    const base = defs.find(b => b.id === id), F = exInfo.first[id];
-    if (!base || !F || F.slugs.length !== 1 || !exInfo.names[F.slugs[0]]) return;   // a tie on the first day is not exclusive
-    const slug = F.slugs[0];
-    defs.push({cat:'Exclusive', ex:'first', id:'first-' + id, icon:base.icon, name:'First: ' + base.name, goal:1,
-      rule:`First member of the group to earn "${base.name}" (${base.rule}). Only one person has it.`, holder:exInfo.names[slug],
-      when:fmtDateStr(blDayKey(F.n)), val:(m)=> ((profiles.members[m.name] || {}).s === slug) ? 1 : 0});
-  });
   const ORDER = ['Exclusive','Beers','Streaks','Consistency','In one day','Best week','Best month','Time of day','Weekdays','Group','Honours','Challenges','Loyalty','Holidays','There from the start','Events'];
   return defs.map((b, i) => [b, i]).sort((a, c) => (ORDER.indexOf(a[0].cat) - ORDER.indexOf(c[0].cat)) || (a[1] - c[1])).map(x => x[0]);
 }
@@ -2465,7 +2457,11 @@ function drawProfileBadges() {
     let extra = '';
     if (info) {
       const n = mine[b.id], F = info.first[b.id], H = info.holders[b.id] || 0;
-      if (b.cat === 'Exclusive') extra += `<br>${b.when ? 'Earned ' + esc(b.when) + ' · ' : ''}only one person has it`;
+      if (b.cat === 'Exclusive') {
+        const when = b.when ? 'Earned ' + esc(b.when) + ' · ' : '';
+        if (b.ex === 'first') { const HB = info.holders[b.base] || 0; extra += `<br>${when}first of ${HB.toLocaleString('en')} member${HB === 1 ? '' : 's'} to earn “${esc(b.name.replace(/^First: /, ''))}”`; }
+        else extra += `<br>${when}only one person has it`;
+      }
       else if (got(si) && n !== undefined) extra += `<br>Unlocked on ${esc(fmtDateStr(blDayKey(n)))}`;
       if (F && !b.event && b.cat !== 'Exclusive') extra += `<br>🥇 First in the group: ${F.slugs.length > 3 ? (F.slugs.includes(pfSlug) ? `<b>you</b> and ${F.slugs.length - 1} others on the same day` : `${F.slugs.length} members on the same day`) : F.slugs.map(sl => info.names[sl] ? (sl === pfSlug ? '<b>you</b>' : nameLink(info.names[sl])) : '').filter(Boolean).join(', ')} · ${esc(fmtDateStr(blDayKey(F.n)))}`;
       if (H && b.cat !== 'Exclusive') extra += `<br>${H.toLocaleString('en')} member${H === 1 ? ' has' : 's have'} it`;
