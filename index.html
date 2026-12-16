@@ -9,6 +9,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('set', {page_title: 'OMB', page_location: location.origin + location.pathname});   // never the real title/URL (they contain member names)
   gtag('config', 'G-ZP3J5CBJCV', {send_page_view: false}); // page views are sent from route() without member names
 </script>
 <title>One Million Beers 🍺</title>
@@ -460,6 +461,23 @@ tr.clk{cursor:pointer}
 .bd .bb i{display:block;height:100%;background:var(--amber)}
 .bd.new{border-color:var(--amber)}.bd .bnw{color:var(--amber);font-weight:700;letter-spacing:.06em}
 .bd.lock{opacity:.5}.bd.lock .bi{filter:grayscale(1)}
+.bd.ex{border-color:#E8A43A;background:linear-gradient(160deg,rgba(232,164,58,.18),transparent 75%);box-shadow:0 0 0 1px rgba(232,164,58,.25)}
+.bd .bp.rare{color:var(--amber-mid);font-weight:600}
+.ex-more{margin-top:10px}.ex-more summary{cursor:pointer;font-size:11px;font-weight:600;color:var(--text-3);text-transform:uppercase;letter-spacing:.05em;padding:4px 0}
+.honor{margin-bottom:1rem;border:1px solid rgba(232,164,58,.55);border-radius:14px;background:linear-gradient(135deg,rgba(250,199,117,.28),rgba(250,199,117,.08));padding:.9rem 1rem}
+.honor h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--amber-mid);margin:0 0 .7rem;font-weight:700}
+.honor-g{display:grid;grid-template-columns:1fr;gap:.7rem}
+@media(min-width:640px){.honor-g{grid-template-columns:1fr 1fr}}
+.honor-c{display:flex;gap:12px;align-items:center;background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:.7rem}
+.honor-c img{width:84px;height:112px;object-fit:cover;border-radius:8px;flex:none}
+.honor-i{font-size:34px;flex:none;width:84px;text-align:center}
+.honor-c .k{font-size:11px;color:var(--text-2);text-transform:uppercase;letter-spacing:.05em}
+.honor-c .n{font-size:18px;font-weight:700;margin:2px 0}
+.honor-c .d{font-size:12.5px;color:var(--text-2);line-height:1.4}
+.honor-f{margin-top:.6rem;font-size:11.5px;color:var(--text-3)}
+.ex-wall{display:flex;flex-direction:column;gap:6px}
+.ex-row{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid rgba(232,164,58,.4);border-radius:10px;background:rgba(232,164,58,.08)}
+.ex-i{font-size:24px;line-height:1}.ex-t{flex:1;font-size:13px;line-height:1.35;min-width:0}.ex-d{font-size:11px;color:var(--text-3);white-space:nowrap}
 .pf-bf{display:flex;gap:6px;margin:0 0 .6rem}
 .pf-bf button{font-family:var(--font);font-size:12px;padding:4px 12px;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--text-2);cursor:pointer}
 .pf-bf button.on{border-color:var(--amber);color:var(--text);font-weight:600}
@@ -677,6 +695,7 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
   <div id="loading"><div class="spinner"></div><p>Loading data…</p></div>
 
   <div id="app" style="display:none">
+    <div class="honor" id="honor" style="display:none"></div>
 
     <!-- ================= OVERVIEW ================= -->
     <section class="view" id="v-overview">
@@ -2161,7 +2180,12 @@ function route() {
   // back from a profile → same spot in the list; everything else starts at the top
   window.scrollTo(0, (r.view === 'members' && prev === 'profile') ? (scrollMem.members || 0) : 0);
   {
-    try { gtag('event', 'page_view', {page_title: 'OMB · ' + VIEW_TITLES[r.view], page_location: location.origin + location.pathname + '#/' + (r.view === 'overview' ? '' : r.view)}); } catch (e) {}
+    try {
+      // Every later event (scroll, quiz_answer, duel_view …) would otherwise carry the real tab title and URL, i.e. member names. Overwrite both for the whole session.
+      const pt = 'OMB · ' + VIEW_TITLES[r.view], pl = location.origin + location.pathname + '#/' + (r.view === 'overview' ? '' : r.view);
+      gtag('set', {page_title: pt, page_location: pl});
+      gtag('event', 'page_view', {page_title: pt, page_location: pl});
+    } catch (e) {}
   }
   firstRoute = false;
 }
@@ -2192,10 +2216,11 @@ const profilesPromise = (async () => {
     if (r2.ok) {
       blog = await r2.json();
       // ignore logbook entries for badges that are locked right now (e.g. a milestone that was logged too early)
-      try { const lk = badgeDefs().filter(b => b.locked).map(b => b.id); Object.values(blog.d || {}).forEach(bs => lk.forEach(id => { delete bs[id]; })); } catch (e) {}
+      try { const lk = badgeDefs().filter(b => b.locked).map(b => b.id); Object.values(blog.d || {}).forEach(bs => lk.forEach(id => { delete bs[id]; })); _blMemo = null; } catch (e) {}
     }
   } catch (e) { /* no badge logbook yet → just no dates */ }
   profilesReady = true;
+  try { renderHonor(); } catch (e) {}
 })();
 function slugOf(name) { const p = profiles && profiles.members && profiles.members[name]; return p ? p.s : null; }
 function nameLink(name) {
@@ -2216,6 +2241,9 @@ const sumA = (a, from, to) => { let t = 0; for (let i = from; i < to; i++) t += 
 // ---------- Badges ----------
 // Personal-record badges (streaks, time of day) use OWN beers only (excl. i.A.), like the Hall of Fame.
 // Milestones count every beer, like the leaderboard. Challenge badges: any beer on that day.
+// Badges whose first earner gets a permanent "First: ..." badge (only if exactly one member was first, i.e. no tie on that day).
+const FIRST_IDS = ['c1k','c15','c2k','c25','c3k','c5k','month','s60','s90','s100','s180','s365','d25','d50','d75','bw50','bw75','bw100','bm150','bm300','bm500',
+  'run10','run25','wing50','wing250','rec10','rec25','rec50','crown','crown3','crown10','crown25','top10','top50','dd25','dd100','champ3','clock','spread'];
 function badgeDefs() {
   const ms = (profiles && profiles.milestones) || {};
   const wit = (n, name, icon) => ({cat:'There from the start', id:'w' + n, icon, name, goal:1,
@@ -2251,10 +2279,6 @@ function badgeDefs() {
     {cat:'Loyalty', id:'y1',  icon:'🌳', name:'One Year',     rule:'1 year in the group',    goal:365, val:(m)=>m.memDays||0},
     {cat:'Honours', id:'top5',  icon:'⚡', name:'Top 5',   rule:'Top 5 of a full Mon–Sun week (excl. i.A.)', goal:1, val:(m,p)=>p.t||0},
     {cat:'Honours', id:'crown', icon:'👑', name:'Crowned', rule:'#1 of a full Mon–Sun week (excl. i.A.)',    goal:1, val:(m,p)=>p.c||0},
-    {cat:'Honours', id:'golden', icon:'🍺', name:'Golden Beer', rule:'Posted a milestone beer: #10,000, #25,000, #50,000, #75,000, #100,000 and beyond', goal:1, val:(m)=>Object.values((profiles && profiles.goldenBeers) || {}).filter(g => g && g.name === m.name).length},
-    {cat:'Honours', id:'g100k', icon:'🏆', name:'Beer #100,000', rule:'Posted beer #100,000 (dashboard count). Only one person will ever have this.', goal:1,
-      val:(m)=>{ const g = profiles && profiles.goldenBeers && profiles.goldenBeers['100000']; return g && g.name === m.name ? 1 : 0; },
-      locked: !(profiles && profiles.goldenBeers && profiles.goldenBeers['100000'])},
     {cat:'Honours', id:'champ', icon:'🥇', name:'Challenge Champion', rule:'Most beers of everyone on a challenge day (excl. i.A.)', goal:1, val:(m,p)=>(p.cc||[]).length},
     wit(10000, 'There at 10K', '🎟️'), wit(25000, 'There at 25K', '🎫'), wit(50000, 'There at 50K', '🪩'),
     wit(75000, 'There at 75K', '🛰️'), wit(100000, 'There at 100K', '🎆'), wit(250000, 'There at 250K', '🌠'),
@@ -2313,13 +2337,62 @@ function badgeDefs() {
     rule:`Posted a beer on ${fmtDateStr(c.date)} — ${c.count.toLocaleString('en')} beers that day`,
     val:(m,p)=>(p.ch||[]).includes(c.date) ? 1 : 0
   }));
-  const ORDER = ['Beers','Streaks','Consistency','In one day','Best week','Best month','Time of day','Weekdays','Group','Honours','Challenges','Loyalty','Holidays','There from the start','Events'];
+  // ---- Exclusive: unique by design (one holder each). A badge only exists once it has been earned, so nothing is ever shown greyed out. ----
+  const exInfo = blInfo();
+  const gbs = (profiles && profiles.goldenBeers) || {};
+  Object.keys(gbs).map(Number).sort((a, b) => b - a).forEach(n => {
+    const g = gbs[n]; if (!g || !g.name) return;
+    defs.push({cat:'Exclusive', ex:'golden', id:'gb' + n, icon:'🍺', name:'Golden Beer #' + n.toLocaleString('en'), goal:1,
+      rule:`Posted beer #${n.toLocaleString('en')} (dashboard count). Only one person has it.`, holder:g.name,
+      when:g.ts ? fmtDateStr(new Date(g.ts).toLocaleDateString('sv-SE', {timeZone:'Europe/Berlin'})) : '',
+      val:(m)=> g.name === m.name ? 1 : 0});
+  });
+  MANUAL_EX.forEach(x => defs.push({cat:'Exclusive', ex:'golden', id:x.id, icon:x.icon, name:x.name, goal:1, rule:x.rule, holder:x.holder, when:x.when,
+    val:(m)=> m.name === x.holder ? 1 : 0}));
+  if (exInfo) FIRST_IDS.forEach(id => {
+    const base = defs.find(b => b.id === id), F = exInfo.first[id];
+    if (!base || !F || F.slugs.length !== 1 || !exInfo.names[F.slugs[0]]) return;   // a tie on the first day is not exclusive
+    const slug = F.slugs[0];
+    defs.push({cat:'Exclusive', ex:'first', id:'first-' + id, icon:base.icon, name:'First: ' + base.name, goal:1,
+      rule:`First member of the group to earn "${base.name}" (${base.rule}). Only one person has it.`, holder:exInfo.names[slug],
+      when:fmtDateStr(blDayKey(F.n)), val:(m)=> ((profiles.members[m.name] || {}).s === slug) ? 1 : 0});
+  });
+  const ORDER = ['Exclusive','Beers','Streaks','Consistency','In one day','Best week','Best month','Time of day','Weekdays','Group','Honours','Challenges','Loyalty','Holidays','There from the start','Events'];
   return defs.map((b, i) => [b, i]).sort((a, c) => (ORDER.indexOf(a[0].cat) - ORDER.indexOf(c[0].cat)) || (a[1] - c[1])).map(x => x[0]);
+}
+
+// ---------- 24 h honour banner (shows itself only between from and until) ----------
+const HONOR = {
+  from:  '2026-12-16T20:55:00+01:00',
+  until: '2026-12-17T20:55:00+01:00',
+  winner:{name:'~ Hannes', photo:'img/golden_100k.jpg', when:'16.12.2026, 18:21'},
+  tipper:{name:'Daniel Reuter', tip:'16.12.2026, 19:48'}
+};
+// Manual Exclusive badges (one holder each, awarded by the admin). Permanent.
+const MANUAL_EX = [
+  {id:'tip100k', icon:'🎯', name:'100K Tip Champion', holder:'Daniel Reuter', when:'16.12.2026',
+   rule:'Won the guessing game for the 100,000th beer (tip: 16.12.2026, 19:48). Only one person has it.'}
+];
+function renderHonor() {
+  const el = document.getElementById('honor'); if (!el) return;
+  const now = Date.now();
+  if (now < Date.parse(HONOR.from) || now >= Date.parse(HONOR.until)) { el.style.display = 'none'; return; }
+  const w = HONOR.winner, t = HONOR.tipper;
+  el.innerHTML = `<h2>🏆 100,000 beers · honoured for 24 hours</h2><div class="honor-g">
+    <div class="honor-c"><img src="${w.photo}" alt="The 100,000th beer" loading="lazy"><div><div class="k">Golden Beer #100,000</div><div class="n">${nameLink(w.name).replace(esc(w.name), esc(displayName(w.name)))}</div><div class="d">Posted beer #100,000 on ${esc(w.when)}. The winning beer, on the wall for today.</div></div></div>
+    <div class="honor-c"><div class="honor-i">🎯</div><div><div class="k">100K Tip Champion</div><div class="n">${nameLink(t.name)}</div><div class="d">Won the guessing game with a tip of ${esc(t.tip)}.</div></div></div>
+  </div><div class="honor-f">Both keep an exclusive badge on their profile.</div>`;
+  el.style.display = 'block';
 }
 // ---------- Badge logbook (data/badgelog.json: first day each member unlocked each badge) ----------
 // Event badges (challenge days) are left out of "most new" and "first": everyone who posted that day gets one.
+let _blMemo = null, _blMemoKey = null;
 function blInfo() {
   if (!blog || !profiles) return null;
+  if (_blMemo && _blMemoKey === blog && _blMemo.p === profiles) return _blMemo.v;
+  const v = blInfoBuild(); _blMemo = {v, p: profiles}; _blMemoKey = blog; return v;
+}
+function blInfoBuild() {
   const names = {}; Object.entries(profiles.members || {}).forEach(([n, p]) => { names[p.s] = n; });
   const first = {}, holders = {};
   Object.entries(blog.d || {}).forEach(([sl, bs]) => Object.entries(bs).forEach(([id, n]) => {
@@ -2377,10 +2450,11 @@ function drawProfileBadges() {
   const newLine = (info && (cnt(7) || cnt(30))) ? `<p class="pf-note" style="margin:0 0 .6rem">🆕 <b>${cnt(7)}</b> new in the last 7 days · <b>${cnt(30)}</b> in the last 30 days</p>` : '';
   const cats = [...new Set(defs.map(b => b.cat))];
   const body = cats.map(cat => {
-    const idx = defs.map((b, i) => i).filter(i => defs[i].cat === cat);
+    let idx = defs.map((b, i) => i).filter(i => defs[i].cat === cat);
+    if (cat === 'Exclusive') idx = idx.filter(got);   // exclusive badges exist only for their holder
     const shown = idx.filter(i => f === 'all' || (f === 'earned' ? got(i) : (!got(i) && !defs[i].event)));
     if (!shown.length) return '';
-    return `<div class="bcat">${esc(cat)} <span class="muted">· ${idx.filter(got).length}/${idx.length}</span></div>
+    return `<div class="bcat">${esc(cat)} <span class="muted">· ${cat === 'Exclusive' ? idx.length : idx.filter(got).length + '/' + idx.length}</span></div>
       <div class="bdg-grid">${shown.map(i => badgeTile(defs[i], vals[i], 'button', isNew(i)).replace('class="bd', `class="bd${pfSel === defs[i].id ? ' sel' : ''}`)).join('')}</div>`;
   }).join('') || '<div class="empty">Nothing here yet.</div>';
   const si = defs.findIndex(b => b.id === pfSel);
@@ -2391,9 +2465,10 @@ function drawProfileBadges() {
     let extra = '';
     if (info) {
       const n = mine[b.id], F = info.first[b.id], H = info.holders[b.id] || 0;
-      if (got(si) && n !== undefined) extra += `<br>Unlocked on ${esc(fmtDateStr(blDayKey(n)))}`;
-      if (F && !b.event) extra += `<br>🥇 First in the group: ${F.slugs.length > 3 ? (F.slugs.includes(pfSlug) ? `<b>you</b> and ${F.slugs.length - 1} others on the same day` : `${F.slugs.length} members on the same day`) : F.slugs.map(sl => info.names[sl] ? (sl === pfSlug ? '<b>you</b>' : nameLink(info.names[sl])) : '').filter(Boolean).join(', ')} · ${esc(fmtDateStr(blDayKey(F.n)))}`;
-      if (H) extra += `<br>${H.toLocaleString('en')} member${H === 1 ? ' has' : 's have'} it`;
+      if (b.cat === 'Exclusive') extra += `<br>${b.when ? 'Earned ' + esc(b.when) + ' · ' : ''}only one person has it`;
+      else if (got(si) && n !== undefined) extra += `<br>Unlocked on ${esc(fmtDateStr(blDayKey(n)))}`;
+      if (F && !b.event && b.cat !== 'Exclusive') extra += `<br>🥇 First in the group: ${F.slugs.length > 3 ? (F.slugs.includes(pfSlug) ? `<b>you</b> and ${F.slugs.length - 1} others on the same day` : `${F.slugs.length} members on the same day`) : F.slugs.map(sl => info.names[sl] ? (sl === pfSlug ? '<b>you</b>' : nameLink(info.names[sl])) : '').filter(Boolean).join(', ')} · ${esc(fmtDateStr(blDayKey(F.n)))}`;
+      if (H && b.cat !== 'Exclusive') extra += `<br>${H.toLocaleString('en')} member${H === 1 ? ' has' : 's have'} it`;
     }
     detail = `<div class="holders"><b>${b.icon} ${esc(b.name)}</b> — ${esc(b.rule)}<br>${st}${extra}</div>`;
   }
@@ -2404,9 +2479,12 @@ function drawProfileBadges() {
 function badgeTile(b, v, tag, isNew) {
   const on = v >= b.goal;
   const prog = on ? '' : b.event ? 'missed' : (b.goal > 1 ? `${Math.min(v, b.goal).toLocaleString('en')}/${b.goal.toLocaleString('en')}` : 'locked');
+  const rinfo = (on && !b.event && b.cat !== 'Exclusive' && !/^w\d/.test(b.id)) ? blInfo() : null;
+  const H = rinfo ? (rinfo.holders[b.id] || 0) : 0;
+  const rare = (H >= 1 && H <= 3) ? `<div class="bp rare">only ${H} so far</div>` : '';
   const bar = (!on && !b.event && b.goal > 1 && v > 0) ? `<div class="bb"><i style="width:${Math.min(100, v / b.goal * 100).toFixed(0)}%"></i></div>` : '';
-  return `<${tag} class="bd${on ? '' : ' lock'}${isNew ? ' new' : ''}" title="${esc(b.rule)}"${tag === 'button' ? ` data-b="${b.id}"` : ''}>
-    <div class="bi">${b.icon}</div><div class="bn">${esc(b.name)}</div>${prog ? `<div class="bp">${prog}</div>` : ''}${isNew ? '<div class="bp bnw">NEW</div>' : ''}${bar}</${tag}>`;
+  return `<${tag} class="bd${on ? '' : ' lock'}${isNew ? ' new' : ''}${b.cat === 'Exclusive' ? ' ex' : ''}" title="${esc(b.rule)}"${tag === 'button' ? ` data-b="${b.id}"` : ''}>
+    <div class="bi">${b.icon}</div><div class="bn">${esc(b.name)}</div>${prog ? `<div class="bp">${prog}</div>` : ''}${rare}${isNew ? '<div class="bp bnw">NEW</div>' : ''}${bar}</${tag}>`;
 }
 
 // ---------- Profile page ----------
@@ -2457,7 +2535,8 @@ function renderProfile(slug) {
 
   const defs = badgeDefs();
   const vals = defs.map(b => b.val(m, p));
-  const unlocked = defs.filter((b, i) => vals[i] >= b.goal).length;
+  const unlocked = defs.filter((b, i) => b.cat !== 'Exclusive' && vals[i] >= b.goal).length;
+  const nStd = defs.filter(b => b.cat !== 'Exclusive').length, nEx = defs.filter((b, i) => b.cat === 'Exclusive' && vals[i] >= b.goal).length;
 
   el.innerHTML = `
     ${back}
@@ -2489,7 +2568,7 @@ function renderProfile(slug) {
     </div>
 
     <div class="card">
-      <div class="card-t">🎖️ Badges <span class="muted">· ${unlocked}/${defs.length} unlocked</span><a class="more" href="#/records">all badges →</a></div>
+      <div class="card-t">🎖️ Badges <span class="muted">· ${unlocked}/${nStd} unlocked${nEx ? ` · ${nEx} exclusive` : ''}</span><a class="more" href="#/records">all badges →</a></div>
       <div id="pf-badges"></div>
     </div>
 
@@ -2580,7 +2659,7 @@ function wrData(slug) {
   else if (after >= 35) st = {t: ['AFTER WORK', 'CLUB'], l: `${after}% of your beers between 4 and 8 pm`};
   else if (late >= 40) st = {t: ['PRIME TIME', 'DRINKER'], l: `${late}% of your beers between 8 pm and midnight`};
   else st = {t: ['ALL-ROUND', 'DRINKER'], l: favD === null ? '' : `${HM_DAYS_LONG[favD]}s are your day`};
-  const defs = badgeDefs(), unlocked = defs.filter(b => b.val(m, p) >= b.goal).length;
+  const defs = badgeDefs().filter(b => b.cat !== 'Exclusive'), unlocked = defs.filter(b => b.val(m, p) >= b.goal).length;
   return {name, dn: displayName(name), m, p, months, h, w, favH, favD, st, total: m.posts, rank: rankIdx[name] || null,
     pool: members.filter(x => !x.hasLeft).length, unlocked, nDefs: defs.length};
 }
@@ -2799,8 +2878,14 @@ function renderBadgeOverview() {
   const pool = members.filter(m => !m.hasLeft && profiles.members[m.name]);
   const holders = defs.map(b => pool.filter(m => b.val(m, profiles.members[m.name]) >= b.goal));
   box.style.display = 'block';
+  const exDefs = defs.filter(b => b.cat === 'Exclusive');
+  const exRow = b => `<div class="ex-row"><span class="ex-i">${b.icon}</span><span class="ex-t"><b>${esc(b.name)}</b><br><span class="muted">${nameLink(b.holder)}</span></span><span class="ex-d">${esc(b.when || '')}</span></div>`;
+  const exHtml = exDefs.length ? `<div class="bcat">🏅 Hall of Exclusives <span class="muted">· one holder each</span></div>
+    <div class="ex-wall">${exDefs.filter(b => b.ex === 'golden').map(exRow).join('')}</div>
+    ${exDefs.some(b => b.ex === 'first') ? `<details class="ex-more"><summary>First to earn · ${exDefs.filter(b => b.ex === 'first').length} badges</summary><div class="ex-wall" style="margin-top:6px">${exDefs.filter(b => b.ex === 'first').map(exRow).join('')}</div></details>` : ''}` : '';
   box.innerHTML = `<div class="card-t">🎖️ Badges <span class="muted">· share of our members who have each one — tap to see who</span></div>
-    ${[...new Set(defs.map(b => b.cat))].map(cat => `<div class="bcat">${esc(cat)}</div><div class="bdg-grid">${defs.map((b, i) => b.cat !== cat ? '' : `<button class="bd${badgeSel === b.id ? ' sel' : ''}${holders[i].length ? '' : ' lock'}" data-b="${b.id}" title="${esc(b.rule)}">
+    ${exHtml}
+    ${[...new Set(defs.map(b => b.cat))].filter(c => c !== 'Exclusive').map(cat => `<div class="bcat">${esc(cat)}</div><div class="bdg-grid">${defs.map((b, i) => b.cat !== cat ? '' : `<button class="bd${badgeSel === b.id ? ' sel' : ''}${holders[i].length ? '' : ' lock'}" data-b="${b.id}" title="${esc(b.rule)}">
       <div class="bi">${b.icon}</div><div class="bn">${esc(b.name)}</div><div class="bp">${holders[i].length ? Math.max(1, Math.round(holders[i].length / pool.length * 100)) + '%' : (b.locked ? 'soon' : '–')}</div></button>`).join('')}</div>`).join('')}
     <div id="holders"></div>`;
   box.querySelectorAll('button.bd').forEach(btn => btn.onclick = () => {

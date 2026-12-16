@@ -593,6 +593,8 @@ function buildProfiles(parsed, history) {
   const dmr = dayMaxAndRuns(parsed.postEvents);
   const champs = challengeChampions(parsed.postEvents, doneDays);
   const MS = [10000, 25000, 50000, 75000, 100000, 250000, 500000, 1000000];
+  // Golden Beer milestones (one exclusive badge each, only created once someone has posted that beer)
+  const GOLDEN_MS = [10000, 25000, 50000, 75000, 100000, 150000, 200000, 250000, 300000, 400000, 500000, 600000, 700000, 750000, 800000, 900000, 1000000];
   const posters = new Set(parsed.members.filter(m => m.posts > 0).map(m => m.name));
   // slugs: earliest first post keeps the plain slug
   const order = [...parsed.members].sort((a, b) =>
@@ -657,7 +659,7 @@ function buildProfiles(parsed, history) {
     peopleRecord,
     challengeDays: doneDays.map(c => ({ ...c, people: ppl[c.date] || 0, count: (history.daily || {})[c.date] || 0, champs: champs[c.date].names, champCount: champs[c.date].count })),
     milestones: milestoneDatesFromEvents(parsed, MS),   // same source as the dashboard count + Golden Beers (history.daily counts raw photos, incl. ignored ones)
-    goldenBeers: goldenBeers(parsed, MS, optout),
+    goldenBeers: goldenBeers(parsed, GOLDEN_MS, optout),
     upcoming: UPCOMING,
     members: out
   };
