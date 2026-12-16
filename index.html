@@ -2349,6 +2349,29 @@ function badgeDefs() {
   });
   MANUAL_EX.forEach(x => defs.push({cat:'Exclusive', ex:'golden', id:x.id, icon:x.icon, name:x.name, goal:1, rule:x.rule, holder:x.holder, when:x.when,
     val:(m)=> m.name === x.holder ? 1 : 0}));
+  // ---- Exclusive "solo": any normal badge that exactly one active member has right now. It drops out as soon as a second member earns it. ----
+  try {
+    const key = members.length + '|' + counterTotal + '|' + (profiles && profiles.updated);
+    if (!_soloMemo || _soloMemo.key !== key) {
+      const pool = members.filter(m => !m.hasLeft && profiles && profiles.members && profiles.members[m.name]);
+      const res = {};
+      defs.forEach(b => {
+        if (b.cat === 'Exclusive' || b.event || b.locked || /^w\d/.test(b.id) || b.id.startsWith('ch-')) return;
+        const h = pool.filter(m => b.val(m, profiles.members[m.name]) >= b.goal);
+        if (h.length === 1) res[b.id] = h[0].name;
+      });
+      _soloMemo = {key, res};
+    }
+    const baseDefs = defs.filter(b => _soloMemo.res[b.id]);
+    baseDefs.forEach(b => {
+      const holder = _soloMemo.res[b.id];
+      const F = exInfo && exInfo.first[b.id];
+      const when = (F && F.slugs.length === 1 && exInfo.names[F.slugs[0]] === holder) ? fmtDateStr(blDayKey(F.n)) : '';
+      defs.push({cat:'Exclusive', ex:'solo', id:'solo-' + b.id, icon:b.icon, name:b.name, goal:1,
+        rule:`${b.rule}. Only one member has it so far. It leaves Exclusive as soon as a second member earns it.`, holder, when,
+        val:(m)=> m.name === holder ? 1 : 0});
+    });
+  } catch (e) { /* solo badges are a bonus, never break the page */ }
   const ORDER = ['Exclusive','Beers','Streaks','Consistency','In one day','Best week','Best month','Time of day','Weekdays','Group','Honours','Challenges','Loyalty','Holidays','There from the start','Events'];
   return defs.map((b, i) => [b, i]).sort((a, c) => (ORDER.indexOf(a[0].cat) - ORDER.indexOf(c[0].cat)) || (a[1] - c[1])).map(x => x[0]);
 }
@@ -2378,7 +2401,7 @@ function renderHonor() {
 }
 // ---------- Badge logbook (data/badgelog.json: first day each member unlocked each badge) ----------
 // Event badges (challenge days) are left out of "most new" and "first": everyone who posted that day gets one.
-let _blMemo = null, _blMemoKey = null;
+let _blMemo = null, _blMemoKey = null, _soloMemo = null;
 function blInfo() {
   if (!blog || !profiles) return null;
   if (_blMemo && _blMemoKey === blog && _blMemo.p === profiles) return _blMemo.v;
@@ -2460,7 +2483,7 @@ function drawProfileBadges() {
       if (b.cat === 'Exclusive') {
         const when = b.when ? 'Earned ' + esc(b.when) + ' · ' : '';
         if (b.ex === 'first') { const HB = info.holders[b.base] || 0; extra += `<br>${when}first of ${HB.toLocaleString('en')} member${HB === 1 ? '' : 's'} to earn “${esc(b.name.replace(/^First: /, ''))}”`; }
-        else extra += `<br>${when}only one person has it`;
+        else extra += `<br>${when}only one person has it${b.ex === 'solo' ? ' so far' : ''}`;
       }
       else if (got(si) && n !== undefined) extra += `<br>Unlocked on ${esc(fmtDateStr(blDayKey(n)))}`;
       if (F && !b.event && b.cat !== 'Exclusive') extra += `<br>🥇 First in the group: ${F.slugs.length > 3 ? (F.slugs.includes(pfSlug) ? `<b>you</b> and ${F.slugs.length - 1} others on the same day` : `${F.slugs.length} members on the same day`) : F.slugs.map(sl => info.names[sl] ? (sl === pfSlug ? '<b>you</b>' : nameLink(info.names[sl])) : '').filter(Boolean).join(', ')} · ${esc(fmtDateStr(blDayKey(F.n)))}`;
@@ -2876,9 +2899,9 @@ function renderBadgeOverview() {
   box.style.display = 'block';
   const exDefs = defs.filter(b => b.cat === 'Exclusive');
   const exRow = b => `<div class="ex-row"><span class="ex-i">${b.icon}</span><span class="ex-t"><b>${esc(b.name)}</b><br><span class="muted">${nameLink(b.holder)}</span></span><span class="ex-d">${esc(b.when || '')}</span></div>`;
-  const exHtml = exDefs.length ? `<div class="bcat">🏅 Hall of Exclusives <span class="muted">· one holder each</span></div>
+  const exHtml = exDefs.length ? `<div class="bcat">🏅 Hall of Exclusives <span class="muted">· one holder each, for now or for good</span></div>
     <div class="ex-wall">${exDefs.filter(b => b.ex === 'golden').map(exRow).join('')}</div>
-    ${exDefs.some(b => b.ex === 'first') ? `<details class="ex-more"><summary>First to earn · ${exDefs.filter(b => b.ex === 'first').length} badges</summary><div class="ex-wall" style="margin-top:6px">${exDefs.filter(b => b.ex === 'first').map(exRow).join('')}</div></details>` : ''}` : '';
+    ${exDefs.some(b => b.ex === 'solo') ? `<div class="bcat" style="margin-top:10px">Only one member so far <span class="muted">· drops out when a second member earns it</span></div><div class="ex-wall">${exDefs.filter(b => b.ex === 'solo').map(exRow).join('')}</div>` : ''}` : '';
   box.innerHTML = `<div class="card-t">🎖️ Badges <span class="muted">· share of our members who have each one — tap to see who</span></div>
     ${exHtml}
     ${[...new Set(defs.map(b => b.cat))].filter(c => c !== 'Exclusive').map(cat => `<div class="bcat">${esc(cat)}</div><div class="bdg-grid">${defs.map((b, i) => b.cat !== cat ? '' : `<button class="bd${badgeSel === b.id ? ' sel' : ''}${holders[i].length ? '' : ' lock'}" data-b="${b.id}" title="${esc(b.rule)}">
