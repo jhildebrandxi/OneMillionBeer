@@ -164,17 +164,37 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:1
 @media(max-width:620px){.goal-card{padding:1rem 1.1rem;gap:12px}.goal-glass svg{height:136px}}
 @media(prefers-reduced-motion:reduce){.goal-fill,.goal-liq{transition:none}}
 
-.hof-box{background:var(--bg-2);border-radius:10px;padding:1rem 1.25rem;margin-bottom:1.25rem}
-.hof-box .hof-title{font-size:12px;color:var(--text-2);margin-bottom:.75rem;font-weight:600;display:flex;align-items:center;gap:6px}
-.hof-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.hof-card .hof-label{font-size:10px;color:var(--text-2);text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px}
-.hof-card .hof-main{font-size:15px;font-weight:700;margin-bottom:2px}
-.hof-card .hof-sub{font-size:11px;color:var(--text-2);line-height:1.5}
-.hof-card.hof-clickable{cursor:pointer}
-.hof-chevron{font-size:9px;color:var(--text-3);margin-left:3px}
-.hof-expand{margin-top:8px;padding-top:8px;border-top:1px solid var(--border);max-height:180px;overflow-y:auto}
-.hof-contrib{display:flex;justify-content:space-between;font-size:12px;padding:2px 0;color:var(--text-2)}
-.hof-contrib span:last-child{font-weight:600;color:var(--text)}
+.hof-box{position:relative;overflow:hidden;border-radius:16px;padding:1.1rem 1.25rem 1.25rem;margin-bottom:1.25rem;color:#fbf2dc;
+  background:radial-gradient(120% 80% at 100% 0%,rgba(232,164,58,.22) 0%,rgba(232,164,58,0) 55%),linear-gradient(160deg,#1f2b25 0%,#24372e 100%);border:1px solid #3e5247}
+.hof-box .hof-title{font-size:13px;color:#ffd36b;margin-bottom:.9rem;font-weight:700;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.hof-box .hof-title span{font-weight:400;font-size:11px;color:#b9b099}
+.hof-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.hof-card{position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(232,164,58,.28);border-radius:12px;padding:.95rem 1rem 1rem}
+.hof-card .hof-ic{position:absolute;right:.8rem;top:.7rem;font-size:26px;opacity:.9}
+.hof-card .hof-label{font-size:10px;color:#e8a43a;text-transform:uppercase;letter-spacing:.12em;font-weight:700;margin-bottom:6px;padding-right:34px}
+.hof-card .hof-big{font-size:38px;font-weight:800;line-height:1;color:#ffd36b;font-variant-numeric:tabular-nums;letter-spacing:-1px}
+.hof-card .hof-big small{display:block;font-size:11px;font-weight:600;letter-spacing:0;color:#d9cfb5;margin-top:4px}
+.hof-card .hof-who{font-size:14px;font-weight:700;margin-top:10px}
+.hof-card .hof-who a,.hof-run a,.hof-contrib a{color:#fbf2dc;text-decoration:none;border-bottom:1px dotted rgba(251,242,220,.4)}
+.hof-card .hof-sub{font-size:11px;color:#b9b099;margin-top:3px;line-height:1.45}
+.hof-run{display:flex;align-items:center;gap:8px;font-size:12px;margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.08);color:#e6dcc2}
+.hof-run b{margin-left:auto;font-variant-numeric:tabular-nums;color:#fbf2dc}
+.hof-m{width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:#1f2b25;flex-shrink:0}
+.hof-m.s{background:#d9dde0}.hof-m.b{background:#d9a066}
+.hof-more{margin-top:10px;background:rgba(232,164,58,.14);border:1px solid rgba(232,164,58,.35);color:#ffd36b;border-radius:999px;font:600 11px var(--font);padding:4px 10px;cursor:pointer}
+.hof-expand{margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.1);max-height:180px;overflow-y:auto}
+.hof-contrib{display:flex;justify-content:space-between;font-size:12px;padding:2px 0;color:#d9cfb5}
+.hof-contrib span:last-child{font-weight:600;color:#fbf2dc}
+#heat-box{display:none!important}
+details.fold>summary{cursor:pointer;list-style:none;margin-bottom:0}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold[open]>summary{margin-bottom:.7rem}
+.fold-i{margin-left:auto;font-style:normal;transition:transform .2s;color:var(--text-3)}
+details.fold[open] .fold-i{transform:rotate(180deg)}
+.ex-wall{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.ex-row{flex-direction:column;align-items:flex-start!important;gap:4px!important;padding:12px!important;
+  background:linear-gradient(160deg,rgba(232,164,58,.18),rgba(232,164,58,.05))!important;border-color:rgba(232,164,58,.55)!important}
+.ex-row .ex-i{font-size:28px}.ex-row .ex-d{white-space:normal}
 
 .chart-box{background:var(--bg-2);border-radius:10px;padding:1.25rem;margin-bottom:1.25rem;position:relative}
 .chart-box .ch-top{font-size:12px;color:var(--text-2);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
@@ -307,11 +327,15 @@ tr.left-row td{opacity:.55}
   .mc .l{font-size:9px;letter-spacing:.03em;margin-bottom:2px}
   .mc .sub{font-size:9px;line-height:1.3}
   /* Hall of Fame: swipeable cards instead of a tall stack */
-  .hof-box .hof-title::after{content:"swipe →";margin-left:auto;font-weight:400;font-size:10px;color:var(--text-3)}
+  .hof-box .hof-title::after{content:"swipe →";margin-left:auto;font-weight:400;font-size:10px;color:#b9b099}
   .hof-grid{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
     margin:0 -1.25rem;padding:2px 1.25rem 6px;scroll-padding-left:1.25rem;scrollbar-width:none;align-items:flex-start}
   .hof-grid::-webkit-scrollbar{display:none}
-  .hof-card{flex:0 0 78%;scroll-snap-align:start;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.8rem .9rem}
+  .hof-card{flex:0 0 78%;scroll-snap-align:start}
+  /* Exclusive badges: one swipeable row instead of a tall wall */
+  .ex-wall{display:flex!important;flex-direction:row!important;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -1.25rem;padding:2px 1.25rem 6px;scrollbar-width:none}
+  .ex-wall::-webkit-scrollbar{display:none}
+  .ex-row{flex:0 0 138px;scroll-snap-align:start}
   /* Legend: collapsed by default */
   .legend-wrap{background:var(--bg-2);border-radius:8px}
   .legend-wrap>summary{display:block;cursor:pointer;list-style:none;padding:.6rem .9rem;font-size:12px;color:var(--text-2)}
@@ -663,6 +687,71 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
 .qz-btns{display:flex;justify-content:flex-end}
 .qz-go{font-family:var(--font);font-size:14px;font-weight:600;padding:9px 18px;border-radius:999px;border:0;background:var(--amber);color:var(--amber-dark);cursor:pointer}
 .qz-go:hover{filter:brightness(1.05)}
+
+/* ===== OMB brand theme (Dec 2026): cream light mode, deep brand-green dark mode ===== */
+:root{--bg:#fffdf8;--bg-2:#fbf3e3;--bg-3:#f1e3c4;--border:rgba(65,36,2,.10);--border-2:rgba(65,36,2,.18)}
+@media(prefers-color-scheme:dark){:root{--bg:#131d18;--bg-2:#1c2a23;--bg-3:#28392f;--text:#f6eedb;--text-2:#b3bba9;--text-3:#7d8a7f;--border:rgba(232,164,58,.13);--border-2:rgba(232,164,58,.25)}}
+.card-t{font-size:13px;color:var(--text);font-weight:700}
+.card-t .muted{font-weight:400}
+.pd{border:1px solid var(--border)}
+.pd.p1{background:linear-gradient(160deg,#ffd36b 0%,#e8a43a 100%)!important;color:#2a1a02}
+.pd.p1 .ps{color:#5b3a06}
+.pd:not(.p1):nth-child(1){background:linear-gradient(160deg,#eef1f3,#c9d0d6);color:#1d2328}
+.pd:not(.p1):nth-child(3){background:linear-gradient(160deg,#f3d2ae,#d09060);color:#2a1606}
+.pd:not(.p1) .ps{color:inherit;opacity:.7}
+#tbody tr:nth-child(even) td{background:rgba(232,164,58,.045)}
+#tbody td.rank{color:var(--text-3)}
+#tbody tr.r1 td.rank,#tbody tr.r2 td.rank,#tbody tr.r3 td.rank{font-weight:800}
+#tbody tr.r1 td.rank{color:#e8a43a}#tbody tr.r2 td.rank{color:#a9b4bd}#tbody tr.r3 td.rank{color:#c98a55}
+#tbody tr.me td{background:rgba(232,164,58,.22)!important}
+#tbody tr.me td:first-child{box-shadow:inset 3px 0 0 #e8a43a}
+#tbody tr.flash td{animation:meflash 1.6s ease-out}
+@keyframes meflash{0%{background:rgba(255,211,107,.75)}100%{background:rgba(232,164,58,.22)}}
+.bar-bg{height:5px;background:rgba(232,164,58,.15)}.bar-f{height:5px;background:linear-gradient(90deg,#e8a43a,#ffd36b)}
+.duel-cta,.legend-wrap{border:1px solid var(--border)}
+/* Find me + Your stats */
+.findme{margin:0 0 .9rem;padding:.7rem .9rem;border-radius:12px;background:linear-gradient(90deg,rgba(232,164,58,.22),rgba(232,164,58,.06));border:1px solid rgba(232,164,58,.45);font-size:13px}
+.fm-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fm-row b{font-weight:700}.fm-row .muted{color:var(--text-2)}
+.fm-btn{font:600 12px var(--font);padding:6px 12px;border-radius:999px;border:0;background:#e8a43a;color:#2a1a02;cursor:pointer}
+.fm-btn.ghost{background:transparent;color:var(--text-2);border:1px solid var(--border-2)}
+.fm-row .fm-btn:first-of-type{margin-left:auto}
+.fm-in{width:100%;margin-top:8px;font:14px var(--font);padding:9px 12px;border-radius:10px;border:1px solid var(--border-2);background:var(--bg);color:var(--text)}
+.fm-hits{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.fm-hits button{font:13px var(--font);padding:6px 10px;border-radius:999px;border:1px solid var(--border-2);background:var(--bg);color:var(--text);cursor:pointer}
+.fm-hits button span{color:var(--text-3);font-size:11px;margin-left:4px}
+.me-card{display:block;text-decoration:none;color:#fbf2dc;border-radius:14px;padding:14px 16px;margin-bottom:1rem;
+  background:radial-gradient(120% 90% at 100% 0%,rgba(232,164,58,.25),rgba(232,164,58,0) 60%),linear-gradient(160deg,#1f2b25,#24372e);border:1px solid #3e5247}
+.me-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.me-top .k{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#e8a43a;font-weight:700}
+.me-top .n{font-size:16px;font-weight:700}
+.me-top .go{margin-left:auto;font-size:12px;color:#ffd36b}
+.me-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.me-grid>div{background:rgba(255,255,255,.05);border-radius:10px;padding:8px 10px}
+.me-grid .v{font-size:20px;font-weight:800;color:#ffd36b;font-variant-numeric:tabular-nums}
+.me-grid .l{font-size:10px;color:#b9b099;margin-top:2px}
+.me-note{font-size:12px;color:#e6dcc2;margin-top:10px}.me-note b{color:#ffd36b}
+@media(max-width:620px){.me-grid{grid-template-columns:repeat(2,1fr)}}
+.pf-pin{display:inline-flex;align-items:center;gap:6px;font:600 12px var(--font);padding:6px 12px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(232,164,58,.55);background:rgba(232,164,58,.14);color:var(--text);margin:0 0 .8rem}
+.pf-pin.on{background:#e8a43a;color:#2a1a02;border-color:#e8a43a}
+/* World extras */
+.w-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.w-play{font:700 12px var(--font);padding:6px 14px;border-radius:999px;border:0;background:#e8a43a;color:#2a1a02;cursor:pointer}
+.w-conts{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.w-conts button{font:12px var(--font);padding:5px 10px;border-radius:999px;border:1px solid var(--border-2);background:var(--bg);color:var(--text);cursor:pointer}
+.w-conts button b{color:#c47f12}
+.w-conts button.on{background:#1f2b25;color:#fbf2dc;border-color:#1f2b25}.w-conts button.on b{color:#ffd36b}
+.w-conts .bar{display:block;height:3px;border-radius:2px;background:rgba(232,164,58,.2);margin-top:4px;overflow:hidden}
+.w-conts .bar i{display:block;height:3px;background:#e8a43a}
+.w-card{display:flex;align-items:center;gap:12px;margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--bg-2);border:1px solid var(--border);min-height:58px}
+.w-card .big{font-size:34px;line-height:1}
+.w-card .t{font-size:14px;font-weight:700}.w-card .s{font-size:12px;color:var(--text-2);margin-top:2px;line-height:1.45}
+.w-card .no{margin-left:auto;font-size:22px;font-weight:800;color:#c47f12;font-variant-numeric:tabular-nums}
+.w-map .w-pop{animation:wpop .7s ease-out}
+@keyframes wpop{0%{fill:#fff6d8}50%{fill:#ffd36b}100%{}}
+.w-replay-c{position:absolute;left:12px;bottom:10px;background:rgba(31,43,37,.85);color:#fbf2dc;border-radius:10px;padding:6px 10px;font-size:12px;pointer-events:none}
+.w-replay-c b{font-size:20px;color:#ffd36b;margin-right:6px}
 </style>
 </head>
 <body>
@@ -700,16 +789,17 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
     <!-- ================= OVERVIEW ================= -->
     <section class="view" id="v-overview">
       <a class="chh" id="ch-hero" href="#/challenges" style="display:none"></a>
+      <div class="goal-card" id="milestone-box"></div>
+      <div id="me-box"></div>
       <div class="chlb" id="ch-board" style="display:none"></div>
+      <a class="road" id="road-hero" href="#/challenges" style="display:none"></a>
+      <a class="nextev" id="next-event" href="#/challenges" style="display:none"></a>
+      <div class="metrics" id="mrow"></div>
       <a class="insta-banner" href="https://instagram.com/one.millionbeers" target="_blank" rel="noopener" onclick="track('instagram_click',{place:'banner'})">
         <div class="insta-icon">📸</div>
         <div class="insta-text">Follow @one.millionbeers <span>— weekly recaps & records on Instagram</span></div>
         <div class="insta-arrow">→</div>
       </a>
-      <a class="road" id="road-hero" href="#/challenges" style="display:none"></a>
-      <div class="goal-card" id="milestone-box"></div>
-      <a class="nextev" id="next-event" href="#/challenges" style="display:none"></a>
-      <div class="metrics" id="mrow"></div>
       <div class="card" id="quiz-box" style="display:none"></div>
       <div class="card" id="week-box" style="display:none"></div>
       <div class="chart-box" id="chart-box" style="display:none">
@@ -776,7 +866,7 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
         <button class="tb" onclick="sw('left',this)">Left <span class="cnt" id="cnt-l"></span></button>
       </div>
 
-      <div id="podium"></div>
+      <div class="findme" id="findme"></div><div id="podium"></div>
       <div class="tw">
         <table>
           <thead><tr>
@@ -799,7 +889,9 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
     <!-- ================= RECORDS ================= -->
     <section class="view" id="v-records">
       <div class="hof-box" id="hof-box" style="display:none"></div>
-      <div class="card" id="days-box" style="display:none"></div>
+      <div class="card" id="badges-box" style="display:none"></div>
+      <div class="card" id="blog-box" style="display:none"></div>
+      <details class="card fold" id="days-box" style="display:none"></details>
       <div class="chart-box" id="heat-box" style="display:none">
         <div class="ch-top">
           <div class="ch-title-row"><div class="ch-tabs single"><button>🕒 When we drink</button></div></div>
@@ -817,8 +909,6 @@ button.bd:hover,button.bd.sel{border-color:var(--amber)}
           <div class="hm-chips" id="hm-chips"></div>
         </div>
       </div>
-      <div class="card" id="blog-box" style="display:none"></div>
-      <div class="card" id="badges-box" style="display:none"></div>
     </section>
 
     <!-- ================= CHALLENGES ================= -->
@@ -1092,50 +1182,26 @@ function fmtDateTime(iso) {
 function renderHallOfFame(records) {
   const box = document.getElementById('hof-box');
   if (!records) { box.style.display='none'; return; }
-
-  const bestDay = records.bestDayEver;
-  const streaks = records.topStreaksEver||[];
-  const m24 = records.mostBeers24h;
-
+  const bestDay = records.bestDayEver, streaks = records.topStreaksEver || [], weeks = records.bestWeeksEver || [], m24 = records.mostBeers24h;
   const contribs = bestDay && bestDay.contributors && bestDay.contributors.length ? bestDay.contributors : null;
-  const bestDayCard = bestDay ? `
-    <div class="hof-card${contribs?' hof-clickable':''}" ${contribs?'onclick="toggleBestDay()"':''}>
-      <div class="hof-label">📅 Best day ever${contribs?' <span class="hof-chevron" id="bd-chevron">▸</span>':''}</div>
-      <div class="hof-main">${bestDay.count.toLocaleString('en')} beers</div>
-      <div class="hof-sub">${fmtDateStr(bestDay.date)}</div>
-      ${contribs?`<div class="hof-expand" id="bd-expand" style="display:none">${contribs.map(c=>
-        `<div class="hof-contrib"><span>${nameLink(c.name)}</span><span>${c.count}</span></div>`).join('')}</div>`:''}
-    </div>` : '';
-
-  const streakCard = streaks.length ? `
-    <div class="hof-card">
-      <div class="hof-label">🔥 Longest streak ever <span style="font-weight:400;opacity:.6;font-size:.8em">· excl. i.A.</span></div>
-      ${streaks.map((s,i)=>`<div class="hof-main" style="font-size:13px">${i+1}. ${nameLink(s.name)} — ${s.streak}d</div>
-        <div class="hof-sub" style="margin-bottom:4px">${fmtDateStr(s.startDate)} – ${fmtDateStr(s.endDate)}</div>`).join('')}
-    </div>` : '';
-
-  const bestWeeks = records.bestWeeksEver||[];
-  const bestWeekCard = bestWeeks.length ? `
-    <div class="hof-card">
-      <div class="hof-label">📈 Best week ever (individual) <span style="font-weight:400;opacity:.6;font-size:.8em">· excl. i.A.</span></div>
-      ${bestWeeks.map((w,i)=>`<div class="hof-main" style="font-size:13px">${i+1}. ${nameLink(w.name)} — ${w.count} beers</div>
-        <div class="hof-sub" style="margin-bottom:4px">${fmtDateStr(w.weekStart)} – ${fmtDateStr(w.weekEnd)}</div>`).join('')}
-    </div>` : '';
-
-  const m24Card = m24 ? `
-    <div class="hof-card">
-      <div class="hof-label">🍺 Most beers in 24h <span style="font-weight:400;opacity:.6;font-size:.8em">· excl. i.A.</span></div>
-      <div class="hof-main">${nameLink(m24.name)} — ${m24.count}</div>
-      <div class="hof-sub">${fmtDateTime(m24.windowStart)} – ${fmtDateTime(m24.windowEnd)}</div>
-    </div>` : '';
-
-  if (!bestDayCard && !streakCard && !bestWeekCard && !m24Card) { box.style.display='none'; return; }
-
+  const runners = (list, val) => list.slice(1, 3).map((x, i) => `<div class="hof-run"><span class="hof-m ${i ? 'b' : 's'}">${i + 2}</span>${nameLink(x.name)}<b>${val(x)}</b></div>`).join('');
+  const card = (cls, icon, label, big, unit, who, sub, extra) => `<div class="hof-card ${cls}">
+      <div class="hof-ic">${icon}</div><div class="hof-label">${label}</div>
+      <div class="hof-big">${big}<small>${unit}</small></div>
+      ${who ? `<div class="hof-who">🥇 ${who}</div>` : ''}<div class="hof-sub">${sub}</div>${extra || ''}</div>`;
+  const cards = [];
+  if (bestDay) cards.push(card('hof-day' + (contribs ? ' hof-clickable' : ''), '📅', 'Best day ever', bestDay.count.toLocaleString('en'), 'beers in one day', '',
+    `${fmtDateStr(bestDay.date)} · the whole group`,
+    contribs ? `<button class="hof-more" onclick="toggleBestDay()">Who drank that day <span id="bd-chevron">▸</span></button><div class="hof-expand" id="bd-expand" style="display:none">${contribs.map(c =>
+      `<div class="hof-contrib"><span>${nameLink(c.name)}</span><span>${c.count}</span></div>`).join('')}</div>` : ''));
+  if (m24) cards.push(card('', '⚡', 'Most beers in 24h', m24.count, 'beers', nameLink(m24.name), `${fmtDateTime(m24.windowStart)} – ${fmtDateTime(m24.windowEnd)}`));
+  if (weeks.length) cards.push(card('', '📈', 'Best week ever', weeks[0].count, 'beers in 7 days', nameLink(weeks[0].name),
+    `${fmtDateStr(weeks[0].weekStart)} – ${fmtDateStr(weeks[0].weekEnd)}`, runners(weeks, w => w.count)));
+  if (streaks.length) cards.push(card('', '🔥', 'Longest streak ever', streaks[0].streak, 'days in a row', nameLink(streaks[0].name),
+    `${fmtDateStr(streaks[0].startDate)} – ${fmtDateStr(streaks[0].endDate)}`, runners(streaks, x => x.streak + 'd')));
+  if (!cards.length) { box.style.display='none'; return; }
   box.style.display='block';
-  box.innerHTML = `
-    <div class="hof-title">🏆 Hall of Fame</div>
-    <div class="hof-grid">${bestDayCard}${streakCard}${bestWeekCard}${m24Card}</div>
-  `;
+  box.innerHTML = `<div class="hof-title">🏆 Hall of Fame <span>· the marks to beat · personal records excl. i.A.</span></div><div class="hof-grid">${cards.join('')}</div>`;
 }
 function toggleBestDay(){
   const el=document.getElementById('bd-expand');
@@ -1593,8 +1659,8 @@ function roadHTML(st, compact) {
 function renderRoadHero() {
   const el = document.getElementById('road-hero'); if (!el) return;
   const st = roadState();
-  if (!st) { el.style.display = 'none'; return; }
-  el.className = 'road' + (st.done ? ' done' : '');
+  if (!st || st.done) { el.style.display = 'none'; return; }   // 100K reached: the road lives on as a won challenge
+  el.className = 'road';
   el.innerHTML = roadHTML(st, true);
   el.style.display = 'block';
   celebrate100k(st);
@@ -1767,6 +1833,7 @@ function render(){
     <div class="mc"><div class="l">Ø beers/day</div><div class="v">${dailyAvgText}</div>${projectedDateText?`<div class="sub">${projectedDateText}</div>`:''}${projectedRecentText?`<div class="sub">${projectedRecentText}</div>`:''}</div>
   `;
   renderNextEvent();
+  renderFindMe(); renderMeBox();
   renderRoadHero();
   renderChallengeHero();
 
@@ -1789,7 +1856,8 @@ function render(){
                  :s==='l'?`<span class="bdg l" title="Left">Left</span>`
                  :        `<span class="bdg o" title="Active">Active</span>`;
       const sl=slugOf(m.name);
-      return `<tr class="${s==='l'?'left-row':''}${sl?' clk':''}"${sl?` onclick="go('#/p/${sl}')"`:''}>
+      const rkc=(sort==='posts'&&sortDir==='desc'&&!q&&(tab==='all'||tab==='top')&&start+i<3)?' r'+(start+i+1):'';
+      return `<tr class="${s==='l'?'left-row':''}${sl?' clk':''}${rkc}${m.name===getMe()?' me':''}" data-n="${esc(m.name)}"${sl?` onclick="go('#/p/${sl}')"`:''}>
         <td class="rank">${start+i+1}</td>
         <td class="nm" style="font-size:12px"><div class="nm-main">${nameLink(m.name)}${hpBadge(m.name)}${rankMove(m)}</div><div class="nm-sub">${subInfo(m)}</div></td>
         <td><span style="font-weight:600">${m.posts}</span>
@@ -2559,6 +2627,7 @@ function renderProfile(slug) {
 
   el.innerHTML = `
     ${back}
+    ${!m.hasLeft ? pinButton(name) : ''}
     <div class="pf-head">
       <div class="pf-av">${esc(([...displayName(name)][0] || '?').toUpperCase())}</div>
       <div class="pf-id">
@@ -2868,7 +2937,6 @@ function renderTeasers() {
     const last = cs[cs.length - 1];
     html += `<a class="teaser" href="#/world"><div class="l">🌍 Countries unlocked</div><div class="v">${cs.length}</div><div class="s">latest: ${flagOf(last.iso)} <b>${esc(last.name)}</b> →</div></a>`;
   }
-  html += `<div class="teaser"><div class="l">👥 In the group</div><div class="v">${GROUP_SIZE}</div></div>`;
   el.innerHTML = html;
   el.style.display = html ? '' : 'none';
 }
@@ -2884,7 +2952,8 @@ function renderDaysBox() {
   const md = ['🥇','🥈','🥉'];
   const wd = k => HM_DAYS[(keyToDate(k).getDay() + 6) % 7];
   box.style.display = 'block';
-  box.innerHTML = `<div class="card-t">📅 Biggest days</div>` +
+  const best = top[0];
+  box.innerHTML = `<summary class="card-t">📅 Biggest days &amp; challenge days${best ? ` <span class="muted">· best: ${best.count.toLocaleString('en')} on ${fmtDateStr(best.date)}</span>` : ''}<i class="fold-i">▾</i></summary>` +
     top.map((d, i) => `<div class="day-row"><span>${md[i]}</span><span>${wd(d.date)} ${fmtDateStr(d.date)}</span><span class="dc">${d.count.toLocaleString('en')}</span></div>`).join('') +
     (ch.length ? `<div class="day-sub">🏟️ Challenge days</div>` + ch.map(c => `<div class="day-row"><span>${esc(c.label)}</span><span class="dc">${c.count.toLocaleString('en')}</span></div>`).join('') : '');
 }
@@ -2964,6 +3033,8 @@ function renderChallenges() {
     } else if (e.goal && e.goal < 10000) {
       goal = `<div class="ev-g">🎯 Target: <b>${e.goal.toLocaleString('en')}</b> beers in one day` +
         (rec ? ` · record day so far: <b>${rec.c.toLocaleString('en')}</b> (${fmtDateStr(rec.k)})` : '') + `</div>`;
+    } else if (e.goal === ROAD_GOAL && profiles && profiles.milestones && profiles.milestones[ROAD_GOAL]) {
+      goal = `<div class="ev-g">🏁 100,000 reached on <b>${fmtDateStr(profiles.milestones[ROAD_GOAL])}</b> · date and format coming soon</div>`;
     } else if (e.goal === ROAD_GOAL && roadState()) {
       goal = `<div class="ev-g">🏁 Follows the Road to 100K (see above)</div>`;
     } else if (e.goal) {
@@ -3007,19 +3078,26 @@ function renderChallenges() {
     }
     return null;
   };
-  const past = [...((profiles && profiles.challengeDays) || [])].reverse().map(c => ({c, v: verdict(c)}));
-  const road = roadState();
+  const past = [...((profiles && profiles.challengeDays) || [])].map(c => ({c, v: verdict(c)}));
+  const roadMs = profiles && profiles.milestones && profiles.milestones[ROAD_GOAL];
+  if (roadMs) {
+    const gb = profiles.goldenBeers && profiles.goldenBeers[ROAD_GOAL];
+    past.push({c: {date: roadMs, label: '🏁 Road to 100K', road: true}, v: {won: true,
+      line: `🎯 100,000 beers together${gb && gb.name ? ` · 🥇 Golden Beer by ${gb.name}` : ''}`}});
+  }
+  past.sort((a, b) => b.c.date.localeCompare(a.c.date));
+  const road = roadState(); const roadRun = road && !road.done;
   const nW = past.filter(x => x.v && x.v.won).length, nL = past.filter(x => x.v && !x.v.won).length;
   box.innerHTML = `
-    ${road ? `<div class="road${road.done ? ' done' : ''}" style="margin-bottom:1rem">${roadHTML(road, false)}</div>` : ''}
+    ${roadRun ? `<div class="road" style="margin-bottom:1rem">${roadHTML(road, false)}</div>` : ''}
     <div class="card"><div class="card-t">📣 Coming up <span class="muted">· plans can still change</span></div>
       ${up.length ? up.map(card).join('') : '<div class="empty">Nothing announced right now. Stay tuned!</div>'}</div>
     <div class="card"><div class="card-t">🏟️ Challenge days so far</div>
       ${past.length && (nW + nL) ? `<div class="ch-score"><span class="w">✅ ${nW} won</span><span class="l">❌ ${nL} not reached</span></div>` : ''}
-      ${past.length ? past.map(({c, v}) => `<div class="ev past ${v ? (v.won ? 'won' : 'lost') : ''}">
+      ${past.length ? past.map(({c, v}) => `<div class="ev past ${v ? (v.won ? 'won' : 'lost') : ''}${c.road ? ' road-ev' : ''}">
         <div class="ev-d"><b>${+c.date.slice(8)}</b><span>${MON[+c.date.slice(5, 7) - 1]}</span></div>
         <div class="ev-b"><div class="ev-t">${esc(c.label)}${v ? ` <span class="ev-chip ${v.won ? 'won' : 'lost'}">${v.won ? '✅ Won' : '❌ Not reached'}</span>` : ''}</div>
-          <div class="ev-m">${c.count.toLocaleString('en')} beers that day${c.people ? ' · ' + c.people.toLocaleString('en') + ' different people' : ''}</div>
+          <div class="ev-m">${c.road ? 'Reached on ' + fmtDateStr(c.date) + ' · less than a year after the start' : c.count.toLocaleString('en') + ' beers that day' + (c.people ? ' · ' + c.people.toLocaleString('en') + ' different people' : '')}</div>
           ${v ? `<div class="ev-x">${esc(v.line)}</div>` : ''}</div></div>`).join('') : '<div class="empty">No challenge day yet.</div>'}
       <p class="pf-note" style="margin-top:.8rem">Post a beer on a challenge day and the event badge is yours.</p></div>`;
 }
@@ -3033,7 +3111,26 @@ const GEO_CDN = {
   topo: 'https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js',
   atlas: 'https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json'
 };
-let geoPromise = null, worldMode = 'europe', worldSel = null, worldBuilt = false;
+let geoPromise = null, worldMode = 'europe', worldSel = null, worldBuilt = false, replayTimer = null;
+// Sovereign countries per continent (ISO 3166-1 alpha-2). Totals are the denominators for "x of y".
+const CONT = {
+  europe: {t: 'Europe', l: 'AL AD AT BY BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT XK LV LI LT LU MT MD MC ME NL MK NO PL PT RO RU SM RS SK SI ES SE CH UA GB VA'},
+  asia: {t: 'Asia', l: 'AF AM AZ BH BD BT BN KH CN GE IN ID IR IQ IL JP JO KZ KW KG LA LB MY MV MN MM NP KP OM PK PS PH QA SA SG KR LK SY TW TJ TH TL TR TM AE UZ VN YE'},
+  africa: {t: 'Africa', l: 'DZ AO BJ BW BF BI CV CM CF TD KM CD CG CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL SO ZA SS SD TZ TG TN UG ZM ZW'},
+  namerica: {t: 'North America', l: 'AG BS BB BZ CA CR CU DM DO SV GD GT HT HN JM MX NI PA KN LC VC TT US'},
+  samerica: {t: 'South America', l: 'AR BO BR CL CO EC GY PY PE SR UY VE'},
+  oceania: {t: 'Oceania', l: 'AU FJ KI MH FM NR NZ PW PG WS SB TO TV VU'}
+};
+Object.values(CONT).forEach(c => c.set = new Set(c.l.split(' ')));
+const contOf = iso => Object.keys(CONT).find(k => CONT[k].set.has(iso)) || null;
+// Map framing per view: [rotate, points the projection must fit]
+const VIEWS = {
+  asia: [[-90, -30], [[26, 5], [145, 5], [100, 55], [40, 42], [120, -10]]],
+  africa: [[-17, -2], [[-18, 36], [51, 12], [-17, -35], [40, -35], [33, 32]]],
+  namerica: [[95, -40], [[-168, 65], [-55, 50], [-117, 15], [-78, 8], [-60, 15]]],
+  samerica: [[60, 20], [[-82, 10], [-35, -8], [-75, -55], [-60, 12]]],
+  oceania: [[-150, 25], [[112, -10], [178, -45], [150, -5], [180, -18], [113, -35]]]
+};
 function loadScript(src) {
   return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = () => rej(new Error(src)); document.head.appendChild(s); });
 }
@@ -3067,9 +3164,12 @@ function renderWorld() {
       </div>
       <div class="w-mapbar"><div class="ch-range">
         <button id="wm-europe" onclick="setWorldMode('europe')">Europe</button>
-        <button id="wm-world" onclick="setWorldMode('world')">World</button></div></div>
+        <button id="wm-world" onclick="setWorldMode('world')">World</button></div>
+        <div class="w-tools"><button class="w-play" id="w-play" onclick="replayWorld()">▶ Replay the year</button></div></div>
+      <div class="w-conts" id="w-conts">${Object.entries(CONT).map(([k, c]) => { const n = cs.filter(x => c.set.has(x.iso)).length, N = c.set.size;
+        return `<button data-k="${k}" onclick="setWorldMode('${k}')">${c.t} <b>${n}</b>/${N}<span class="bar"><i style="width:${Math.max(n ? 4 : 0, n / N * 100).toFixed(0)}%"></i></span></button>`; }).join('')}</div>
       <div class="w-map" id="w-map"><div class="w-load">Loading map…</div></div>
-      <div class="w-info" id="w-info">Tap a country.</div>
+      <div class="w-card" id="w-info"><span class="big">👆</span><div><div class="t">Tap a country</div><div class="s">or press ▶ to watch the group spread around the world.</div></div></div>
       <div class="w-list">${[...cs].map((c, i) => ({...c, n: i + 1})).reverse().map(c => `
         <div class="w-row" data-iso="${c.iso}"><span class="nr">#${c.n}</span><span class="fl">${flagOf(c.iso)}</span><span>${esc(c.name)}${isNew(c) ? '<span class="w-new">NEW</span>' : ''}</span><span class="dt">${fmtDateStr(c.first)}</span></div>`).join('')}</div>
       <p class="w-note">"Unlocked" = a phone number with that country code was added, invited, joined or left the group — first time on the date shown. A country code doesn't always match where someone lives, and it says nothing about where the beers were drunk.</p>`;
@@ -3080,7 +3180,9 @@ function renderWorld() {
 }
 function setWorldMode(mode) {
   worldMode = mode;
+  if (replayTimer && mode !== 'world') stopReplay();
   ['europe', 'world'].forEach(k => { const b = document.getElementById('wm-' + k); if (b) b.classList.toggle('on', k === mode); });
+  document.querySelectorAll('#w-conts button').forEach(b => b.classList.toggle('on', b.dataset.k === mode));
   drawWorldMap();
 }
 async function drawWorldMap() {
@@ -3095,8 +3197,10 @@ async function drawWorldMap() {
   catch (e) { wrap.innerHTML = '<div class="w-load">Map couldn\'t load right now — the list below is complete.</div>'; return; }
   const latest = cs[cs.length - 1].iso;
   const W = 900, H = worldMode === 'world' ? 470 : 600;
+  const V = VIEWS[worldMode];
   const proj = worldMode === 'world'
     ? d3.geoNaturalEarth1().fitExtent([[6, 6], [W - 6, H - 6]], {type: 'Sphere'})
+    : V ? d3.geoAzimuthalEqualArea().rotate(V[0]).fitExtent([[6, 6], [W - 6, H - 6]], {type: 'MultiPoint', coordinates: V[1]})
     : d3.geoAzimuthalEqualArea().rotate([-14, -52]).fitExtent([[6, 6], [W - 6, H - 6]],
         {type: 'MultiPoint', coordinates: [[-10, 35.5], [-3, 34.8], [15, 35.6], [28, 34.6], [36, 35.5], [-11, 58], [30, 71], [40, 56]]});
   const path = d3.geoPath(proj);
@@ -3113,17 +3217,111 @@ async function drawWorldMap() {
     const p = e.target.closest('path'); if (!p) return;
     if (p.dataset.iso) selectCountry(p.dataset.iso, false);
     else { worldSel = null; wrap.querySelectorAll('.w-sel').forEach(x => x.classList.remove('w-sel'));
-      document.getElementById('w-info').innerHTML = `<b>${esc(p.dataset.name)}</b> — not unlocked yet. Know someone there? 😉`; }
+      document.getElementById('w-info').innerHTML = `<span class="big">🔒</span><div><div class="t">${esc(p.dataset.name)}</div><div class="s">Not unlocked yet. Know someone there? Invite them 😉</div></div>`; }
   };
 }
+async function replayWorld(){
+  if (replayTimer) { stopReplay(); return; }
+  track('world_replay');
+  if (worldMode !== 'world') { worldMode = 'world'; ['europe', 'world'].forEach(k => { const b = document.getElementById('wm-' + k); if (b) b.classList.toggle('on', k === 'world'); });
+    document.querySelectorAll('#w-conts button').forEach(b => b.classList.remove('on')); await drawWorldMap(); }
+  const wrap = document.getElementById('w-map'); if (!wrap.querySelector('svg')) return;
+  const L = recordsData.countries, paths = [...wrap.querySelectorAll('path[data-iso]')].filter(p => p.dataset.iso);
+  paths.forEach(p => { p.classList.remove('w-on', 'w-latest'); p.classList.add('w-off'); });
+  let cnt = wrap.querySelector('.w-replay-c'); if (!cnt) { cnt = document.createElement('div'); cnt.className = 'w-replay-c'; wrap.appendChild(cnt); }
+  document.getElementById('w-play').textContent = '■ Stop';
+  let i = 0;
+  const step = () => {
+    if (i >= L.length) { stopReplay(true); return; }
+    const c = L[i];
+    paths.filter(p => p.dataset.iso === c.iso).forEach(p => { p.classList.remove('w-off'); p.classList.add('w-on', 'w-pop'); setTimeout(() => p.classList.remove('w-pop'), 700); });
+    cnt.innerHTML = `<b>${i + 1}</b>${flagOf(c.iso)} ${esc(c.name)} · ${fmtDateStr(c.first)}`;
+    i++; replayTimer = setTimeout(step, i < 3 ? 900 : 320);
+  };
+  replayTimer = setTimeout(step, 400);
+}
+function stopReplay(done){
+  clearTimeout(replayTimer); replayTimer = null;
+  const b = document.getElementById('w-play'); if (b) b.textContent = '▶ Replay the year';
+  const cnt = document.querySelector('#w-map .w-replay-c');
+  if (done) { if (cnt) setTimeout(() => cnt.remove(), 2500); drawWorldMapKeep(); } else { if (cnt) cnt.remove(); drawWorldMap(); }
+}
+function drawWorldMapKeep(){ setTimeout(drawWorldMap, 2600); }
 function selectCountry(iso, fromList) {
   const c = recordsData.countries.find(x => x.iso === iso); if (!c) return;
   worldSel = iso;
   document.querySelectorAll('#w-map path').forEach(p => p.classList.toggle('w-sel', p.dataset.iso === iso));
-  const n = recordsData.countries.indexOf(c) + 1;
-  document.getElementById('w-info').innerHTML = `${flagOf(c.iso)} <b>${esc(c.name)}</b> — country #${n}, unlocked ${fmtDateStr(c.first)}`;
+  const L = recordsData.countries, n = L.indexOf(c) + 1, prev = L[n - 2], nxt = L[n];
+  const k = contOf(c.iso), cn = k ? L.filter(x => CONT[k].set.has(x.iso)).length : 0;
+  document.getElementById('w-info').innerHTML = `<span class="big">${flagOf(c.iso)}</span><div><div class="t">${esc(c.name)}</div>
+    <div class="s">Unlocked ${fmtDateStr(c.first)}${prev ? ` · after ${flagOf(prev.iso)} ${esc(prev.name)}` : ' · where it all started'}${nxt ? `, before ${flagOf(nxt.iso)} ${esc(nxt.name)}` : ' · the newest one'}${k ? `<br>${cn} of ${CONT[k].set.size} in ${CONT[k].t}` : ''}</div></div><span class="no">#${n}</span>`;
   if (fromList) document.getElementById('w-map').scrollIntoView({behavior: 'smooth', block: 'center'});
 }
+
+// =====================================================================
+// FIND ME: remember "my" member in this browser only (localStorage), jump to my row, Your stats card
+// =====================================================================
+function getMe(){ try { const n = localStorage.getItem('omb_me'); return n && members.some(m => m.name === n) ? n : null; } catch (e) { return null; } }
+function setMe(n){ try { n ? localStorage.setItem('omb_me', n) : localStorage.removeItem('omb_me'); } catch (e) {} track(n ? 'findme_set' : 'findme_clear'); renderFindMe(); renderMeBox(); render(); }
+let fmOpen = false;
+function renderFindMe(){
+  const el = document.getElementById('findme'); if (!el) return;
+  const me = getMe();
+  if (me && !fmOpen) {
+    const m = members.find(x => x.name === me), rk = myRank(me);
+    el.innerHTML = `<div class="fm-row">📍 <b>${esc(displayName(me))}</b><span class="muted">· ${rk ? '#' + rk + ' · ' : ''}${m.posts.toLocaleString('en')} beers</span>
+      <button class="fm-btn" onclick="jumpToMe()">Jump to my row</button><button class="fm-btn ghost" onclick="fmOpen=true;renderFindMe()">Not you?</button></div>`;
+    return;
+  }
+  el.innerHTML = `<div class="fm-row">📍 <b>Find me</b><span class="muted">· pick your name once, this browser remembers it</span>${me ? '<button class="fm-btn ghost" onclick="fmOpen=false;setMe(null)">Forget me</button>' : ''}</div>
+    <input class="fm-in" id="fm-in" placeholder="Type your name…" autocomplete="off"><div class="fm-hits" id="fm-hits"></div>`;
+  const inp = document.getElementById('fm-in'), hits = document.getElementById('fm-hits');
+  inp.oninput = () => {
+    const q = inp.value.trim().toLowerCase();
+    const list = q.length < 2 ? [] : members.filter(m => !m.hasLeft && m.name.toLowerCase().includes(q)).slice(0, 8);
+    hits.innerHTML = list.map(m => `<button data-n="${esc(m.name)}">${esc(displayName(m.name))}<span>${m.posts.toLocaleString('en')} 🍺</span></button>`).join('') || (q.length >= 2 ? '<span class="muted" style="font-size:12px">No active member with that name.</span>' : '');
+    hits.querySelectorAll('button').forEach(b => b.onclick = () => { fmOpen = false; setMe(b.dataset.n); jumpToMe(); });
+  };
+  if (fmOpen) inp.focus();
+  el.querySelector('.fm-row b').onclick = () => inp.focus();
+}
+function myRank(n){ const act = members.filter(m => !m.hasLeft).sort((a, b) => b.posts - a.posts); const i = act.findIndex(m => m.name === n); return i < 0 ? null : i + 1; }
+function jumpToMe(){
+  const me = getMe(); if (!me) return;
+  track('findme_jump');
+  document.getElementById('srch').value = ''; tab = 'all'; sort = 'posts'; sortDir = 'desc';
+  document.querySelectorAll('.tb').forEach((b, i) => b.classList.toggle('on', i === 0));
+  document.querySelectorAll('.sort-btn').forEach((b, i) => b.classList.toggle('active', i === 0));
+  const idx = [...members].sort((a, b) => b.posts - a.posts).findIndex(m => m.name === me);
+  page = Math.max(0, Math.floor(idx / PER)); render();
+  if (curView !== 'members') go('#/members');
+  setTimeout(() => { const tr = [...document.querySelectorAll('#tbody tr')].find(t => t.dataset.n === me);
+    if (tr) { tr.scrollIntoView({behavior: 'smooth', block: 'center'}); tr.classList.remove('flash'); void tr.offsetWidth; tr.classList.add('flash'); } }, 120);
+}
+function renderMeBox(){
+  const el = document.getElementById('me-box'); if (!el) return;
+  const me = getMe();
+  if (!me) { el.innerHTML = ''; return; }
+  const m = members.find(x => x.name === me), act = members.filter(x => !x.hasLeft).sort((a, b) => b.posts - a.posts);
+  const rk = act.findIndex(x => x.name === me) + 1, above = rk > 1 ? act[rk - 2] : null;
+  const MS = [10,25,50,100,250,500,750,1000,1500,2000,2500,3000,4000,5000,7500,10000,15000,20000];
+  const next = MS.find(x => x > m.posts) || Math.ceil((m.posts + 1) / 5000) * 5000;
+  const gap = above ? above.posts - m.posts + 1 : 0;
+  const sl = slugOf(me), pp = profiles && profiles.members && profiles.members[me];
+  const l7 = pp && pp.r && profiles.endDate ? Object.entries(pp.r).filter(([k]) => k > addDaysKey(profiles.endDate, -7) && k <= profiles.endDate).reduce((t, [, c]) => t + c, 0) : null;
+  el.innerHTML = `<a class="me-card" href="${sl ? '#/p/' + sl : '#/members'}">
+    <div class="me-top"><span class="k">Your stats</span><span class="n">${esc(displayName(me))}</span><span class="go">profile →</span></div>
+    <div class="me-grid"><div><div class="v">${rk ? '#' + rk : '–'}</div><div class="l">rank of ${act.length}</div></div>
+      <div><div class="v">${m.posts.toLocaleString('en')}</div><div class="l">beers all-time</div></div>
+      <div><div class="v">${l7 == null ? '–' : l7.toLocaleString('en')}</div><div class="l">last 7 days</div></div>
+      <div><div class="v">${m.currentStreak || 0}d</div><div class="l">current streak</div></div></div>
+    <div class="me-note">${above ? `<b>${gap.toLocaleString('en')}</b> ${gap === 1 ? 'beer' : 'beers'} to pass #${rk - 1} · ` : '👑 You are #1 · '}next milestone <b>${next.toLocaleString('en')}</b> (${(next - m.posts).toLocaleString('en')} to go)</div></a>`;
+}
+function pinButton(name){
+  const on = getMe() === name;
+  return `<button class="pf-pin${on ? ' on' : ''}" data-n="${esc(name).replace(/"/g,'&quot;')}" onclick="pinToggle(this)">${on ? '📍 This is you · tap to unpin' : '📌 This is me'}</button>`;
+}
+function pinToggle(btn){ const n = btn.dataset.n; setMe(getMe() === n ? null : n); const sl = location.hash.split('/')[2]; if (sl) renderProfile(sl); }
 
 boot();
 </script>
