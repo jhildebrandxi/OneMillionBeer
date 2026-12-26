@@ -103,7 +103,7 @@ i.red{display:inline-block;width:14px;height:4px;border-radius:2px;background:#C
 .seg{display:inline-flex;border:2px solid var(--line);border-radius:4px;overflow:hidden}.seg button{border:0;background:transparent;min-height:40px;padding:0 12px;font-weight:500}.seg button.on{background:var(--solid);color:#fff}
 .ch-wrap{position:relative}.ch-wrap svg,.mini svg{width:100%;height:auto;display:block;overflow:visible}
 .ch-line{fill:none;stroke:var(--amber);stroke-width:3}.ch-area{fill:var(--amber);opacity:.2}.ch-dot{fill:var(--amber)}.ch-bar{fill:var(--amber)}
-.ch-bar-partial{fill:var(--solid)}.ch-line-partial{fill:none;stroke:var(--amber);stroke-width:3;stroke-dasharray:5 4}.ch-dot-partial{fill:var(--bg-2);stroke:var(--amber);stroke-width:2}
+.ch-bar-partial{opacity:.5}.ch-line-partial{fill:none;stroke:var(--amber);stroke-width:3;stroke-dasharray:5 4}.ch-dot-partial{fill:var(--bg-2);stroke:var(--amber);stroke-width:2}
 .ch-hitdot{fill:transparent}.ch-axis,.ch-grid,.mini .bl{stroke:var(--border);stroke-width:1}.ch-ylabel,.ch-xlabel,.mini .ax{font:12px var(--font);fill:var(--text-2)}.ch-vlabel,.mini .vl{font:600 12px var(--font);fill:var(--text)}
 .ch-guide{stroke:var(--text-3);display:none}
 .ch-note{display:none;align-items:center;gap:8px;margin-top:8px;font-size:13px;color:var(--text-2)}.ch-note-sw{width:14px;height:14px;background:var(--solid);flex-shrink:0}.ch-note-sw.dash{height:0;border-top:3px dashed var(--amber);background:none}
@@ -125,8 +125,8 @@ i.red{display:inline-block;width:14px;height:4px;border-radius:2px;background:#C
 .findme .fm-in{background:var(--bg)}
 .fm-hits{width:100%;max-width:420px;margin:0 auto;text-align:left}.findme .fm-hits{max-width:none}.fm-hits button{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;min-height:50px;padding:6px 14px;border:0;border-bottom:1px solid var(--border);background:var(--bg-2);text-align:left}.fm-hits button:hover{background:var(--bg-3)}.fm-hits button span{white-space:nowrap}.fm-hits p{padding:12px 0}
 .podium{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:12px;align-items:end;margin:4px 0 22px}
-.pd{display:block;text-align:center;text-decoration:none;color:var(--text);min-width:0}.pc{display:flex;flex-direction:column;justify-content:center;aspect-ratio:1;border-radius:50%;background:var(--co);color:#1B2B24;border:3px solid var(--co-e);box-shadow:1px 5px 0 var(--co-s)}.pc small{font-weight:700;color:inherit}.pc b{font:400 21px/1.15 var(--slab)}.p1 .pc b{font-size:28px}.pc{position:relative}.pc svg{position:absolute;inset:0;width:100%;height:100%}.pc .co-t{stroke-width:4}.pc small,.pc b{position:relative}
-.pd .pn{display:block;font-weight:700;line-height:1.2;margin-top:12px;min-height:36px;overflow-wrap:anywhere}.pd .ps{display:block;font-size:13px;color:var(--text-2)}
+.pd{display:block;text-align:center;text-decoration:none;color:var(--text);min-width:0}.pc{display:flex;flex-direction:column;justify-content:center;aspect-ratio:1;border-radius:50%;background:var(--co);color:#1B2B24;border:3px solid var(--co-e);box-shadow:1px 5px 0 var(--co-s)}.pc small{font-weight:700;color:inherit}.pc b{font:400 21px/1.15 var(--slab)}.p1 .pc b{font-size:28px}.pd{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}.podium{row-gap:0}.pd .pc{align-self:end}.pf-av{position:relative}.pf-av svg{position:absolute;inset:0;width:100%;height:100%}.pf-av .co-t{stroke-width:4}.pf-av span{position:relative}.pc{position:relative}.pc svg{position:absolute;inset:0;width:100%;height:100%}.pc .co-t{stroke-width:4}.pc small,.pc b{position:relative}
+.pd .pn{display:block;font-weight:700;line-height:1.2;margin-top:14px;overflow-wrap:anywhere}.pd .ps{display:block;font-size:13px;color:var(--text-2)}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px}.toolbar #srch{flex:1 1 260px;width:auto}.srt{display:flex;align-items:center;gap:10px;flex:1 1 240px}.srt select{flex:1;min-height:48px;padding:0 10px;background:var(--bg-2);border:2px solid var(--line);border-radius:4px;font-size:16px}
 .tabs{display:flex;gap:8px;overflow-x:auto;margin:12px -20px;padding:0 20px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
 .tb,.pf-bf button{min-height:44px;padding:0 14px;border:2px solid var(--line);border-radius:4px;background:transparent;font-weight:500;white-space:nowrap}.tb.on,.pf-bf button.on{background:var(--solid);border-color:var(--solid);color:#fff}
@@ -174,7 +174,7 @@ tr.clk{cursor:pointer}tr.clk:hover td{background:var(--bg)}tr.left-row td{color:
 .pf-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:460px;margin:18px auto 0}.pf-btns .solid,.pf-btns .pf-pin{grid-column:1/-1}.pf-pin.on{background:var(--bg-3)}
 .near{display:flex;gap:14px;padding:10px 0}.near .bi{font-size:30px;width:38px;text-align:center;line-height:1.2}.near>div{flex:1;min-width:0}.nr{display:flex;justify-content:space-between;gap:10px}.near p{font-size:13px;color:var(--text-2);margin-top:5px}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 12px}.nums b{display:block;font:400 26px/1.15 var(--slab)}.nums span{display:block;line-height:1.25}.nums small{display:block}
-.mini rect.b{fill:var(--amber)}.mini rect.b.part,.mini rect.b.top:not(.part){fill:var(--solid)}
+.mkey{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:13px;color:var(--text-2)}.mkey i{display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-2px;background:var(--amber);opacity:.5}.mkey i.g{background:var(--solid);opacity:1}.mini rect.b{fill:var(--amber)}.mini rect.b.part{opacity:.5}.mini rect.b.top{fill:var(--solid);opacity:1}
 .two{display:grid;gap:0}.wd-row{display:grid;grid-template-columns:32px 1fr 44px;gap:10px;align-items:center;min-height:32px}.wd-row span:last-child{text-align:right;font-weight:700}.wd-bar{height:14px;background:var(--bg-3)}.wd-bar i{display:block;height:100%;background:var(--amber)}.wd-bar i.top{background:var(--solid)}
 .du-head{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:start}.du-p{text-align:center;text-decoration:none;color:var(--text);min-width:0}.pf-av{width:92px;height:92px;border-radius:50%;background:var(--co);color:#1B2B24;border:3px solid var(--du-a);box-shadow:1px 5px 0 var(--co-s);display:flex;align-items:center;justify-content:center;font:400 38px var(--slab);margin:0 auto 14px}.du-p.b .pf-av{border-color:var(--du-b)}.du-pn{font-weight:700;font-size:18px;line-height:1.2;overflow-wrap:anywhere}.du-pt{font:400 32px/1.2 var(--slab);color:var(--du-a)}.du-p.b .du-pt{color:var(--du-b)}.du-pl{font-size:13px}.du-vs{font:400 22px var(--slab);align-self:center}
 .du-verdict{text-align:center;font-size:18px;margin:18px 0 14px;line-height:1.35}.du-verdict span{display:block;font-size:15px}
@@ -184,7 +184,7 @@ tr.clk{cursor:pointer}tr.clk:hover td{background:var(--bg)}tr.left-row td{color:
 .du-only{padding:8px 0}.du-ol{font-weight:700}.du-bi{font-size:24px;margin-right:6px}.du-rh{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:8px;padding:8px 0;border-bottom:1px solid var(--border);overflow-wrap:anywhere}
 .du-pick-t{font-size:26px;font-weight:700;line-height:1.2}.search-icon{display:none}.du-sub{font-weight:700;margin:20px 0 8px}.du-chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px}.du-chip{border:2px solid var(--border);border-radius:4px;padding:10px 12px;text-decoration:none;color:var(--text);display:flex;flex-direction:column;overflow-wrap:anywhere}.du-chip:hover{border-color:var(--line)}.du-chip span{font-size:13px}
 /* wrapped */
-.wr-modal{position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:9999;display:none;align-items:center;justify-content:center}.wr-modal.on{display:flex}.wr-box{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px}
+.wr-modal{position:fixed;inset:0;background:#0b0f0d;z-index:9999;display:none;align-items:center;justify-content:center}.wr-modal.on{display:flex}.wr-box{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px}
 #wr-cv{height:min(76vh,calc(92vw*16/9));width:auto;aspect-ratio:9/16;border-radius:14px;cursor:pointer;background:#1b1b1d}.wr-x{position:absolute;top:-4px;right:-4px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111}.wr-nav{display:flex;align-items:center;gap:14px}.wr-nav button{width:44px;height:44px;border-radius:50%;border:1px solid #777;background:transparent;color:#fff;font-size:22px}#wr-dots{display:flex;gap:7px}#wr-dots i{width:8px;height:8px;border-radius:50%;background:#555}#wr-dots i.on{background:#ffa6b0}.wr-save{background:#ffa6b0;color:#1b1b1d;border:0;border-radius:22px;min-height:44px;padding:0 20px;font-weight:700}
 /* rest */
 #loading,.loadb{text-align:center;padding:64px 0}.spinner{width:34px;height:34px;border:4px solid var(--border);border-top-color:var(--solid);border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 14px}@keyframes spin{to{transform:rotate(360deg)}}
@@ -214,6 +214,7 @@ tr.clk{cursor:pointer}tr.clk:hover td{background:var(--bg)}tr.left-row td{color:
   .hdr .logo-a,.hdr .t-brand,.hdr .lang{display:none}.hdr{margin-bottom:12px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.bub{display:none}}
+.ch-note-sw.hatch{background:var(--amber);opacity:.5}
 </style>
 </head>
 <body>
@@ -293,7 +294,7 @@ tr.clk{cursor:pointer}tr.clk:hover td{background:var(--bg)}tr.left-row td{color:
       <div class="tabs">
         <button class="tb on" onclick="sw('all',this)" data-de="Alle">All</button>
         <button class="tb" onclick="sw('top',this)">Top 20</button>
-        <button class="tb" onclick="sw('new',this)"><span data-de="Neu">New</span> <span class="cnt" id="cnt-n"></span></button>
+        <button class="tb" onclick="sw('new',this)"><span data-de="Neu und zurück">New and back</span> <span class="cnt" id="cnt-n"></span></button>
         <button class="tb" onclick="sw('kick',this)">Kick <span class="cnt" id="cnt-k"></span></button>
         <button class="tb" onclick="sw('left',this)"><span data-de="Weg">Left</span> <span class="cnt" id="cnt-l"></span></button>
         <span id="cnt-a" hidden></span>
@@ -319,7 +320,8 @@ tr.clk{cursor:pointer}tr.clk:hover td{background:var(--bg)}tr.left-row td{color:
       <details class="legend-wrap">
       <summary data-de="Was bedeuten Kick, Neu und die Symbole?">What do Kick, New and the symbols mean?</summary>
       <ul>
-        <li data-de="<b>Neu</b>: vor weniger als 30 Tagen (wieder) beigetreten, ohne Bier seit dem Beitritt 14 Tage."><b>New</b>: joined or was re-added less than 30 days ago, 14 days without a beer since joining.</li>
+        <li data-de="<b>Neu</b>: vor weniger als 30 Tagen beigetreten, ohne Bier seit dem Beitritt 14 Tage."><b>New</b>: joined less than 30 days ago, 14 days without a beer since joining.</li>
+        <li data-de="<b>Zurück</b>: war schon mal dabei und ist vor weniger als 30 Tagen wieder dazugekommen. Es gilt dieselbe Schonfrist."><b>Back</b>: was here before and joined again less than 30 days ago. Same grace period.</li>
         <li data-de="<b>Kick</b>: seit 30 Tagen kein Bier, bei höchstens 10 Bieren seit 14 Tagen. Es zählt ab dem letzten Bier oder dem letzten Beitritt. Wer 100 oder mehr Biere hat und seit dem Beitritt gepostet hat, landet hier nie."><b>Kick</b>: silent for 30 days, or 14 days with 10 beers or fewer. Counted from the last beer or the last time joining. Never for members with 100 or more beers who posted since joining.</li>
         <li data-de="<b>Weg</b>: nicht mehr in der Gruppe."><b>Left</b>: no longer in the group.</li>
         <li data-de="👑 Platz 1 der letzten Woche, ⚡ Top 5 der letzten Woche, nur eigene Biere.">👑 best drinker last week, ⚡ top 5 last week, own beers only.</li>
@@ -510,6 +512,7 @@ function status(m) {
   if (silent >= KICK_DAYS) return 'k';                                  // silent for a month
   return 'o';
 }
+const isBack = m => m.joinKey && m.lastJoinKey && m.joinKey < m.lastJoinKey && m.memDays >= 30;   // added again after a break: not a new face
 
 // 👑 = best drinker of the last COMPLETE Monday–Sunday week (ties share it), ⚡ = rest of the Top 5.
 // Basis: Top 5 of the last COMPLETE Monday–Sunday week (m.last7 is written by
@@ -522,7 +525,7 @@ const CROWN_ICON = '👑', HOT_ICON = '⚡', HOT_TOP = 5;
 const RANK_ARROW_MAX = 100;
 let hotWeek = {}, hotRange = '', rankRange = '';
 
-function shortKey(k) { if (!k) return ''; const [, m, d] = k.split('-'); return `${d}.${m}.`; }
+function shortKey(k) { if (!k) return ''; const [, m, d] = k.split('-'); return DE ? `${d}.${m}.` : dayMon(k); }
 
 function computeHighPerformers(records) {
   hotWeek = {};
@@ -637,13 +640,15 @@ function renderGoalEta() {
 function fmtDateStr(dateStr) {
   if (!dateStr) return '?';
   const [y,m,d] = dateStr.split('-');
-  return `${d}.${m}.${y.slice(2)}`;
+  return DE ? `${d}.${m}.${y.slice(2)}` : `${+d} ${MON[+m - 1]} ${y}`;   // 05.09.26 can be read two ways in English
 }
+const updTxt = u => { const x = /^(\d+)\.(\d+)\.(\d{4})(.*)$/.exec(u || ''); return !x ? u || '?' : DE ? u : `${+x[1]} ${MON[+x[2] - 1]} ${x[3]}${x[4]}`; };
+const joinD = m => m.joinKey ? fmtDateStr(m.joinKey) : m.joinStr || '–';
 function fmtDateTime(iso) {
   if (!iso) return '?';
   const d = new Date(iso);
-  return d.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit'}) + ', ' +
-         d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
+  return (DE ? d.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',timeZone:'Europe/Berlin'}) : dayMon(d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}))) + ', ' +
+         d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'});
 }
 
 function renderHallOfFame(records) {
@@ -800,7 +805,7 @@ function drawChart() {
   for (let k = 0; k < labelCount; k++) {
     const idx = Math.round(k * (pts.length - 1) / (labelCount - 1 || 1));
     const [x] = xy(idx, valueOf(pts[idx]));
-    const wk0 = pts[idx].weekStart, label = chartRange === 'month' ? MON[+wk0.slice(5, 7) - 1] : few && SM ? `${+wk0.slice(8)}.${+wk0.slice(5, 7)}.` : DE ? `${+wk0.slice(8)}. ${MON[+wk0.slice(5, 7) - 1]}` : dayMon(wk0);
+    const wk0 = pts[idx].weekStart, label = chartRange === 'month' ? MON[+wk0.slice(5, 7) - 1] : few && SM && DE ? `${+wk0.slice(8)}.${+wk0.slice(5, 7)}.` : DE ? `${+wk0.slice(8)}. ${MON[+wk0.slice(5, 7) - 1]}` : dayMon(wk0);
     xLabelSvg += `<text class="ch-xlabel" x="${x.toFixed(1)}" y="${H-6}" text-anchor="${k === 0 && !isBars ? 'start' : k === labelCount - 1 && !isBars ? 'end' : 'middle'}">${label}</text>`;
   }
 
@@ -898,7 +903,7 @@ async function boot() {
     buildIdx();
     counterTotal=json.totalPosts||0;
     visitInit();
-    document.getElementById('stand').textContent=json.updated||'?';
+    document.getElementById('stand').textContent=updTxt(json.updated);
     document.getElementById('loading').style.display='none';
     document.getElementById('app').style.display='block';
     renderMilestone(json.totalPosts||0);
@@ -950,7 +955,7 @@ function subInfo(m){
   if(sort==='ppw')        return _l(`${nf1(m.ppw)} per week`, `${nf1(m.ppw)} pro Woche`);
   if(sort==='last')       return _l('Last beer ', 'Letztes Bier ') + agoTxt(m);
   if(sort==='posts' && (m.currentStreak||0) > 1) return _l(`${m.currentStreak} day streak`, `${m.currentStreak} Tage Serie`);
-  return _l(`Since ${m.joinStr}`, `Seit ${m.joinStr}`);
+  return _l(`Since ${joinD(m)}`, `Seit ${joinD(m)}`);
 }
 
 // "This week so far": Mon–export day. The comparison uses COMPLETE days only (the export day is partial),
@@ -965,7 +970,7 @@ function thisWeekStats() {
   let cmp = _l('Week just started', 'Woche hat gerade begonnen');
   if (dow > 0) {
     const a = sumDays(D, start, dow), b = sumDays(D, addDaysKey(start, -7), dow);
-    cmp = b > 0 ? `${a >= b ? '+' : '−'}${Math.abs(Math.round((a - b) / b * 100))}${_l('%', ' %')} ${_l('on last week', 'zur Vorwoche')}` : '';
+    cmp = b > 0 ? `${a >= b ? '+' : '−'}${Math.abs(Math.round((a - b) / b * 100))}${_l('%', ' %')} ${_l('vs. the same days last week', 'zu den gleichen Tagen der Vorwoche')}` : '';
   }
   return {cur, sub: cmp};
 }
@@ -1134,7 +1139,7 @@ function render(){
     tbody.innerHTML=slice.map((m,i)=>{
       const s=status(m);
       const last=agoTxt(m);
-      const badge=s==='o'?'':`<span class="bdg ${s}">${{k:_l('Kick','Kick'),n:_l('New','Neu'),l:_l('Left','Weg')}[s]}</span>`;
+      const badge=s==='o'?'':`<span class="bdg ${s}">${{k:_l('Kick','Kick'),n:isBack(m)?_l('Back','Zurück'):_l('New','Neu'),l:_l('Left','Weg')}[s]}</span>`;
       const sl=slugOf(m.name);
       const rkc=(sort==='posts'&&sortDir==='desc'&&!q&&(tab==='all'||tab==='top')&&start+i<3)?' r'+(start+i+1):'';
       return `<tr class="${s==='l'?'left-row':''}${sl?' clk':''}${rkc}${m.name===getMe()?' me':''}" data-n="${esc(m.name)}"${sl?` onclick="go('#/p/${sl}')"`:''}>
@@ -1145,7 +1150,7 @@ function render(){
         <td>${nf(m.currentStreak||0)}</td>
         <td>${nf(m.streak||0)}</td>
         <td>${last}</td>
-        <td>${m.joinStr}</td>
+        <td>${joinD(m)}</td>
         <td>${badge}</td>
       </tr>`;
     }).join('');
@@ -1304,7 +1309,7 @@ function renderDuel(a, b) {
   const verdict = diff === 0 ? _l('Dead even on beers. Respect.', 'Exakt gleich viele Biere. Respekt.') : _l(`<b>${esc(displayName(leader.name))}</b> leads by <b>${beersTxt(Math.abs(diff))}</b>`, `<b>${esc(displayName(leader.name))}</b> führt mit <b>${nf(Math.abs(diff))}</b> ${Math.abs(diff) === 1 ? 'Bier' : 'Bieren'}`);
   const catLine = wa === wb ? _l(`${wa} to ${wb} categories, a draw`, `${wa} zu ${wb} Kategorien, unentschieden`) : _l(`${esc(displayName((wa > wb ? A : B).name))} wins ${Math.max(wa, wb)} of ${rows.length} categories`, `${esc(displayName((wa > wb ? A : B).name))} gewinnt ${Math.max(wa, wb)} von ${rows.length} Kategorien`);
   const head = (S, side) => `<a class="du-p ${side}" href="#/p/${S.p.s}">
-      <div class="pf-av">${esc(([...displayName(S.name)][0] || '?').toUpperCase())}</div>
+      <div class="pf-av"><svg viewBox="0 0 360 360" aria-hidden="true"><path class="co-t" d="${coasterStrokes(0, Math.min(S.m.posts, 110))}"/></svg><span>${esc(([...displayName(S.name)][0] || '?').toUpperCase())}</span></div>
       <div class="du-pn">${esc(displayName(S.name))}${hpBadge(S.name)}</div>
       <div class="du-pt">${S.m.posts.toLocaleString(LOC)}</div><div class="du-pl">${_l('beers', 'Biere')}${rankIdx[S.name] ? ', #' + rankIdx[S.name] : ''}</div></a>`;
   const onlyIcons = (X, Y) => {
@@ -1340,7 +1345,7 @@ function renderDuel(a, b) {
         <div class="du-rh"><span></span><b class="a">${esc(displayName(A.name))}</b><b class="b">${esc(displayName(B.name))}</b></div>
         <div class="du-rh"><span>${_l('Favourite hour', 'Lieblingsstunde')}</span><b>${hh(A.favH)}</b><b>${hh(B.favH)}</b></div>
         <div class="du-rh"><span>${_l('Favourite day', 'Lieblingstag')}</span><b>${dd(A.favD)}</b><b>${dd(B.favD)}</b></div>
-        <div class="du-rh"><span>${_l('Member since', 'Dabei seit')}</span><b>${esc(A.m.joinStr || '–')}</b><b>${esc(B.m.joinStr || '–')}</b></div>
+        <div class="du-rh"><span>${_l('Member since', 'Dabei seit')}</span><b>${esc(joinD(A.m))}</b><b>${esc(joinD(B.m))}</b></div>
       </div>
     </div>
     <p class="pf-note">${_l('Streaks, best week, most in 24 hours and rhythm count own beers only, not the ones for friends (i.A.). For rank, smaller is better.', 'Serien, beste Woche, meiste in 24 Stunden und Rhythmus zählen nur eigene Biere, nicht die im Auftrag (i.A.). Beim Platz ist kleiner besser.')}</p>`;
@@ -1724,7 +1729,7 @@ function badgeDefs() {
 
 // Manual Exclusive badges (one holder each, awarded by the admin). Permanent.
 const MANUAL_EX = [
-  {id:'tip100k', icon:'🎯', name:'100K Tip Champion', holder:'Daniel Reuter', when:'16.12.2026',
+  {id:'tip100k', icon:'🎯', name:'100K Tip Champion', holder:'Daniel Reuter', when:fmtDateStr('2026-12-16'),
    rule:_l('Won the guessing game for the 100,000th beer (tip: 16.12.2026, 19:48)', 'Hat das Tippspiel zum 100.000. Bier gewonnen (Tipp: 16.12.2026, 19:48)')}
 ];
 // ---------- Badge logbook (data/badgelog.json: first day each member unlocked each badge) ----------
@@ -1774,7 +1779,7 @@ function renderBadgeLog() {
     ${top.map((r, i) => `<div class="day-row"><span>${i + 1}</span><span>${nameLink(r.name)} <span class="muted" style="letter-spacing:1px">${r.a.sort((x, y) => y.n - x.n).slice(0, 6).map(x => `<span title="${esc(defs[x.id].name)}">${defs[x.id].icon}</span>`).join('')}</span></span><span class="dc">${r.a.length}</span></div>`).join('')}`
     : `<div class="empty">${_l('No new badges in this period.', 'Keine neuen Badges in diesem Zeitraum.')}</div>`}
     <div class="bcat">${_l('First in the group', 'Zuerst in der Gruppe')}</div>
-    ${firsts.length ? firsts.slice(0, 6).map(([id, f]) => `<div class="day-row"><span>${defs[id].icon}</span><span><b>${esc(defs[id].name)}</b><br>${who(f)}</span><span class="dc" style="font-weight:400;color:var(--text-3)">${esc(fmtDateStr(blDayKey(f.n)).slice(0, 6))}</span></div>`).join('') : `<div class="empty">${_l('Nothing for the first time in this period.', 'Nichts zum ersten Mal in diesem Zeitraum.')}</div>`}
+    ${firsts.length ? firsts.slice(0, 6).map(([id, f]) => `<div class="day-row"><span>${defs[id].icon}</span><span><b>${esc(defs[id].name)}</b><br>${who(f)}</span><span class="dc" style="font-weight:400;color:var(--text-3)">${esc(DE ? fmtDateStr(blDayKey(f.n)).slice(0, 6) : dayMon(blDayKey(f.n)))}</span></div>`).join('') : `<div class="empty">${_l('Nothing for the first time in this period.', 'Nichts zum ersten Mal in diesem Zeitraum.')}</div>`}
 `;
   box.querySelectorAll('.pf-bf button').forEach(b => b.onclick = () => { blogWin = +b.dataset.w; renderBadgeLog(); });
 }
@@ -1843,7 +1848,7 @@ function renderProfile(slug) {
   const last28 = Object.entries(r).filter(([k]) => k > addDaysKey(end, -28) && k <= end).reduce((s, [, c]) => s + c, 0);
   const monthSum = (p.mo || {})[end.slice(0, 7)] || 0;
   const s = status(m), rank = rankIdx[name];
-  const stB = {k:['Kick', 'Kick-Liste'], n:['New', 'Neu'], l:['Left', 'Ausgetreten']}[s];
+  const stB = {k:['Kick', 'Kick-Liste'], n:isBack(m) ? ['Back again', 'Wieder dabei'] : ['New', 'Neu'], l:['Left', 'Ausgetreten']}[s];
   const perDay = last28 > 0 ? last28 / 28 : (m.ppw || 0) / 7;
   const h = p.h || Array(24).fill(0), w = p.w || Array(7).fill(0), ownTot = sumA(h, 0, 24);
   const favH = ownTot ? h.indexOf(Math.max(...h)) : null, favD = ownTot ? w.indexOf(Math.max(...w)) : null;
@@ -1867,7 +1872,7 @@ function renderProfile(slug) {
   el.innerHTML = `${back}
     <div class="pf-top">
       <h1>${esc(displayName(name))}${hpBadge(name)}</h1>
-      <p>${rank ? _l(`Rank #${rank}, `, `Platz #${rank}, `) : ''}${_l('in the group since', 'in der Gruppe seit')} ${m.joinStr}${stB ? ` <span class="bdg ${s}">${_l(...stB)}</span>` : ''}</p>
+      <p>${rank ? _l(`Rank #${rank}, `, `Platz #${rank}, `) : ''}${_l('in the group since', 'in der Gruppe seit')} ${joinD(m)}${stB ? ` <span class="bdg ${s}">${_l(...stB)}</span>` : ''}</p>
       ${coasterSvg(m.posts, fr.n)}
       <div class="me-n"><b>${nf(m.posts)}</b><span>${_l(m.posts === 1 ? 'beer' : 'beers', m.posts === 1 ? 'Bier' : 'Biere')}</span></div>
       <p>${coasterLine(m.posts)}${m.iaPosts ? _l(`<br>${beersTxt(m.iaPosts)} posted for friends (i.A.)`, `<br>${beersTxt(m.iaPosts)} für Freunde gepostet (i.A.)`) : ''}</p>
@@ -1882,7 +1887,7 @@ function renderProfile(slug) {
         ${num(nf(cur), _l('days streak now', 'Tage Serie aktuell'))}${num(nf(m.streak), _l('days longest streak', 'Tage längste Serie'), m.streakStart ? _l('until ', 'bis ') + fmtDateStr(m.streakEnd) : '')}${num(nf(bw ? bw[0] : 0), _l('best week', 'beste Woche'), bw ? _l('from ', 'ab ') + fmtDateStr(bw[1]) : '')}
         ${num(nf(x ? x[0] : 0), _l('most in 24 hours', 'meiste in 24 Stunden'), x ? fmtDateTime(x[1]).split(',')[0] : '')}${num(nf(p.c || 0), _l('weeks won', 'Wochen gewonnen'), _l(`${nf(p.t || 0)} times top 5`, `${nf(p.t || 0)}-mal Top 5`))}${num(nf(p.rc || 0), _l('people brought in', 'Leute mitgebracht'))}
       </div></section>
-    <section class="card mini"><h2>${_l('Beers per month', 'Biere pro Monat')}</h2>${journeySvg(p, end)}</section>
+    <section class="card mini"><h2>${_l('Beers per month', 'Biere pro Monat')}</h2>${journeySvg(p, end)}<p class="mkey"><span><i class="g"></i>${_l('Best month', 'Bester Monat')}</span><span><i></i>${_l('Still running', 'Läuft noch')}</span></p></section>
     <div class="two"><section class="card mini"><h2>${favH === null ? _l('Hours', 'Uhrzeiten') : _l(`Favourite hour: ${favH}:00`, `Lieblingsstunde: ${favH} Uhr`)}</h2>${hoursSvg(h)}</section>
       <section class="card"><h2>${favD === null ? _l('Weekdays', 'Wochentage') : _l(`Favourite day: ${HM_DAYS_LONG[favD]}`, `Lieblingstag: ${HM_DAYS_LONG[favD]}`)}</h2>
         ${HM_DAYS.map((d, i) => `<div class="wd-row"><span>${d}</span><div class="wd-bar"><i class="${i === favD ? 'top' : ''}" style="width:${ownTot ? (w[i] / Math.max(...w) * 100).toFixed(1) : 0}%"></i></div><span>${nf(w[i])}</span></div>`).join('')}</section></div>
@@ -2232,6 +2237,7 @@ function renderChallenges() {
   const roadMs = profiles && profiles.milestones && profiles.milestones[ROAD_GOAL];
   if (roadMs) { const gb = profiles.goldenBeers && profiles.goldenBeers[ROAD_GOAL];
     past.push({c: {date: roadMs, label: 'Road to 100K', road: true}, v: {won: true, line: _l('100,000 beers together.', '100.000 Biere zusammen.') + (gb && gb.name ? _l(` Golden Beer by ${displayName(gb.name)}.`, ` Das Golden Beer ging an ${displayName(gb.name)}.`) : '')}}); }
+  ((profiles && profiles.upcoming) || []).filter(e => e.start && e.end && e.end < today).forEach(e => past.push({c: {date: e.end, label: dt(e, 'title'), span: range(e)}, v: null}));   // photo contests: no target, just finished
   past.sort((a, b) => b.c.date.localeCompare(a.c.date));
   const nW = past.filter(x => x.v && x.v.won).length, nL = past.filter(x => x.v && !x.v.won).length;
   const next = MILESTONES.find(m => m > total) || GOAL, prevM = MILESTONES[MILESTONES.indexOf(next) - 1] || 0;
@@ -2241,8 +2247,8 @@ function renderChallenges() {
     ${fut.length ? `<section class="card"><h2>${_l('Coming up', 'Das kommt')}</h2><p class="lead">${_l('Plans can still change. Dates are announced in the group first.', 'Pläne können sich noch ändern. Termine gibt es zuerst in der Gruppe.')}</p>${futHtml}</section>` : ''}
     <section class="plain"><div class="h2r"><h2>${_l('Challenge days so far', 'Bisherige Challenges')}</h2>${nW + nL ? `<b>${_l(`${nW} won, ${nL} missed`, `${nW} geschafft, ${nL} verpasst`)}</b>` : ''}</div>
       ${past.length ? past.map(({c, v}) => `<div class="ev"><div class="ev-d"><b>${+c.date.slice(8)}</b><span>${MON[+c.date.slice(5, 7) - 1]}</span></div>
-        <div class="ev-b"><div class="ev-t"><b>${esc(chLabel(c.label).replace(/ \d\d\.\d\d\.$/, ''))}</b>${v ? `<span class="${v.won ? 'won' : 'lost'}">${v.won ? _l('Won', 'Geschafft') : _l('Missed', 'Verpasst')}</span>` : ''}</div>
-        <div>${c.road ? '' : beersTxt(c.count) + (c.people ? _l(` by ${nf(c.people)} people. `, ` von ${nf(c.people)} Leuten. `) : '. ')}${v ? esc(v.line) : ''}</div></div></div>`).join('') : `<div class="empty">${_l('No challenge day yet.', 'Noch kein Challenge-Tag.')}</div>`}
+        <div class="ev-b"><div class="ev-t"><b>${esc(chLabel(c.label).replace(/ \d\d\.\d\d\.$/, ''))}</b>${v ? `<span class="${v.won ? 'won' : 'lost'}">${v.won ? _l('Won', 'Geschafft') : _l('Missed', 'Verpasst')}</span>` : c.span ? `<span>${_l('Finished', 'Beendet')}</span>` : ''}</div>
+        <div>${c.span ? esc(c.span) : c.road ? '' : beersTxt(c.count) + (c.people ? _l(` by ${nf(c.people)} people. `, ` von ${nf(c.people)} Leuten. `) : '. ')}${v ? esc(v.line) : ''}</div></div></div>`).join('') : `<div class="empty">${_l('No challenge day yet.', 'Noch kein Challenge-Tag.')}</div>`}
       <p class="pf-note">${_l('Post a beer on a challenge day and the event badge is yours.', 'Poste an einem Challenge-Tag ein Bier und das Event-Badge gehört dir.')}</p></section>`;
 }
 
@@ -2515,7 +2521,7 @@ function renderFindMe(){
     return;
   }
   el.className = 'findme';
-  el.innerHTML = `<label for="fm-in"><b>${_l('Find yourself', 'Finde dich')}</b> ${_l('Pick your name once, this browser remembers it.', 'Wähl einmal deinen Namen, dieser Browser merkt ihn sich.')}</label>
+  el.innerHTML = `<label for="fm-in"><b>${_l('Find yourself.', 'Finde dich.')}</b> ${_l('Pick your name once, this browser remembers it.', 'Wähl einmal deinen Namen, dieser Browser merkt ihn sich.')}</label>
     <input class="fm-in" id="fm-in" placeholder="${_l('Your name', 'Dein Name')}" autocomplete="off"><div class="fm-hits" id="fm-hits"></div>
     ${me ? `<div class="fm-act"><button onclick="fmOpen=false;renderFindMe()">${_l('Cancel', 'Abbrechen')}</button><button onclick="fmOpen=false;setMe(null)">${_l('Forget me', 'Vergiss mich')}</button></div>` : ''}`;
   wireFinder(document.getElementById('fm-in'), document.getElementById('fm-hits'), jumpToMe);
@@ -2529,7 +2535,7 @@ function renderMeBox(){
   if (!me) {
     if (meBoxKey === 'find') return;   // keep what is being typed while the page re-renders
     meBoxKey = 'find';
-    el.innerHTML = `${coasterSvg(0, 0)}<h2 class="me-find">${_l('Find your coaster', 'Finde deinen Deckel')}</h2>
+    el.innerHTML = `${coasterSvg(187, 0).replace(/aria-label="[^"]*"/, 'aria-hidden="true"')}<h2 class="me-find">${_l('Find your coaster', 'Finde deinen Deckel')}</h2>
       <label for="ov-in">${_l('Type your name as it shows in the group.', 'Tipp deinen Namen ein, so wie er in der Gruppe steht.')}</label>
       <input class="fm-in" id="ov-in" placeholder="${_l('Your name', 'Dein Name')}" autocomplete="off"><div class="fm-hits" id="ov-hits"></div>
       <p class="small">${_l('Only this browser remembers it. You can change it any time.', 'Nur dieser Browser merkt sich das. Du kannst es jederzeit ändern.')}</p>`;
