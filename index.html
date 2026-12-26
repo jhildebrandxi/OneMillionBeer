@@ -125,7 +125,7 @@ i.red{display:inline-block;width:14px;height:4px;border-radius:2px;background:#C
 .findme .fm-in{background:var(--bg)}
 .fm-hits{width:100%;max-width:420px;margin:0 auto;text-align:left}.findme .fm-hits{max-width:none}.fm-hits button{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;min-height:50px;padding:6px 14px;border:0;border-bottom:1px solid var(--border);background:var(--bg-2);text-align:left}.fm-hits button:hover{background:var(--bg-3)}.fm-hits button span{white-space:nowrap}.fm-hits p{padding:12px 0}
 .podium{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:12px;align-items:end;margin:4px 0 22px}
-.pd{display:block;text-align:center;text-decoration:none;color:var(--text);min-width:0}.pc{display:flex;flex-direction:column;justify-content:center;aspect-ratio:1;border-radius:50%;background:var(--co);color:#1B2B24;border:3px solid var(--co-e);box-shadow:1px 5px 0 var(--co-s)}.pc small{font-weight:700;color:inherit}.pc b{font:400 21px/1.15 var(--slab)}.p1 .pc b{font-size:28px}
+.pd{display:block;text-align:center;text-decoration:none;color:var(--text);min-width:0}.pc{display:flex;flex-direction:column;justify-content:center;aspect-ratio:1;border-radius:50%;background:var(--co);color:#1B2B24;border:3px solid var(--co-e);box-shadow:1px 5px 0 var(--co-s)}.pc small{font-weight:700;color:inherit}.pc b{font:400 21px/1.15 var(--slab)}.p1 .pc b{font-size:28px}.pc{position:relative}.pc svg{position:absolute;inset:0;width:100%;height:100%}.pc .co-t{stroke-width:4}.pc small,.pc b{position:relative}
 .pd .pn{display:block;font-weight:700;line-height:1.2;margin-top:12px;min-height:36px;overflow-wrap:anywhere}.pd .ps{display:block;font-size:13px;color:var(--text-2)}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px}.toolbar #srch{flex:1 1 260px;width:auto}.srt{display:flex;align-items:center;gap:10px;flex:1 1 240px}.srt select{flex:1;min-height:48px;padding:0 10px;background:var(--bg-2);border:2px solid var(--line);border-radius:4px;font-size:16px}
 .tabs{display:flex;gap:8px;overflow-x:auto;margin:12px -20px;padding:0 20px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
@@ -1156,7 +1156,7 @@ function render(){
   document.getElementById('podium').innerHTML = (showPodium && top3.length===3) ? `<div class="podium">${
     [[top3[1],'p2',2],[top3[0],'p1',1],[top3[2],'p3',3]].map(([m,c,r])=>{
       const sl=slugOf(m.name), f=coasterInfo(m.posts).full;
-      return `<a class="pd ${c}"${sl?` href="#/p/${sl}"`:''}><span class="pc"><small>#${r}</small><b>${nf(m.posts)}</b></span><span class="pn">${esc(displayName(m.name))}</span><span class="ps">${_l(`${f} full coaster${f===1?'':'s'}`, `${f} volle${f===1?'r':''} Deckel`)}</span></a>`;}).join('')}</div>` : '';
+      return `<a class="pd ${c}"${sl?` href="#/p/${sl}"`:''}><span class="pc"><svg viewBox="0 0 360 360" aria-hidden="true"><path class="co-t" d="${coasterStrokes(0, Math.min(m.posts, 110))}"/></svg><small>#${r}</small><b>${nf(m.posts)}</b></span><span class="pn">${esc(displayName(m.name))}</span><span class="ps">${_l(`${f} full coaster${f===1?'':'s'}`, `${f} volle${f===1?'r':''} Deckel`)}</span></a>`;}).join('')}</div>` : '';
   const pages=Math.ceil(sorted.length/PER);
   document.getElementById('pgrow').innerHTML=pages<=1 ? ''
     :`<button class="btn" onclick="goPage(-1)" ${page===0?'disabled':''}>${_l('Back','Zurück')}</button>
