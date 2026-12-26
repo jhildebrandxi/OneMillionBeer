@@ -101,6 +101,7 @@ const CHALLENGE_DAYS = [
 // Upcoming challenges / events (Challenges page on the dashboard). Edit freely, upload a new export to publish.
 // date: 'YYYY-MM-DD' or null (not fixed yet) · when: free text shown if there is no date · goal: beers (optional)
 // status: 'confirmed' | 'planned' (idea, details open)
+// title_de / text_de: German version (the dashboard switches between German and English). Without them the English text is shown.
 // start + end instead of date = a running series (shown as "Running" until end): then date can be left out.
 const UPCOMING = [
   { start: '2026-11-23', end: '2026-12-20', title: 'Beer of the Week · Advent Challenge', icon: '🕯️', status: 'running',
@@ -110,10 +111,21 @@ const UPCOMING = [
     text: 'Goal: at least 1,111 beers in one day.' },
   { date: '2026-11-28', title: 'All Together Challenge', icon: '🤝', metric: 'people', status: 'confirmed',
     text: 'Not about the beer count this time: how many different people can post a beer in one day? One beer is enough. Everyone who posts gets the event badge.' },
-  { date: '2026-12-24', title: 'Best Beer of Christmas', icon: '🎄', status: 'planned',
-    text: 'Dec 24 to 26: which beer wins Christmas? Post your best Christmas beer photo between Dec 24 and 26 (deadline Dec 26, 23:59). We crown the most beautiful beer.' },
-  { date: null, when: 'Early 2027', title: '100,000 Beer Party', icon: '🎉', goal: 100000, status: 'planned',
-    text: 'Party around the 100,000th beer. Date and format are still open.' }
+  { start: '2026-12-24', end: '2026-12-26', title: 'Best Beer of Christmas', title_de: 'Bestes Weihnachtsbier', icon: '🎄', status: 'running',
+    text: 'Which beer wins Christmas? Post your most beautiful Christmas beer photo until Dec 26, 23:59. We crown the winner.',
+    text_de: 'Welches Bier gewinnt Weihnachten? Poste dein schönstes Weihnachtsbier-Foto bis zum 26.12., 23:59 Uhr. Wir küren das schönste.' },
+  { start: '2027-02-04', end: '2027-02-09', title: 'Karneval 2027', title_de: 'Karneval 2027', icon: '🎭', status: 'planned',
+    text: 'From Weiberfastnacht to Shrove Tuesday. What exactly we do is still being decided.',
+    text_de: 'Von Weiberfastnacht bis Veilchendienstag. Was genau passiert, wird noch entschieden.' },
+  { date: null, title: '1,111 beers in one day', title_de: '1.111 Biere an einem Tag', icon: '🍻', goal: 1111, status: 'planned',
+    text: 'On November 11 we stopped at 925. Time for a second try.',
+    text_de: 'Am 11.11. war bei 925 Schluss. Zeit für einen zweiten Anlauf.' },
+  { date: null, title: 'All Together, round two', title_de: 'All Together, Runde zwei', icon: '🤝', metric: 'people', status: 'planned',
+    text: 'As many different people as possible with a beer on the same day. One beer each is enough.',
+    text_de: 'So viele verschiedene Leute wie möglich mit einem Bier am selben Tag. Ein Bier pro Person reicht.' },
+  { date: null, title: 'More to come', title_de: 'Weitere folgen', icon: '💡', status: 'planned',
+    text: 'Got an idea for a challenge? Post it in the group.',
+    text_de: 'Du hast eine Idee für eine Challenge? Schreib sie in die Gruppe.' }
 ];
 // Members who don't want a public profile page: put their name exactly as in the export.
 // They stay in the leaderboard, but their name is not clickable and no profile data is written.
