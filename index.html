@@ -85,6 +85,9 @@ button{cursor:pointer}
 .goal-glass svg.cheers{animation:clink .55s ease}
 @keyframes clink{0%{transform:rotate(0)}25%{transform:rotate(-9deg) translateY(-3px)}60%{transform:rotate(6deg)}100%{transform:rotate(0)}}
 /* overview */
+.ny{background:var(--solid);color:#fff;margin:0 -20px;padding:20px}.ny h2{margin:0 0 6px}.ny p{margin:0 0 4px;line-height:1.35}.ny-c{font:400 46px/1.1 var(--slab);color:#F0B14A;margin:4px 0 8px;font-variant-numeric:tabular-nums}
+.ny ul{list-style:none;margin:12px 0 10px;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.25);display:flex;flex-wrap:wrap;gap:8px 20px}.ny li{display:flex;gap:8px;align-items:flex-start}.ny li b{font-weight:500;line-height:28px;min-width:42px}.ny li span{display:flex;flex-wrap:wrap;gap:0 6px}.ny li i{font-style:normal;font-size:21px;line-height:28px;opacity:.5;filter:grayscale(1)}.ny li.on i{opacity:1;filter:none}.ny li.on b,.ny li.nx b{font-weight:800}.ny li.nx b{color:#F0B14A}.ny .small{color:inherit;margin:0}
+#year-box .y26{display:block;margin:2px 0 14px}.y26r{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--border)}.y26.two .y26r{grid-template-columns:1.1fr 1fr 1fr}.y26r>*{min-width:0}.y26r>*+*{text-align:right}.y26r.hd{font-size:13px;color:var(--text-2);padding:0 0 6px}.y26r b{display:block;font:400 22px/1.15 var(--slab)}.y26r small{display:block;font-size:13px;color:var(--text-2)}.y26r .mine b{color:var(--red)}
 .nextev{display:flex;gap:14px;align-items:center;background:var(--solid);color:#fff;text-decoration:none;margin:0 -20px;padding:14px 20px}
 .ne-i{font-size:28px;line-height:1}.ne-b{display:flex;flex-direction:column;min-width:0}.ne-b b{font-size:18px;line-height:1.25}.ne-b span{font-size:13px}.ne-k.run::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#F0B14A;margin-right:7px}
 .since{padding:22px 0 0}.si-r{display:flex;justify-content:space-between;gap:14px;padding:4px 0}.si-r b{text-align:right}.si-r b.new{color:var(--red)}
@@ -183,9 +186,6 @@ tr.clk{cursor:pointer}tr.clk:hover td{background:var(--bg)}tr.left-row td{color:
 .du-l{fill:none;stroke-width:3;stroke-linejoin:round}.du-l.a{stroke:var(--du-a)}.du-l.b{stroke:var(--du-b);stroke-dasharray:7 4}.du-d.a,.du-v.a{fill:var(--du-a)}.du-d.b,.du-v.b{fill:var(--du-b)}.du-v{font:700 13px var(--font)}
 .du-only{padding:8px 0}.du-ol{font-weight:700}.du-bi{font-size:24px;margin-right:6px}.du-rh{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:8px;padding:8px 0;border-bottom:1px solid var(--border);overflow-wrap:anywhere}
 .du-pick-t{font-size:26px;font-weight:700;line-height:1.2}.search-icon{display:none}.du-sub{font-weight:700;margin:20px 0 8px}.du-chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px}.du-chip{border:2px solid var(--border);border-radius:4px;padding:10px 12px;text-decoration:none;color:var(--text);display:flex;flex-direction:column;overflow-wrap:anywhere}.du-chip:hover{border-color:var(--line)}.du-chip span{font-size:13px}
-/* wrapped */
-.wr-modal{position:fixed;inset:0;background:#0b0f0d;z-index:9999;display:none;align-items:center;justify-content:center}.wr-modal.on{display:flex}.wr-box{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px}
-#wr-cv{height:min(76vh,calc(92vw*16/9));width:auto;aspect-ratio:9/16;border-radius:14px;cursor:pointer;background:#1b1b1d}.wr-x{position:absolute;top:-4px;right:-4px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111}.wr-nav{display:flex;align-items:center;gap:14px}.wr-nav button{width:44px;height:44px;border-radius:50%;border:1px solid #777;background:transparent;color:#fff;font-size:22px}#wr-dots{display:flex;gap:7px}#wr-dots i{width:8px;height:8px;border-radius:50%;background:#555}#wr-dots i.on{background:#ffa6b0}.wr-save{background:#ffa6b0;color:#1b1b1d;border:0;border-radius:22px;min-height:44px;padding:0 20px;font-weight:700}
 /* rest */
 #loading,.loadb{text-align:center;padding:64px 0}.spinner{width:34px;height:34px;border:4px solid var(--border);border-top-color:var(--solid);border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 14px}@keyframes spin{to{transform:rotate(360deg)}}
 .error-box{background:var(--bg-2);border:2px solid var(--red);border-radius:4px;padding:14px}
@@ -200,7 +200,7 @@ tr.clk{cursor:pointer}tr.clk:hover td{background:var(--bg)}tr.left-row td{color:
   .nm-sub{display:block}td:nth-child(3){text-align:right;padding-right:20px;width:1%;white-space:nowrap}
 }
 @media(min-width:701px){
-  .page{padding:26px 32px 60px}.card,.hero,.nextev,.chh,.chlb,.findme,.tw{margin-left:0;margin-right:0;border-radius:4px}.card{padding:24px;margin-bottom:16px}.hero{padding:28px;margin-bottom:16px}.nextev{padding:16px 20px;margin-bottom:16px}.tabs{margin:14px 0;padding:0}
+  .ny{padding:22px 24px;margin-bottom:16px!important}.page{padding:26px 32px 60px}.card,.hero,.ny,.nextev,.chh,.chlb,.findme,.tw{margin-left:0;margin-right:0;border-radius:4px}.card{padding:24px;margin-bottom:16px}.hero{padding:28px;margin-bottom:16px}.nextev{padding:16px 20px;margin-bottom:16px}.tabs{margin:14px 0;padding:0}
   .ov{display:grid;grid-template-columns:1.15fr 1fr;gap:0 36px;align-items:start}#me-box{padding-top:0}.ov2,.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.ov2 .card,.two .card{margin-bottom:0}.ov2{margin-bottom:16px}#quiz-box{padding:24px;background:var(--bg-2)}.two{margin-bottom:8px}
   .g-num{font-size:clamp(40px,5.4vw,60px)}.podium{max-width:560px;margin:6px auto 26px}.pc b{font-size:28px}.p1 .pc b{font-size:38px}
   .nums{grid-template-columns:repeat(5,minmax(0,1fr))}.hof-grid{grid-template-columns:1fr 1fr;gap:0 40px}.ex-wall{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}.w-conts{grid-template-columns:repeat(6,minmax(0,1fr))}.ch-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
@@ -256,11 +256,13 @@ tr.clk{cursor:pointer}tr.clk:hover td{background:var(--bg)}tr.left-row td{color:
       <div class="ov">
         <div class="ov-a">
           <div class="hero goal" id="milestone-box"></div>
+          <section class="ny" id="ny-box" style="display:none"></section>
           <a class="nextev" id="next-event" href="#/challenges" style="display:none"></a>
           <section class="since" id="since-box" style="display:none"></section>
         </div>
         <section class="me" id="me-box"></section>
       </div>
+      <section class="card yr" id="year-box" style="display:none"></section>
       <section class="card now"><h2 data-de="Die Gruppe gerade">The group right now</h2>
         <div class="mts" id="mrow"></div><p class="small" id="mnote"></p></section>
       <section class="card" id="chart-box" style="display:none">
@@ -1076,12 +1078,13 @@ function recordDay() {
 }
 // Overview: next upcoming event from profiles.upcoming (set in admin.html → UPCOMING)
 function renderNextEvent() {
+  renderYear(); renderNewYear();
   const el = document.getElementById('next-event');
   if (!el) return;
   const today = todayKeyLocal(), run = e => e.start && e.start <= today, key = e => e.date || e.start || '9999';
   const e = ((profiles && profiles.upcoming) || []).filter(e => (e.end || e.date || e.start || '9999') >= today && (e.date || e.start || !e.goal || e.goal < 10000))
     .sort((a, b) => (run(b) ? 1 : 0) - (run(a) ? 1 : 0) || key(a).localeCompare(key(b)))[0];
-  if (!e) { el.style.display = 'none'; return; }
+  if (!e || nyOn()) { el.style.display = 'none'; return; }   // New Year's Eve takes this spot
   const n = e.date || e.start ? dayDiffKeys(run(e) ? e.end : (e.date || e.start), today) : null;
   const when = run(e) ? (n === 0 ? _l('Last day today', 'Heute letzter Tag') : n === 1 ? _l('Running until tomorrow', 'Läuft noch bis morgen') : _l(`Running until ${dayMon(e.end)}`, `Läuft bis ${dayMon(e.end)}`))
     : n == null ? _l('Date to be announced', 'Termin folgt') : n === 0 ? _l('Today', 'Heute') : n === 1 ? _l('Tomorrow', 'Morgen') : _l(`In ${n} days, ${dayMon(e.date || e.start)}`, `In ${n} Tagen, ${dayMon(e.date || e.start)}`);
@@ -1867,7 +1870,6 @@ function renderProfile(slug) {
     if (['In one day', 'Best week', 'Best month'].includes(o.b.cat) || /^(run|crown)/.test(o.b.id)) return _l(`Your best so far: ${nf(o.v)}. `, `Dein Bestwert: ${nf(o.v)}. `) + o.b.rule;   // a record, not a running total
     return _l(`${nf(left)} more: `, `Noch ${nf(left)}: `) + o.b.rule; };
   const num = (v, l, sub) => `<div><b>${v}</b><span>${l}</span>${sub ? `<small>${sub}</small>` : ''}</div>`;
-  const W = m.posts >= WR_MIN_BEERS ? wrData(slug) : null;
 
   el.innerHTML = `${back}
     <div class="pf-top">
@@ -1877,8 +1879,7 @@ function renderProfile(slug) {
       <div class="me-n"><b>${nf(m.posts)}</b><span>${_l(m.posts === 1 ? 'beer' : 'beers', m.posts === 1 ? 'Bier' : 'Biere')}</span></div>
       <p>${coasterLine(m.posts)}${m.iaPosts ? _l(`<br>${beersTxt(m.iaPosts)} posted for friends (i.A.)`, `<br>${beersTxt(m.iaPosts)} für Freunde gepostet (i.A.)`) : ''}</p>
       ${fr.n ? `<p class="small"><i class="red"></i>${fr.visit ? _l('Red: new since your last visit', 'Rot: neu seit deinem letzten Besuch') : _l('Red: the last 7 days', 'Rot: die letzten 7 Tage')}</p>` : ''}
-      <div class="pf-btns"><a class="btn" href="#/vs/${p.s}">${_l('Start a duel', 'Duell starten')}</a><button class="btn" onclick="shareProfile()">${_l('Share', 'Teilen')}</button>${!m.hasLeft ? pinButton(name) : ''}
-      ${W ? `<button class="btn solid" onclick="openWrapped()">Wrapped 2026: ${esc(W.st.t.join(' '))}</button>` : ''}</div>
+      <div class="pf-btns"><a class="btn" href="#/vs/${p.s}">${_l('Start a duel', 'Duell starten')}</a><button class="btn" onclick="shareProfile()">${_l('Share', 'Teilen')}</button>${!m.hasLeft ? pinButton(name) : ''}</div>
     </div>
     ${near.length ? `<section class="card"><h2>${_l('Almost there', 'Fast geschafft')}</h2>${near.map(o => `<div class="near"><span class="bi" aria-hidden="true">${o.b.icon}</span><div><div class="nr"><b>${esc(o.b.name)}</b><span>${_l(`${nf(o.v)} of ${nf(o.b.goal)}`, `${nf(o.v)} von ${nf(o.b.goal)}`)}</span></div><div class="g-track"><i style="width:${(o.q * 100).toFixed(0)}%"></i></div><p>${esc(hint(o))}</p></div></div>`).join('')}</section>` : ''}
     <section class="plain"><h2>${_l('The numbers', 'Die Zahlen')}</h2>
@@ -1938,189 +1939,6 @@ async function shareProfile() {
   } catch (e) { /* user cancelled */ }
 }
 
-
-// =====================================================================
-// PROFILE WRAPPED (prototype): 6 story cards per member, drawn on a canvas, saved as 1080x1920 PNG
-// All numbers come from data/profiles.json + members.json (same rules as the profile page, own beers only where marked)
-// =====================================================================
-const WR = {W: 1080, H: 1920, PINK: '#ffa6b0', DIM: '#be8c94', WHITE: '#f5f2f0', PANEL: '#1b1b1d', BAR: '#6e505a',
-  FONT: '"Poppins","Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif', i: 0, cards: [], d: null, noise: null};
-const WR_MIN_BEERS = 20;
-function wrData(slug) {
-  const name = slugToName[slug], m = name && memberIdx[name], p = name && profiles.members[name];
-  if (!m || !p) return null;
-  const end = profiles.endDate, ey = +end.slice(0, 4), em = +end.slice(5, 7);
-  const months = [];
-  for (let mo = 1; mo <= em; mo++) months.push({k: `${ey}-${String(mo).padStart(2, '0')}`, l: MON[mo - 1], v: (p.mo || {})[`${ey}-${String(mo).padStart(2, '0')}`] || 0});
-  const h = p.h || Array(24).fill(0), w = p.w || Array(7).fill(0), ht = sumA(h, 0, 24), wt = sumA(w, 0, 7);
-  const favH = ht ? h.indexOf(Math.max(...h)) : null, favD = wt ? w.indexOf(Math.max(...w)) : null;
-  const pct = (a, b) => ht ? Math.round(100 * sumA(h, a, b) / ht) : 0;
-  const night = pct(0, 5), early = pct(5, 9), after = pct(16, 20), late = pct(20, 24), wk = wt ? Math.round(100 * (w[4] + w[5] + w[6]) / wt) : 0;
-  let st;   // the label is derived from the shares, the line under it always shows the number it is based on
-  if (night >= 15) st = {t: ['NIGHT', 'OWL'], l: _l(`${night}% of your beers after midnight`, `${night} % deiner Biere nach Mitternacht`)};
-  else if (early >= 10) st = {t: ['EARLY', 'BIRD'], l: _l(`${early}% of your beers before 9 am`, `${early} % deiner Biere vor 9 Uhr`)};
-  else if (wk >= 65) st = {t: ['WEEKEND', 'WARRIOR'], l: _l(`${wk}% of your beers from Fri to Sun`, `${wk} % deiner Biere von Fr bis So`)};
-  else if (after >= 35) st = {t: ['AFTER WORK', 'CLUB'], l: _l(`${after}% of your beers between 4 and 8 pm`, `${after} % deiner Biere zwischen 16 und 20 Uhr`)};
-  else if (late >= 40) st = {t: ['PRIME TIME', 'DRINKER'], l: _l(`${late}% of your beers between 8 pm and midnight`, `${late} % deiner Biere zwischen 20 Uhr und Mitternacht`)};
-  else st = {t: ['ALL-ROUND', 'DRINKER'], l: favD === null ? '' : _l(`${HM_DAYS_LONG[favD]}s are your day`, `${HM_DAYS_LONG[favD]} ist dein Tag`)};
-  const defs = badgeDefs().filter(b => b.cat !== 'Exclusive'), unlocked = defs.filter(b => b.val(m, p) >= b.goal).length;
-  return {name, dn: displayName(name), m, p, months, h, w, favH, favD, st, total: m.posts, rank: rankIdx[name] || null,
-    pool: members.filter(x => !x.hasLeft).length, unlocked, nDefs: defs.length};
-}
-function wrNoise() {
-  if (WR.noise) return WR.noise;
-  const c = document.createElement('canvas'); c.width = 360; c.height = 640;
-  const x = c.getContext('2d'), id = x.createImageData(360, 640);
-  for (let i = 0; i < id.data.length; i += 4) { const v = Math.random() * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 9; }
-  x.putImageData(id, 0, 0); return WR.noise = c;
-}
-function wrBg(ctx, seed, panelTop) {
-  const W = WR.W, H = WR.H, sw = 270, sh = 480, sc = document.createElement('canvas'); sc.width = sw; sc.height = sh;
-  const sx = sc.getContext('2d'), id = sx.createImageData(sw, sh), a0 = seed * 0.9, a1 = seed * 1.7, a2 = seed * 2.3, a3 = seed * 3.1;
-  for (let j = 0; j < sh; j++) for (let i = 0; i < sw; i++) {
-    const X = i * 4, Y = j * 4;
-    const ph = X * 0.0020 + Y * 0.0015 + 0.9 * Math.sin(Y * 0.0030 + a0) + 0.7 * Math.sin(X * 0.0035 + a1) + 0.4 * Math.sin((X + Y) * 0.002 + a2);
-    const t = ph - Math.floor(ph);
-    let br = 0.5 + 0.5 * Math.sin(X * 0.0030 + Y * 0.0021 + a3 + 1.5 * Math.sin(Y * 0.002));
-    br = Math.min(1, Math.max(0, br * 1.5 - 0.15));
-    const o = (j * sw + i) * 4, off = [0, 0.33, 0.67], bs = [40, 22, 22];
-    for (let c = 0; c < 3; c++) {
-      const b = Math.pow(0.5 + 0.5 * Math.cos(2 * Math.PI * (t + off[c])), 1.8);
-      id.data[o + c] = Math.min(255, b * br * 235 + bs[c] * (1 - br));
-    }
-    id.data[o + 3] = 255;
-  }
-  sx.putImageData(id, 0, 0);
-  ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
-  ctx.drawImage(sc, 0, 0, W, H);
-  ctx.fillStyle = WR.PANEL;
-  [[26, 0.2], [14, 0.3], [6, 0.5], [0, 1]].forEach(([off, al]) => {
-    ctx.globalAlpha = al; ctx.beginPath(); ctx.moveTo(0, H);
-    for (let x = 0; x <= W; x += 10) ctx.lineTo(x, panelTop + off + 34 * Math.sin(x / 150 + seed));
-    ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
-  });
-  ctx.globalAlpha = 1; ctx.drawImage(wrNoise(), 0, 0, W, H);
-}
-function wrT(ctx, s, x, y, size, col, al) {   // al: 'l' | 'c' | 'r'; shrinks a line that would not fit
-  ctx.font = `700 ${size}px ${WR.FONT}`; ctx.fillStyle = col; ctx.textBaseline = 'alphabetic';
-  const max = al === 'c' ? 940 : 460; let sz = size;
-  while (ctx.measureText(s).width > max && sz > 24) { sz -= 2; ctx.font = `700 ${sz}px ${WR.FONT}`; }
-  ctx.textAlign = al === 'c' ? 'center' : al === 'r' ? 'right' : 'left'; ctx.fillText(s, x, y);
-}
-function wrPill(ctx, s) {
-  ctx.font = `700 40px ${WR.FONT}`; const w = ctx.measureText(s).width, x = (WR.W - w) / 2;
-  ctx.fillStyle = WR.PANEL; ctx.beginPath(); ctx.roundRect(x - 36, 330, w + 72, 84, 42); ctx.fill();
-  wrT(ctx, s, WR.W / 2, 330 + 58, 40, WR.PINK, 'c');
-}
-function wrStat(ctx, x, y, label, val, size, sub) {
-  wrT(ctx, label, x, y + 36, 34, WR.DIM, 'l'); wrT(ctx, String(val), x, y + 36 + 18 + size * 0.95, size, WR.PINK, 'l');
-  if (sub) wrT(ctx, sub, x, y + 36 + 18 + size * 0.95 + 46, 30, WR.DIM, 'l');
-}
-function wrFoot(ctx) { wrT(ctx, 'ONE MILLION BEERS WRAPPED 2026', WR.W / 2, 1552, 32, WR.WHITE, 'c'); }
-function wrBars(ctx, vals, labels, y0, maxH, x0, step, bw, hi, ls) {
-  const mx = Math.max(1, ...vals);
-  vals.forEach((v, i) => {
-    const bh = Math.max(6, maxH * v / mx);
-    ctx.fillStyle = i === hi ? WR.PINK : WR.BAR; ctx.beginPath(); ctx.roundRect(x0 + i * step, y0 - bh, bw, bh, 9); ctx.fill();
-    if (labels[i] !== '') wrT(ctx, labels[i], x0 + i * step + bw / 2, y0 + 40, ls || 26, WR.DIM, 'c');
-  });
-}
-const wrDay = k => k ? `${+k.slice(8, 10)} ${MON[+k.slice(5, 7) - 1]}` : '';
-const wrN = n => (n || 0).toLocaleString(LOC);
-function wrCard(ctx, i, D) {
-  const {m, p} = D, W = WR.W, H = WR.H;
-  if (i === 0) {   // cover
-    wrBg(ctx, 3, 1010);
-    ctx.fillStyle = WR.PANEL; ctx.beginPath(); ctx.arc(540, 600, 290, 0, Math.PI * 2); ctx.fill();
-    wrT(ctx, ([...D.dn][0] || '?').toUpperCase(), 540, 600 + 150, 420, WR.PINK, 'c');
-    wrT(ctx, 'ONE MILLION BEERS', 540, 1130, 44, WR.PINK, 'c');
-    wrT(ctx, D.dn, 540, 1260, 130, WR.WHITE, 'c');
-    wrT(ctx, 'WRAPPED 2026', 540, 1370, 80, WR.PINK, 'c');
-    wrStat(ctx, 80, 1430, _l('Beers', 'Biere'), wrN(D.total), 72);
-    wrStat(ctx, 570, 1430, _l('Rank', 'Platz'), D.rank ? '#' + D.rank : '–', 72);
-  } else if (i === 1) {   // personal bests
-    wrBg(ctx, 5, 600); wrPill(ctx, _l('PERSONAL BESTS', 'DEINE REKORDE'));
-    const dm = p.dm, x = p.x, bw = p.bw;
-    wrStat(ctx, 80, 660, _l('Best day', 'Bester Tag'), dm ? dm[0] : '–', 96, dm ? wrDay(dm[1]) : '');
-    wrStat(ctx, 570, 660, _l('Most in 24 hours', 'Meiste in 24 Std.'), x ? x[0] : '–', 96, x ? wrDay(new Date(x[1]).toLocaleDateString('en-CA', {timeZone: 'Europe/Berlin'})) : '');
-    wrStat(ctx, 80, 960, _l('Best week', 'Beste Woche'), bw ? bw[0] : '–', 96, bw ? `${wrDay(bw[1])} – ${wrDay(addDaysKey(bw[1], 6))}` : '');
-    wrStat(ctx, 570, 960, _l('Longest streak', 'Längste Serie'), (m.streak || 0) + _l(' d', ' T'), 96, m.streakStart ? `${wrDay(m.streakStart)} – ${wrDay(m.streakEnd)}` : '');
-    wrStat(ctx, 80, 1260, _l('Weeks won', 'Wochensiege'), p.c || 0, 76);
-    wrStat(ctx, 570, 1260, _l('Weeks in the Top 5', 'Wochen in Top 5'), p.t || 0, 76);
-    wrFoot(ctx);
-  } else if (i === 2) {   // intro beer
-    wrBg(ctx, 8, 600); wrPill(ctx, _l('INTRO BEER', 'DAS ERSTE BIER'));
-    wrT(ctx, _l('Your first beer', 'Dein erstes Bier'), 540, 770, 46, WR.DIM, 'c');
-    wrT(ctx, p.f ? wrDay(p.f).toUpperCase() : '–', 540, 1010, 230, WR.PINK, 'c');
-    wrT(ctx, p.f ? p.f.slice(0, 4) : '', 540, 1110, 64, WR.WHITE, 'c');
-    wrStat(ctx, 80, 1250, _l('Days in the group', 'Tage in der Gruppe'), wrN(m.memDays), 76);
-    wrStat(ctx, 570, 1250, p.rc ? _l('People you brought in', 'Von dir mitgebracht') : _l('Ø beers per week', 'Ø Biere pro Woche'), p.rc ? p.rc : nf1(m.ppw), 76);
-    wrFoot(ctx);
-  } else if (i === 3) {   // beer status
-    wrBg(ctx, 11, 600); wrPill(ctx, _l('BEER STATUS', 'DEIN BIERTYP'));
-    wrT(ctx, D.st.t[0], 540, 780, 110, WR.WHITE, 'c'); wrT(ctx, D.st.t[1], 540, 900, 110, WR.PINK, 'c');
-    wrT(ctx, D.st.l, 540, 975, 36, WR.DIM, 'c');
-    const top = D.favH, ht = D.h.map((v, k) => v);
-    wrBars(ctx, ht, ht.map((v, k) => [0, 6, 12, 18, 23].includes(k) ? String(k) : ''), 1250, 250, 80, 40, 36, top);
-    wrStat(ctx, 80, 1320, _l('Favourite day', 'Lieblingstag'), D.favD === null ? '–' : HM_DAYS_LONG[D.favD], 56);
-    wrStat(ctx, 570, 1320, _l('Favourite hour', 'Lieblingsstunde'), D.favH === null ? '–' : String(D.favH).padStart(2, '0') + ':00', 56);
-    wrFoot(ctx);
-  } else if (i === 4) {   // year as a book
-    wrBg(ctx, 14, 600); wrPill(ctx, _l('YOUR YEAR AS A BOOK', 'DEIN JAHR ALS BUCH'));
-    wrT(ctx, _l('A YEAR', 'EIN JAHR'), 540, 800, 120, WR.WHITE, 'c'); wrT(ctx, _l('IN FOAM', 'IN SCHAUM'), 540, 920, 120, WR.PINK, 'c');
-    const vals = D.months.map(x => x.v), best = vals.indexOf(Math.max(...vals)), n = vals.length, step = Math.min(86, 920 / n);
-    wrBars(ctx, vals, D.months.map(x => x.l[0]), 1250, 250, 80, step, step * 0.76, best);
-    wrStat(ctx, 80, 1320, _l('Best month', 'Bester Monat'), D.months[best] ? D.months[best].l : '–', 56, D.months[best] ? wrN(D.months[best].v) + _l(' beers', ' Biere') : '');
-    wrStat(ctx, 570, 1320, _l('Active months', 'Aktive Monate'), vals.filter(v => v > 0).length, 56, _l(`of ${n} this year`, `von ${n} in diesem Jahr`));
-    wrFoot(ctx);
-  } else {   // your place
-    wrBg(ctx, 17, 600); wrPill(ctx, _l('YOUR PLACE', 'DEIN PLATZ'));
-    wrT(ctx, D.rank ? '#' + D.rank : '–', 540, 960, 280, WR.PINK, 'c');
-    wrT(ctx, D.rank ? _l(`of ${GROUP_SIZE} members`, `von über ${parseInt(GROUP_SIZE)} Mitgliedern`) : _l('no longer in the group', 'nicht mehr in der Gruppe'), 540, 1050, 50, WR.WHITE, 'c');
-    wrStat(ctx, 80, 1200, _l('Badges unlocked', 'Badges'), `${D.unlocked}/${D.nDefs}`, 64);
-    wrStat(ctx, 570, 1200, _l('Challenge days', 'Challenge-Tage'), (p.ch || []).length, 64);
-    wrFoot(ctx);
-  }
-}
-function wrDraw() {
-  const cv = document.getElementById('wr-cv'), ctx = cv.getContext('2d');
-  wrCard(ctx, WR.i, WR.d);
-  document.getElementById('wr-dots').innerHTML = Array.from({length: 6}, (_, k) => `<i class="${k === WR.i ? 'on' : ''}"></i>`).join('');
-}
-function wrGo(d) { WR.i = (WR.i + d + 6) % 6; wrDraw(); }
-function wrClose() { const el = document.getElementById('wr-modal'); if (el) el.classList.remove('on'); document.removeEventListener('keydown', wrKey); }
-function wrKey(e) { if (e.key === 'Escape') wrClose(); else if (e.key === 'ArrowRight') wrGo(1); else if (e.key === 'ArrowLeft') wrGo(-1); }
-async function wrSave() {
-  track('wrapped_save', {card: WR.i + 1});
-  const cv = document.getElementById('wr-cv'), fn = `OMB_Wrapped_${pfSlug}_${WR.i + 1}.png`;
-  const blob = await new Promise(r => cv.toBlob(r, 'image/png'));
-  try {
-    const f = new File([blob], fn, {type: 'image/png'});
-    if (navigator.canShare && navigator.canShare({files: [f]})) { await navigator.share({files: [f]}); return; }
-  } catch (e) { if (e && e.name === 'AbortError') return; }
-  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = fn; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-}
-function openWrapped() {
-  const D = wrData(pfSlug); if (!D) return;
-  track('wrapped_open');
-  WR.d = D; WR.i = 0;
-  let el = document.getElementById('wr-modal');
-  if (!el) {
-    el = document.createElement('div'); el.id = 'wr-modal'; el.className = 'wr-modal';
-    el.innerHTML = `<div class="wr-box"><button class="wr-x" aria-label="${_l('Close', 'Schließen')}">✕</button><canvas id="wr-cv" width="${WR.W}" height="${WR.H}"></canvas>
-      <div class="wr-nav"><button id="wr-prev" aria-label="${_l('Previous', 'Zurück')}">‹</button><div id="wr-dots"></div><button id="wr-next" aria-label="${_l('Next', 'Weiter')}">›</button></div>
-      <button class="wr-save">${_l('Save this card', 'Karte speichern')}</button></div>`;
-    document.body.appendChild(el);
-    el.addEventListener('click', e => { if (e.target === el) wrClose(); });
-    el.querySelector('.wr-x').onclick = wrClose; el.querySelector('#wr-prev').onclick = () => wrGo(-1);
-    el.querySelector('#wr-next').onclick = () => wrGo(1); el.querySelector('.wr-save').onclick = wrSave;
-    let tx = null; const cv = el.querySelector('#wr-cv');
-    cv.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, {passive: true});
-    cv.addEventListener('touchend', e => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx; tx = null; if (Math.abs(dx) > 40) wrGo(dx < 0 ? 1 : -1); });
-    cv.addEventListener('click', e => { const r = cv.getBoundingClientRect(); wrGo(e.clientX - r.left > r.width / 2 ? 1 : -1); });
-  }
-  el.classList.add('on'); document.addEventListener('keydown', wrKey); wrDraw();
-}
 
 // =====================================================================
 // OVERVIEW extras: last week's Top 5 + teasers
@@ -2452,6 +2270,70 @@ function freshBeers(name) {
   if (!p || !p.r || !profiles.endDate) return {n: 0, visit: false};
   return {n: Object.entries(p.r).filter(([k]) => k > addDaysKey(profiles.endDate, -7) && k <= profiles.endDate).reduce((t, [, c]) => t + c, 0), visit: false};
 }
+// =====================================================================
+// NEW YEAR 2027: midnight country by country (31 Dec 2026 to 1 Jan 2027, German time). Goes away by itself.
+// Hours from UTC of each capital at that moment, so countries with several time zones count once.
+// =====================================================================
+const NY_TZ = {'13':'NZ TO WS', '12':'FJ KI MH NR TV', '11':'AU FM SB VU', '10':'PG', '9':'JP KP KR PW TL', '8':'BN CN MN MY PH SG TW', '7':'ID KH LA TH VN', '6.5':'MM', '6':'BD BT KG', '5.75':'NP', '5.5':'IN LK', '5':'KZ MV PK TJ TM UZ', '4.5':'AF', '4':'AE AM AZ GE MU OM SC', '3.5':'IR', '3':'BH BY DJ ER ET IQ JO KE KM KW MG QA RU SA SO SY TR TZ UA UG YE', '2':'BG BI BW CY EE EG FI GR IL LB LS LT LV LY MD MW MZ NA PS RO RW SD SS SZ ZA ZM ZW', '1':'AD AL AO AT BA BE BJ CD CF CG CH CM CZ DE DK DZ ES FR GA GQ HR HU IT LI LU MC ME MK MT NE NG NL NO PL RS SE SI SK SM TD TN VA XK', '0':'BF CI GB GH GM GN GW IE IS LR MA ML MR PT SL SN ST TG', '-1':'CV', '-3':'AR BR CL PY SR UY', '-4':'AG BB BO CU DM DO GD GY KN LC TT VC VE', '-5':'BS CA CO EC HT JM PA PE US', '-6':'BZ CR GT HN MX NI SV'};
+const NY0 = Date.UTC(2027, 0, 1), NY_FROM = Date.parse('2026-12-31T00:00:00+01:00'), NY_TO = Date.parse('2027-01-02T00:00:00+01:00');
+const nyOn = () => Date.now() >= NY_FROM && Date.now() < NY_TO;
+let nyTimer = null, nyKey = '';
+function nyGroups() {
+  const cs = (recordsData && recordsData.countries) || [], out = [];
+  Object.entries(NY_TZ).forEach(([h, l]) => { const set = l.split(' '), c = cs.filter(x => set.includes(x.iso)); if (c.length) out.push({t: NY0 - h * 36e5, c}); });
+  return out.sort((a, b) => a.t - b.t);
+}
+function renderNewYear() {
+  const el = document.getElementById('ny-box'); if (!el) return;
+  const gs = nyOn() ? nyGroups() : [];
+  if (!gs.length) { if (el.style.display !== 'none') { el.style.display = 'none'; clearInterval(nyTimer); nyTimer = null; nyKey = ''; setTimeout(renderNextEvent, 0); } return; }
+  const now = Date.now(), done = gs.filter(g => g.t <= now), next = gs.find(g => g.t > now), all = gs.reduce((n, g) => n + g.c.length, 0), n = done.reduce((k, g) => k + g.c.length, 0);
+  const clock = t => new Date(t).toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin'});
+  const key = all + '|' + n;
+  if (key !== nyKey) {
+    nyKey = key;
+    const de = gs.find(g => g.c.some(c => c.iso === 'DE')), home = de && de.t <= now;
+    const names = next ? next.c.map(cName) : [], who = names.length > 3 ? (next === de ? _l(`Germany and ${names.length - 1} more countries`, `Deutschland und ${names.length - 1} weitere Länder`) : _l(`${names.length} countries`, `${names.length} Länder`)) : names.length > 1 ? names.slice(0, -1).join(', ') + _l(' and ', ' und ') + names[names.length - 1] : names[0];
+    el.innerHTML = `<h2>${home || !next ? _l('Happy New Year!', 'Frohes neues Jahr!') : _l('New Year around the world', 'Neujahr um die Welt')}</h2>
+      ${next ? `<p>${n ? _l('Next up', 'Als Nächstes') : _l('First up', 'Zuerst dran')}: <b>${esc(who)}</b></p><div class="ny-c" id="ny-c"></div>` : ''}
+      <p>${!n ? _l(`Our ${all} countries are all still in 2026.`, `Unsere ${all} Länder sind alle noch in 2026.`) : next ? _l(`${n} of our ${all} countries ${n === 1 ? 'is' : 'are'} already in 2027.`, `${n} von unseren ${all} Ländern ${n === 1 ? 'ist' : 'sind'} schon in 2027.`) : _l(`All ${all} of our countries are in 2027.`, `Alle ${all} Länder der Gruppe sind in 2027.`)}</p>
+      <ul>${gs.map(g => `<li class="${g.t <= now ? 'on' : g === next ? 'nx' : ''}"><b>${clock(g.t)}</b><span>${g.c.map(c => `<i title="${esc(cName(c))}" role="img" aria-label="${esc(cName(c))}">${flagOf(c.iso)}</i>`).join('')}</span></li>`).join('')}</ul>
+      <p class="small">${_l('German time. In countries with several time zones the capital counts.', 'Deutsche Zeit. Bei mehreren Zeitzonen zählt die Hauptstadt.')}</p>`;
+    el.style.display = '';
+  }
+  const c = document.getElementById('ny-c');
+  if (c && next) { const x = Math.ceil((next.t - now) / 1000), p = v => String(v).padStart(2, '0'); c.textContent = `${Math.floor(x / 3600)}:${p(Math.floor(x / 60) % 60)}:${p(x % 60)}`; }
+  if (!nyTimer) nyTimer = setInterval(renderNewYear, 1000);
+}
+// 2026 in numbers: the group and, once a name is picked, your own column. Shown until the end of January.
+function renderYear() {
+  const el = document.getElementById('year-box'); if (!el) return;
+  const D = historyData && historyData.daily, today = berlinKey();
+  if (!D || !recordsData || today < '2026-12-31' || today > '2027-01-31') { el.style.display = 'none'; return; }
+  const Y = '2026', LAST = '2026-12-31', days = Object.entries(D).filter(([k]) => k.startsWith(Y));
+  const tot = days.reduce((a, [, v]) => a + v, 0), best = days.reduce((a, b) => b[1] > a[1] ? b : a), mo = {};
+  days.forEach(([k, v]) => { mo[k.slice(0, 7)] = (mo[k.slice(0, 7)] || 0) + v; });
+  const topMo = o => { const e = Object.entries(o || {}).filter(([k, v]) => k.startsWith(Y) && v > 0); return e.length ? e.reduce((a, b) => b[1] > a[1] ? b : a) : null; };
+  const run = (a, b) => { if (!a || !b || a > LAST) return 0; return dayDiffKeys(b > LAST ? LAST : b, a) + 1; };
+  const cs = (recordsData.countries || []).filter(c => c.first <= LAST), newC = cs.filter(c => c.first.startsWith(Y)).length;
+  const me = getMe(), m = me && memberIdx[me], p = m && profiles && profiles.members && profiles.members[me];
+  const cell = (v, sub) => v ? `<b>${v}</b>${sub ? `<small>${sub}</small>` : ''}` : '<b>–</b>';
+  const gm = topMo(mo), ts = (recordsData.topStreaksEver || []).map(x => run(x.startDate, x.endDate)), mm = p && topMo(p.mo), ml = k => MONL[+k.slice(5, 7) - 1];
+  const mine = p ? Object.entries(p.mo || {}).reduce((a, [k, v]) => a + (k.startsWith(Y) ? v : 0), 0) : 0;
+  const rows = [
+    [_l('Beers', 'Biere'), cell(nf(tot)), p && cell(nf(mine))],
+    [_l('Best day', 'Bester Tag'), cell(nf(best[1]), dayMon(best[0])), p && (p.dm && p.dm[1].startsWith(Y) ? cell(nf(p.dm[0]), dayMon(p.dm[1])) : cell(''))],
+    [_l('Best month', 'Bester Monat'), cell(nf(gm[1]), ml(gm[0])), p && (mm ? cell(nf(mm[1]), ml(mm[0])) : cell(''))],
+    [_l('Longest streak', 'Längste Serie'), ts.length ? cell(daysTxt(Math.max(...ts))) : cell(''), p && (run(m.streakStart, m.streakEnd) ? cell(daysTxt(run(m.streakStart, m.streakEnd))) : cell(''))]
+  ];
+  const final = historyData.endDate > LAST;
+  el.innerHTML = `<h2>${_l('2026 in numbers', '2026 in Zahlen')}</h2>
+    <div class="y26${p ? ' two' : ''}">${p ? `<div class="y26r hd"><span></span><span>${_l('Group', 'Gruppe')}</span><span>${_l('You', 'Du')}</span></div>` : ''}
+    ${rows.map(r => `<div class="y26r"><span>${r[0]}</span><div>${r[1]}</div>${p ? `<div class="mine">${r[2]}</div>` : ''}</div>`).join('')}</div>
+    <p>${_l(`${newC} new countries joined in 2026, so now we are ${cs.length}.`, `${newC} neue Länder kamen 2026 dazu, damit sind wir jetzt bei ${cs.length}.`)}${p ? '' : ' ' + _l('Pick your name above to see your own year next to it.', 'Wähl oben deinen Namen, dann steht dein eigenes Jahr daneben.')}</p>
+    <p class="small">${final ? _l('Final numbers for 2026.', 'Endstand für 2026.') : _l('The year is still running. Final numbers come with the first update in January.', 'Das Jahr läuft noch. Den Endstand gibt es mit dem ersten Update im Januar.')}</p>`;
+  el.style.display = '';
+}
 function renderSince() {
   const el = document.getElementById('since-box'); if (!el) return;
   const v = visitPrev;
@@ -2530,6 +2412,7 @@ function renderFindMe(){
 // Overview: my coaster, or the finder while nobody is picked
 let meBoxKey = null;
 function renderMeBox(){
+  renderYear();
   const el = document.getElementById('me-box'); if (!el || !profilesReady) return;
   const me = getMe(); el.classList.toggle('find', !me);
   if (!me) {
