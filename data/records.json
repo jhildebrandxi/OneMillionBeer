@@ -1,5 +1,5 @@
 {
-  "updated": "31.12.2026, 12:28",
+  "updated": "31.12.2026, 20:58",
   "bestDayEver": {
     "date": "2026-10-24",
     "count": 1225,
@@ -1163,9 +1163,9 @@
   "topStreaksEver": [
     {
       "name": "~ Quentin Philip",
-      "streak": 61,
+      "streak": 62,
       "startDate": "2026-10-31",
-      "endDate": "2026-12-30"
+      "endDate": "2026-12-31"
     },
     {
       "name": "Daniel Reuter",
@@ -1182,7 +1182,7 @@
   ],
   "bestWeeksEver": [
     {
-      "name": "~ Levi.M71 RBN",
+      "name": "~ Levi.M71",
       "count": 210,
       "weekStart": "2026-09-28",
       "weekEnd": "2026-10-04"
@@ -1302,15 +1302,15 @@
           68,
           159,
           204,
-          291,
-          323,
-          385,
-          440,
-          538,
-          815,
-          1158,
-          1629,
-          1645,
+          307,
+          348,
+          411,
+          475,
+          573,
+          860,
+          1249,
+          1766,
+          1764,
           1814,
           1449,
           965
@@ -1394,7 +1394,7 @@
           435
         ]
       ],
-      "total": 106945
+      "total": 107474
     },
     "last8w": {
       "counts": [
@@ -1587,7 +1587,7 @@
     }
   },
   "mostBeers24h": {
-    "name": "~ Levi.M71 RBN",
+    "name": "~ Levi.M71",
     "count": 60,
     "windowStart": "2026-09-28T19:46:32.000Z",
     "windowEnd": "2026-09-29T19:22:13.000Z"
@@ -1598,7 +1598,7 @@
       "name": "Germany",
       "num": "276",
       "first": "2025-12-30",
-      "numbers": 2703
+      "numbers": 2708
     },
     {
       "iso": "AT",
@@ -1619,7 +1619,7 @@
       "name": "United Kingdom",
       "num": "826",
       "first": "2026-01-29",
-      "numbers": 17
+      "numbers": 18
     },
     {
       "iso": "US",
@@ -1731,7 +1731,7 @@
       "name": "France",
       "num": "250",
       "first": "2026-02-16",
-      "numbers": 9
+      "numbers": 10
     },
     {
       "iso": "LT",
